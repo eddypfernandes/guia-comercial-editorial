@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-11-29T01:57:29+00:00",
+  "atualizado_em": "2026-11-29T18:38:49+00:00",
   "retencao_dias": 30,
-  "total_registros": 934,
+  "total_registros": 970,
   "registros": [
     {
       "pilar": "pet",
@@ -9341,6 +9341,366 @@
       "chaves": [
         "title:fitness:upa de planaltina transforma espacos ao ar livre em ambientes de leitura e integracao agencia brasilia",
         "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxqau1knkf0dxj4ndl5amvwsnfvvuqwvznuetdtwi1xww45cnh3ndjeyjfvdgvyouzhrnjbbe5tcug5tnawtu1wnxzcmth6ak9bwen5yljptjd1ak5ftfhiwu5atm52wdvfwedougvlzvrsyutfa2puzmjnz3c0nernzxnrdnniv3nbtv9urc1trgdtdnvuwdv0zthvqw5wadf2di1rofr2ukpymnrsn0x5ujbydfljxzvlzm5uqvvr?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Série “Meu pedaço do brasil” explora o turismo cívico em brasília - Agora Litoral",
+      "url_agregador": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbUZFUkJmUFZVZ3cxZWlPTDZlNkJHX25yX1RrQUpLX2oyQ2QtbUR2MnRWQm5uVHJUdlZPUEVUQnVKY05TYXVRc0dfV3lwX3ktV0ZzMG54OHNCM1hETk5RbklkZmNrejhNZXZiaTBlUF9Gc3psMFJ6LVFTUm1HejVyTTRsM1VQV2Y5dlZ1cVdZLWRqY3BETTRmUmQyS3VUTDQ2OXgtbUpB?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:lazer:serie meu pedaco do brasil explora o turismo civico em brasilia agora litoral",
+        "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxqbuzfukjmufzvz3cxzwlptdzlnkjhx25yx1rrquplx2oyq2qtbur2mnrwqm5uvhjudlzpuevuqnvky05tyxvrc0dfv3lwx3ktv0zzmg54ohncm1hetk5rbklkzmnrejhnzxziatbluf9gc3psmfj6lvftum1hejvyttrsm1vqv2y5dlz1cvdzlwrqy3bettrmumqys3vutdq2oxgtbupb?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Detran-DF altera o trânsito para eventos neste domingo no DF - Agita Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rTUFoXzNYSm1OQmdXTHVnWVU5LXZuM2lJZUVuV2QtVVNIV0QzSFlJRkpCMGdZcjFXaDJZcDhtYUlGRnhFNUM2QWZwMTRuaDQ2RWtQRWF3TTNabkdnaVFpcDdwMGpobnh5bWRReGxjMExWZw?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:lazer:detran df altera o transito para eventos neste domingo no df agita brasilia",
+        "url:https://news.google.com/rss/articles/cbmickfvx3lxte9rtufoxznysm1oqmdxthvnwvu5lxzum2ljzuvuv2qtvvniv0qzsfljrkpcmgdzcjfxadjzcdhtyulgrnhfnum2qwzwmtruadq2rwtqrwf3ttnabkdnavfpcddwmgpobnh5bwrregxjmexwzw?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Série documental explora o turismo cívico em prédios públicos de Brasília - Fato Paulista",
+      "url_agregador": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWHcwdUJGUXZIT1MtdHh3cmpENzhzQTlKczY3cEQwdktsbGxsQUpwTW5mLUZvM2hOWnNaajRnV2ZiWHZvVng0dzBJSklSMjdYOFJHdzU4YXROZ3h6ZGsyOVNmN2QtZW83ak9jOTd4X3B0MTFQOWlwNXlEbFl3M3BNazJmc3NKOUE?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:lazer:serie documental explora o turismo civico em predios publicos de brasilia fato paulista",
+        "url:https://news.google.com/rss/articles/cbmihwfbvv95cuxnwhcwdujguxzit1mtdhh3cmpenzhzqtlkczy3ceqwdktsbgxsqupwtw5mluzvm2hownnaajrnv2ziwhzvvng0dzbjsklsmjdyofjhdzu4yxroz3h6zgsyovnmn2qtzw83ak9jotd4x3b0mtfqowlwnxlebfl3m3bnazjmc3nkoue?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Meu Pedaço do Brasil faz turismo cívico em Brasília - Gazeta News Guarulhos",
+      "url_agregador": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzhNd0hKbmJrSVBKWnp0UmhLSU5VeXpGMHlfVE11MTZkeDdFNVZ5WkI1N1hjSWg1VVFEQTZJSExyMVBNRnI4bjJheGRpYUI0cEJwSkR0SUs0TEdCTF9oeE1fS2FQUXpVaHdEa2dnWXBoT1hMQU5OZmxIWUttdF9iUVRDV0hQZXZrV2RVUDNkak4?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:lazer:meu pedaco do brasil faz turismo civico em brasilia gazeta news guarulhos",
+        "url:https://news.google.com/rss/articles/cbmikafbvv95cuxpdzhnd0hkbmjrsvbkwnp0umhlsu5vexpgmhlfve11mtzkeddfnvz5wki1n1hjswg1vvfeqtzjsexymvbnrni4bjjhegrpyui0cejwskr0sus0tedctf9oee1fs2fquxpvahdea2dnwxbot1hmqu5ozmxiwuttdf9iuvrdv0hqzxzrv2rvudnkak4?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Fim de semana terá eventos que demandam alterações no trânsito – Agência Brasília - bombabomba.com.br",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaDR2cTNlRm4zX2picTRrVzlkQ3VjY2Y1X252Wm4yanpjVkhaMm1aME1CZGpJc29YbWllczFkaHpLV2g2REhkQ19fbVRoZTdUZk9OYTNXS0NIM3dpVHhuMy1NWXFHNXZYZTltZUNDM2M2eVJjYXBoMzJOU0d5aVQzVkd5aFNObHdiakxBbzk4WjFpRGZpdjhub1BTVzNsZUhUZGJHSnRsQ1pNZw?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:lazer:fim de semana tera eventos que demandam alteracoes no transito agencia brasilia bombabomba com br",
+        "url:https://news.google.com/rss/articles/cbmiqgfbvv95cuxoadr2ctnlrm4zx2pictrrvzlkq3vjy2y1x252wm4yanpjvkhamm1ame1czgpjc29ybwllczfkahplv2g2rehkq19fbvroztduzk9oytnxs0nim3dpvhhumy1nwxfhnxzyztltzundm2m2evjjyxbomzjou0d5avqzvkd5afnobhdiakxbbzk4wjfprgzpdjhub1btvznszuhuzgjhsnrsq1pnzw?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Série original Meu Pedaço do Brasil faz turismo cívico em Brasília - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdVFlODhBQjFsdVZ5cmVEeEt3NzdvT0YxaGlKaGFqUFdaSnRwVjRxOERjWjVOcUYyUi1Fc0NLM1JvRmNPXzJJaDZDd29qV2FqWDBLY09VeVVxRjh1WndHd1RlZDhRZ1U3dndOYmp2a3pwSTNWUzF5V0NPSnpZWE9XcWhSYnE0SE1zRndzaE9ZYWtNOXBNTWVpM1R2T0VKc2ZZaVhwVHZXNGM2VTRaTlJmZUU4cTZkbXNUanpCZW5tdzA?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:lazer:serie original meu pedaco do brasil faz turismo civico em brasilia agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmiwafbvv95cuxpdvflodhbqjfsdvz5cmveeet3nzdvt0yxaglkagfqufdasnrwvjrxoerjwjvocuyyui1fc0nlm1jvrmnpxzjjadzdd29qv2fqwdbly09vevvxrjh1wndhd1rlzdhrz1u3dndoymp2a3pwstnwuzf5v0npsnpzwe9xcwhsyne0se1zrndzae9zywtnoxbntwvpm1r2t0vkc2zzavhwvhzxngm2vtratljmzuu4ctzkbxnuanpczw5tdza?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Em Brasília, Prefeito Radinho articula com Omar Aziz ações para fortalecer o turismo e a infraestrutura de Barcelos - Prensa Mercosur",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMmVnTFFGQnBBOWlyd05nSnVlb2hfMmxjQXMxTmNRX0JjYWhpaTVDQS1XdHJ1SlJ4SnEyZDhLblhRSmtmQ09sa1I0TU0zeGdNbktvdmppVlVJTmNzV09QYmpQVVkwdFNfemlnc3NRazRGSmg3U1dMSWpkVW5xR3JBT01KYUU0dkVrdXhYUWkydy1tRmhzc2VvdGR4bno0amJ1M2VyeTJhbDBHX3h2ZGtyTzRnZnZvUkg2SGNVRWtuWkUyVWNTaVIwWEVHS2Z1SUJUeDFmOVByNlhKd0QtdmNab1NKUjFKUGtm?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:lazer:em brasilia prefeito radinho articula com omar aziz acoes para fortalecer o turismo e a infraestrutura de barcelos prensa mercosur",
+        "url:https://news.google.com/rss/articles/cbmi6afbvv95cuxqmmvntffgqnbbowlyd05nsnvlb2hfmmxjqxmxtmnrx0jjywhpatvdqs1xdhj1slj4sneyzdhlblhrsmtmq09sa1i0tu0zegdnbktvdmppvlvjtmnzv09qympqvvkwdfnfemlnc3nrazrgsmg3u1dmswpkvw5xr3jbt01kyuu0dkvrdxhyuwkydy1trmhzc2vvdgr4bno0amj1m2vyetjhbdbhx3h2zgtytzrnznzvukg2sgnvrwtuwkuyvwntaviwwevhs2z1sujuedfmovbynlhkd0qtdmnab1nkujfkugtm?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "De turismo a saúde, prefeito de Laguna faz balanço da viagem a Brasília - Notisul",
+      "url_agregador": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTTVjbUFjbDZmWmZQQThWYW9HTHV2alU3dnROXzhmN3RFTEtTalZmeFRTWEo3MzRvWFVpVFJYbHFwMHJ6dVQyMU9ZZ3RaUENtcENRLTN4OFpqZDhzZjBKWnlJN0FCd21KeWRMbG1YWHMtRHVNdEd4clhiQTEzLVh4QW1GNGRmVXp1T1NGd1cwNXFxRElITDg0M28wMFlVajTSAacBQVVfeXFMT3A3T1JqVmJhelFCMUNyTmNfNlN6QXVpRHE5YzBLVC1yWFdtWFBzVWIySTBrS0Itak9NcXY3dmtEeWI5XzdaZTVJcXQ0UmhBN1RTNk5YblpYR3JHcTVuODd3MzJkX3hEdUxlTjJVS19IdElSWEJCeE9CWE1LTTJsZXZ2cDFqQmJ0Vk9CWVJOdjVfOE1WWjdvNHlCSWJuTWN2Mjl0MG1uUFU?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:lazer:de turismo a saude prefeito de laguna faz balanco da viagem a brasilia notisul",
+        "url:https://news.google.com/rss/articles/cbminwfbvv95cuxottvjbufjbdzmwmzqqthwyw9hthv2alu3dnroxzhmn3rftettalzmefrtweo3mzrvwfvpvfjybhfwmhj6dvqymu9zz3rauentcenrltn4ofpqzdhzzjbkwnljn0fcd21kewrmbg1ywhmtrhvnded4clhiqtezlvh4qw1gngrmvxp1t1ngd1cwnxfxrelitdg0m28wmflvajtsaacbqvvfexfmt3a3t1jqvmjhelfcmunytmnfnln6qxvprhe5yzblvc1ywfdtwfbzvwiystbrs0itak9ncxy3dmteewi5xzdaztvjcxq0umhbn1rtnk5yblpyr3jhctvuodd3mzjkx3heduxltjjvs19idelswejcee9cwe1lttjszxz2cdfqqmj0vk9cwvjodjvfoe1wwjdvnhlcswjutwn2mjl0mg1uufu?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Brasília recebe Cidade da Autoestima Feminina com programação gratuita - EldoGomes.com.br",
+      "url_agregador": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZUVkc0szRHZqQnJ2VE1haXliRnB1NXljSlhBdU1MMF9RQWxGdEg0QXBTV2llUE5HVUtjSDlwbk52M1BsSTRDSXBuOXFyVWNxMnE0c1c0WXoxcjFmMlFTUUtDT2dyTzd6UUhqa215a0JuTHdWODVTN3YyZlV1SVdZclhOUGNkbGVicmRzWWg1b19GeF9vSXFUYkREa3A?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:lazer:brasilia recebe cidade da autoestima feminina com programacao gratuita eldogomes com br",
+        "url:https://news.google.com/rss/articles/cbminafbvv95cuxnzuvkc0szrhzqqnj2ve1haxlirnb1nxljslhbdu1mmf9rqwxgdeg0qxbtv2llue5hvutjsdlwbk52m1bsstrdsxbuoxfyvwnxmne0c1c0wxoxcjfmmlftuutdt2dytzd6uuhqa215a0juthdwodvtn3yyzlv1svdzclhougnkbgvicmrzwwg1b19gef9vsxfuykrea3a?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Réveillon 2027 em Brasília: veja festas com shows, open bar, open food e queima de fogos para celebrar a virada - Cadê Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU2FLdlhfdHozLXVMc1N0NkJzUlg1ellpTThMcEJkTjk4MDhrR2wzdThYbkhsVmQtSmkySHc0MHlhd3FfS3FMbzFhN1pMVF9mTXJBTGg1UXdlWGlIU3ZwOEFhVEs4eFBfbVI5T3dWVm8tYklXMkd3V2lBMnVwVlQ4emllend4TEhs?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:lazer:reveillon 2027 em brasilia veja festas com shows open bar open food e queima de fogos para celebrar a virada cade brasilia",
+        "url:https://news.google.com/rss/articles/cbmiiafbvv95cuxou2fldlhfdhozlxvmc1n0nkjzulg1ellptthmcejktjk4mdhrr2wzdthybkhsvmqtsmkyshc0mhlhd3ffs3fmbzfhn1pmvf9mtxjbtgg1uxdlwgliu3zwoefhves4efbfbvi5t3dwvm8tyklxmkd3v2lbmnvwvlq4emllend4tehs?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Moraes fez 241 viagens em aviões da FAB desde 2023, a maioria entre Brasília e São Paulo - Correio Regional",
+      "url_agregador": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZTRnbzdjbzBnV1d6dHpYbTB2TEZ4WXRZSkhvX19hWE9ySWZfUVZ0MXV3RTRGeWdfZEhVaFdhd2gxNy02WWcxMXRwNmVmeFBUSEo5cFN1bkZRYUJOcm03aHBQWWdNci1wMzd6MnhuVnRiSWFnZGx3RkZqNi1zU0c2M1RiU1RpR1RyTGpqb0xrWXNnMXQ1UUcxeVRzQXVNR0Z3aHhGejctZzZQY05YclI4cS10U2NQUWx2WEJ1dm5fQnVTTWhNUHc?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:lazer:moraes fez 241 viagens em avioes da fab desde 2023 a maioria entre brasilia e sao paulo correio regional",
+        "url:https://news.google.com/rss/articles/cbmixgfbvv95cuxpztrnbzdjbzbnv1d6dhpybtb2tez4wxrzskhvx19hwe9yswzfuvz0mxv3rtrgewdfzehvafdhd2gxny02wwcxmxrwnmvmefbuseo5cfn1bkzryujocm03ahbqwwdnci1wmzd6mnhuvnriswfnzgx3rkzqni1zu0c2m1riu1rpr1rytgpqb0xrwxnnmxq1uucxevrzqxvnr0z3ahhgejctzzzqy05ycli4cs10u2nquwx2wej1dm5fqnvttwhnuhc?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Lula participa de corrida em Brasília e diz que quarto mandato será o “mandato de sua vida” - Por Dentro de Tudo",
+      "url_agregador": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ052UENSTl9SRXBiWHJrSUJyQ1loMEw3djJCdGttbExDcmpOY2xDSzdhZHBCak9NYTk2ZXVZYWhTeWgxdV9QWllwUE1MZlJvSzY4OTIyTUVXVjRuLXZUaWFFdE5uZy1XdEtSTjFUdHVCRkxDY1czUlNKaE1VaFQwbkY3bzdQREZYN1I2dUhJOEo1dHJWMG4wbFhXT2dVeGNEd0V3VzZvdm80YU85ajJ0Y0dET0ZibHhtUU13QjJB?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:esportes:lula participa de corrida em brasilia e diz que quarto mandato sera o mandato de sua vida por dentro de tudo",
+        "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxqq052uenstl9srxbiwhjrsujyq1lomew3djjcdgttbexdcmpoy2xdszdhzhbcak9nytk2zxvzywhtewgxdv9qwllwue1mzljvszy4otiytuvxvjrulxzuawffde5uzy1xdetstjfudhvcrkxdy1czulnkae1vafqwbky3bzdqrezyn1i2duhjoeo1dhjwmg4wbfhxt2dvegned0v3vzzvdm80yu85ajj0y0det0zibhhtuu13qjjb?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Aos 80 anos, Lula participa de corrida em Brasília e completa percurso em 35 minutos - Alô Alô Bahia",
+      "url_agregador": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbVRYaDE5VlZMalQyaXotMFdobkpmVlhEX0NCb2txM2ZNeUoyQnhjbGpyNWpvZzd6aS1aeU56TWVEdnB2Z0xnMDB5SW1ILTdmMmZPVE9POUlfZzZmZTJON0p1Q2VlUEV0eC1pdmJEZmJMZEdvSk56TU9HLWpXRklIR1gwY2RocFBCbzk5SFhLNWNEQ3Y5bnkzcnctcVNVUjZXMkhCVmNvdzJfME9XNFVUWFdCNEJmMnVhLTFZRDZDZ0xqc2x1Nm9Z?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:esportes:aos 80 anos lula participa de corrida em brasilia e completa percurso em 35 minutos alo alo bahia",
+        "url:https://news.google.com/rss/articles/cbmixwfbvv95cuxnbvryade5vlzmalqyaxotmfdobkpmvlhex0ncb2txm2zneuoyqnhjbgpynwpvzzd6as1aeu56twvednb2z0xnmdb5sw1iltdmmmzpve9poulfzzzmztjon0p1q2vluev0ec1pdmjezmjmzedvsk56tu9hlwpxrklir1gwy2rocfbcbzk5sfhlnwneq3y5bnkzcnctcvnvujzxmkhcvmnvdzjfme9xnfvuwfdcnejmmnvhltfzrdzdz0xqc2x1nm9z?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "COPA TRUCK: CHEGADA DA CORRIDA 2 EM BRASÍLIA - band.com.br",
+      "url_agregador": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUTdBUzVtbEVKRXRKQkpyWk5vQVU0VnI4bzU3RU5TWFZHaW5VUGVjdl9qbjNQakQ1NC1tLWtEb3Z6OEFCdVB1NkJ2RjVsTXliZlk1NEZfZzRlOFpwNG5iUkZtVjM0cVRoS3QyMjc4SHNYWmVuVHRkQmt2WU05QXltQkdvd2tuY2Etb0lhYlVLUjVKbEw2aTVyVTc5YWI?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:esportes:copa truck chegada da corrida 2 em brasilia band com br",
+        "url:https://news.google.com/rss/articles/cbminafbvv95cuxputdbuzvtbevkrxrkqkpywk5vqvu0vni4bzu3ru5twfzhaw5vugvjdl9qbjnqakq1nc1tlwteb3z6oefcdvb1nkj2rjvstxlizlk1nezfzzrlofpwng5iukztvjm0cvros3qymjc4shnywmvuvhrkqmt2wu05qxltqkdvd2tuy2etb0lhylvlujvkbew2atvyvtc5ywi?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "COPA TRUCK: VEJA A LARGADA DA CORRIDA 2 DA ETAPA DE BRASÍLIA - band.com.br",
+      "url_agregador": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObk9aOVYwelJTdFVvWG90WDNkNWgtT2hZWG16QTY4V2J4VkNTM180NDNoZ3hRTG9oZUNwbXZvVGNBd2xHMWhvWGxURlBiM0FmY19wX2pZR09iTk5MUWtmSzJobnNFVEZueXNoWWRPMktIRll0engxaGVzRF9FN1p4WWE4ckR4Y1lQU21kT3dmMEN2ei1OS3RUSW5zbHZwN185TmlGd1pkQWgyQWl5UmMyMjF3?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:esportes:copa truck veja a largada da corrida 2 da etapa de brasilia band com br",
+        "url:https://news.google.com/rss/articles/cbmisgfbvv95cuxobk9aovyweljtdfvvwg90wdnknwgtt2hzwg16qty4v2j4vkntm180ndnoz3hrtg9ozunwbxzvvgnbd2xhmwhvwgxurlbim0fmy19wx2pzr09itk5muwtmszjobnnfvezuexnowwrpmktirll0engxagvzrf9fn1p4wwe4ckr4y1lqu21kt3dmmen2ei1os3rusw5zbhzwn185tmlgd1pkqwgyqwl5ummymjf3?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "COPA TRUCK: ASSISTA A CHEGADA DA CORRIDA 1 EM BRASÍLIA - band.com.br",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTkhKZXdNMkpnV29IUzlHUFRQd1ZhdkE4Q2FRbktUa1oxMWNnYTA5N2tjUkp1SjdWQlk1Z1V4dFVRTm1SckYyU1VKVlJSQm9NeFZ6TllpLXFBZXFhV2VwLW9uX3RiRnN2dVh6UzROVlpqaU5yY25UR252UVU5dU1ZNVNZRGlYS2l1eG9FT0FXYVFpR1paaFQ2UHBqdE5XNXp5YWF6eURnUzVuZw?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:esportes:copa truck assista a chegada da corrida 1 em brasilia band com br",
+        "url:https://news.google.com/rss/articles/cbmiqgfbvv95cuxotkhkzxdnmkpnv29iuzlhufrqd1zhdke4q2frbktua1oxmwnnyta5n2tjukp1sjdwqlk1z1v4dfvrtm1sckyyu1vkvljsqm9nefz6tllplxfbzxfhv2vwlw9ux3rirnn2dvh6uzrovlpqau5yy25ur252uvu5du1znvnzrglys2l1eg9ft0fxyvfpr1paafq2uhbqde5xnxp5ywf6eurnuzvuzw?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Lula participa de corrida do MEC em Brasília e defende investimento acima de 20% do PIB - GCMais",
+      "url_agregador": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNEFhbmJLVVF1NHdiMUhZZmE1V3JQeEdxWC01dUlna2c2aFAxRHJMZnBLZGh4TjFzWWpwMy1UTlI3elI0X1ZLY2pLaWtzMUVneFg1UXBoQkJubGloTkdWR3RWeTYyNUZwUFA4M0ZRRlhZVlVRYXFqN1NwMkI1c3ZiS3RLRTlHTzhMdnlZZHhqems0ZlpwX3ZTT19MbklRd1B5cklxWnBpSGRXdkF0V01sQklKR2I3ZS1Rb0lqZ1gwZEFqZ0hvREtN?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:esportes:lula participa de corrida do mec em brasilia e defende investimento acima de 20 do pib gcmais",
+        "url:https://news.google.com/rss/articles/cbmixwfbvv95cuxpnefhbmjlvvf1nhdimuhzzme1v3jqeedxwc01dulna2c2afaxrhjmznblzgh4tjfzwwpwmy1utli3eli0x1zly2plawtzmuvnefg1uxboqkjubglotkdwr3rwetyynuzwufa4m0zrrlhzvlvryxfqn1nwmki1c3zis3rlrtlhtzhmdnlzzhhqems0zlpwx3ztt19mbklrd1b5cklxwnbpsgrxdkf0v01sqklkr2i3zs1rb0lqz1gwzefqz0hvretn?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Lula participa de corrida e caminhada promovida pelo MEC em Brasília - O Estado CE",
+      "url_agregador": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPenNVbkZlMk02cnBGdXFUY2tkOFdLeGZWZ0w3WWtvNENiaW11c2tHN3BpU1BaNFZwdWd1MVdTNlRQd0NTMVppSFpEa3h6X3Q0V25qTERBdXRRV3gxU2J5cWtJVTh1eVlMalFJMUZteGV2R01QQ3c0VU84ZmJyR3R4V3dKTUtDcFQtMkd2c21CcjRMeWN3T3lCVTllNnM4MXNhV093NTBB?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:esportes:lula participa de corrida e caminhada promovida pelo mec em brasilia o estado ce",
+        "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxpennvbkzlmk02cnbgdxfuy2tkofdlegzwz0w3wwtvneniaw11c2thn3bpu1banfzwdwd1mvdtnlrqd0ntmvppsfpea3h6x3q0v25qterbdxrrv3gxu2j5cwtjvth1evlmalfjmuztegv2r01qq3c0vu84zmjyr3r4v3dktutdcfqtmkd2c21ccjrmewn3t3lcvtllnnm4mxnhv093ntbb?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Lula participa de corrida do MEC em Brasília com cerca de 7 mil inscritos - Muita Informação",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdVFyVm5QY2FXZVg1djhyWlp1MmJYNlBpV3JPNHB2ZVllbzBuTWFwSmRGbmNqbk9uOHhCZWM2ZllXRl83MmNmTHZPNVVxaUt4YVhQdER4MFJVdWFpQ2FjVlEwRHZfZHVyY21TNDdReFdqcDQ2Y29rN3I4Vl9RU2JwRE5jb2JCSjZyZ25rYWNkdUFOX1RNUmJRQjhreFRzbmRraU90eGxxRy1pRDE5Ukp0bVctQ28tUjhpdUYtQUdqdWNOTWs?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:esportes:lula participa de corrida do mec em brasilia com cerca de 7 mil inscritos muita informacao",
+        "url:https://news.google.com/rss/articles/cbmiwwfbvv95cuxodvfyvm5qy2fxzvg1djhywlp1mmjynlbpv3jpnhb2zvllbzbutwfwsmrgbmnqbk9uohhczwm2zllxrl83mmnmthzpnvvxaut4yvhqder4mfjvdwfpq2fjvlewrhzfzhvyy21tnddrefdqcdq2y29rn3i4vl9ru2jwre5jb2jcsjzyz25rywnkdufox1rnumjrqjhrefrzbmrrau90egxxry1prde5ukp0bvctq28tujhpduytqudqdwnotws?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Lula participa de corrida do MEC em Brasília - Rede 98",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbzgwWXdPMDdFb0lNTFVLcW1lZTFHdFhNNXFWVXdFOEp1X3pBMmZSXzA2UGk1elV5VmViUUJtLXZncV82OGJFWTR2V0JUdjBiQmhlZTZ2ekVycDROYXV4QkdHSzctY0doOUtSMUhXNWsxS2t5RmZ2MGQwVGc4YWluQ0xrcGpRVFpidXg0?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:esportes:lula participa de corrida do mec em brasilia rede 98",
+        "url:https://news.google.com/rss/articles/cbmiiwfbvv95cuxpbzgwwxdpmddfb0lntfvlcw1lztfhdfhnnxfwvxdfoep1x3pbmmzsxza2ugk1elv5vmviuujtlxzncv82ogjfwtr2v0judjbiqmhlztz2ekvycdroyxv4qkdhszcty0dooutsmuhxnwsxs2t5rmz2mgqwvgc4ywluq0xrcgprvfpidxg0?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Lula percorre 3 km em corrida do MEC ao lado de Janja e ministros em Brasília - Mais Goiás",
+      "url_agregador": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jMG42cXR3TG1XX0RVTEhoWXNjSzZwdGNCdFJ3UDF6OFJ5RVphMWVoS0prZDJhU2RQTFF6a1BFdXlhRVQ0MVc3NEdkV2kyRkMwSDhnbDNJX1RLSEY0ZS1JWEgzeTY4Ym9kZWtnQnMzNW5icng5Um9hZy0zbWJqQQ?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:esportes:lula percorre 3 km em corrida do mec ao lado de janja e ministros em brasilia mais goias",
+        "url:https://news.google.com/rss/articles/cbmifkfvx3lxte9jmg42cxr3tg1xx0rvtehowxnjszzwdgncdfj3udf6ofj5rvphmwvos0przdjhu2rqtff6a1bfdxlhrvq0mvc3nedkv2kyrkmwsdhnbdnjx1rlsey0zs1jwegzety4ym9kzwtnqnmznw5icng5um9hzy0zbwjqqq?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Lula Participa da Corrida e Caminhada MEC 2026 em Brasília - Jornal Brasília Capital",
+      "url_agregador": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWXl0YWdtTEUxa05sb3ZQUmE4REhqRENWRnoybWRkQ3BrRENwckhyVXA3Y0lOQ2dSb3FDdlYyVnNRcGNnZktvalppNnlrMWxMdFlDWTFZTXJYR3hfb1o4UlBONjlCSTB0Q2pRNlpzbGVkM2Q2U3o3NmVTSXZ5VnlCRm9mbEFKbzVVSFRSVnpR?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:esportes:lula participa da corrida e caminhada mec 2026 em brasilia jornal brasilia capital",
+        "url:https://news.google.com/rss/articles/cbmijgfbvv95cuxnwxl0ywdtteuxa05sb3zqume4rehqrenwrnoybwrkq3brrenwckhyvxa3y0loq2dsb3fddlyyvnnrcgnnzktvalppnnlrmwxmdfldwtfztxjyr3hfb1o4ulbonjlcstb0q2prnlpzbgvkm2q2u3o3nmvtsxz5vnlcrm9mbefkbzvvsfrsvnpr?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Ministério da Educação promove corrida e caminhada em Brasília com Lula - Paraná Urgente",
+      "url_agregador": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUVAzb2NPbkUwOC1YQy1qSTM5dzZlaDZGUTBEVmhpY2czRkpLZ0xIcFloNVpwc3VRWDA1VEYxV3JQOTNFdm0yTTBmbnhpdzhiRzFyMm1PVmlha2poUHk2aDREWWFrQ2lPYWl0ZDlibk92YnJDY2VXeUUza3g5LU0yLWRHamo0N1Q2dEFXMXZob0Y5X0tVR19xcEFUSm85NHVzS0ZqZHd5cldwc2k1cEtNUjlR?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:esportes:ministerio da educacao promove corrida e caminhada em brasilia com lula parana urgente",
+        "url:https://news.google.com/rss/articles/cbmisgfbvv95cuxpuvazb2npbkuwoc1yqy1qstm5dzzladzgutbevmhpy2czrkplz0xicflonvpwc3vrwda1veyxv3jqotnfdm0yttbmbnhpdzhirzfymm1pvmlha2pouhk2adrewwfrq2lpywl0zdlibk92ynjdy2vxeuuza3g5lu0ylwrhamo0n1q2defxmxzob0y5x0tvr19xcefusm85nhvzs0zqzhd5cldwc2k1cetnujlr?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Caminhada na Avenida Paulista reforça alerta sobre a vacinação de poliomiel - CNN Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNVVMMkNoZnRzdXc0cmlkVEZHQlpDT0xMOHBzVTk0d3NJb2VMMHRJRVAwTlFjMjFoT1I0YlRqRjZxSkdhc04tWTRmbjBreTFmTEhUZVJXNkNfSFVGYzJ4cG43NV9yQS1RUU13c21Mcnh3LUh1WURMNUNtWW5qd1dpckVfTzVZOTUyZ3dHa3YxYmxxOVJ2dnlaWUJVVG1MdW9uZ29xTVJERjJraFlJTi1HTVE5eHg?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:saude:caminhada na avenida paulista reforca alerta sobre a vacinacao de poliomiel cnn brasil",
+        "url:https://news.google.com/rss/articles/cbmitafbvv95cuxpnvvmmknoznrzdxc0cmlkvezhqlpdt0xmohbzvtk0d3njb2vmmhrjrvawtlfjmjfot1i0ylrqrjzxskdhc04twtrmbjbretfmtehuzvjxnknfsfvgyzj4cg43nv9yqs1ruu13c21mcnh3luh1wurmnuntww5qd1dpckvftzvzotuyz3dha3yxymxxovj2dnlawujvvg1mdw9uz29xtvjerjjrafljti1htve5ehg?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Brasil cria atlas genético do câncer para avançar no diagnóstico precoce e nos tratamentos personalizados - Âncora 1",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0tBMzY1VExjckE4dlVzaGJZZXRpTXVSV0pTM01DekdvNFo5Vkt4dEs0V2pSc2hqNExYZ3RIbzNVTTgzNnoxVmpsV3VONXFYU3lkMFBvTUNZdGI2OHYzN0tYWll0MFZ4ZUdObXJrT0c0eW5JOXdNWFhQMkt5ZDB4cDBZRFdDOHlkRDdRMjNTQ0JaXzVPUUp2RFZnSXZueDlmOVRSbXVqMDY4a2V6Y0VyaGxJb2JJQk5vNjJqQzJ1dElvQ08yeU42dFJ3?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:saude:brasil cria atlas genetico do cancer para avancar no diagnostico precoce e nos tratamentos personalizados ancora 1",
+        "url:https://news.google.com/rss/articles/cbmiygfbvv95cuxpx0tbmzy1vexjcke4dlvzagjzzxrptxvsv0ptm01dekdvnfo5vkt4des0v2psc2hqnexyz3ribznvttgznnoxvmpsv3vonxfyu3lkmfbvtunzdgi2ohyzn0tywll0mfz4zudobxjrt0c0ew5joxdnwfhqmkt5zdb4cdbzrfddohlkrddrmjntq0jaxzvpuup2rfznsxzuedlmovrsbxvqmdy4a2v6y0vyagxjb2jjqk5vnjjqqzj1delvq08yeu42dfj3?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026 - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT2thbkVOTzl3WEtVbHpnRkExX0tfZXQxTVVWUE5vY1BjVjhpRmdCckoyLVdOWVNqZWw2N3FOZzBQaC1pTUR4NVRaYW5IMkdBZGZjaThaQW1uWk5aQVFsUnY4S0VCRGtFLXZnXzUyWi1JREZVWFBFdVRKYlAzYlppSTJjSjFOODhZNVdTdXJYUGhTaGdWMWwyTTZpdE1McHBnMm1FT1NzaTN3bGItSl9GYlZXb2F0MEstTkJr?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:saude:rio de janeiro registra mais de 20 mil casos de covid 19 em 2026 agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmiuwfbvv95cuxnt2thbkvotzl3wetvbhpnrkexx0tfzxqxtvvwue5vy1bjvjhprmdcckoylvdowvnqzww2n3fozzbqac1ptur4nvrayw5imkdbzgzjathaqw1uwk5aqvfsuny4s0vcrgtflxznxzuywi1jrezvwfbfdvrkylazylppstjjsjfoodhznvdtdxjyughtagdwmwwyttzpde1mchbnmm1ft1nzatn3bgitsl9gylzxb2f0mesttkjr?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Dinamarca pode inspirar Saúde no Brasil com ecossistema de inovação - Blog do Amarildo",
+      "url_agregador": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQWlHTVRwR3ZETnpCSW9hQzJJTEpnR29nVmhWUWE0QUhOOGtDckRoSURMMUp5WkJycy1rbTYzeGRna3lZR1pqWFZjdzBDdXQ2aVRmaVhONzFpeE83dzR2MDVWMkVjeTJicGh6YWNONmxMWUcyVXJneHE0akRqbUJjekNlYmFyVFJ4LU9PVVBlZXdWMDhWNXg1M1R2NU1YakU?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:saude:dinamarca pode inspirar saude no brasil com ecossistema de inovacao blog do amarildo",
+        "url:https://news.google.com/rss/articles/cbminwfbvv95cuxqqwlhtvrwr3zetnpcsw9hqzjjtepnr29nvmhwuwe0quhoogtdckrosurmmup5wkjycy1rbtyzegrna3lzr1pqwfzjdzbddxq2avrmavhonzfpee83dzr2mdvwmkvjetjicgh6ywnonmxmwucyvxjnehe0akrqbujjeknlymfyvfj4lu9pvvblzxdwmdhwnxg1m1r2nu1yaku?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Câncer de próstata mata 50 homens por dia no Brasil; especialista orienta sobre exames e prevenção - A Gazeta SBS",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRGdBTHJDRU1JS09ocVBLZGZjTXZndzVSZ0ZTcjBRWk04bjRyZS1DS2hYcGxYSjlURkZYbW9vVlJ3OUM3bnlEU1d4SUxGeTFrc0Q2TGZHZ3Z4OWl0RGV1VVFwSHdQR0JTWXpYTnFnd1lvZ3dnR1hWSHQydmpETzdWMkF2V1pSdnNDLVZqUW9FOU9WRkVYbFM1Z3ZRaTZhbkhyazJQd3dscXJkTmZKV0J4SjN1WkR0cURESnF4T05OWkY?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:saude:cancer de prostata mata 50 homens por dia no brasil especialista orienta sobre exames e prevencao a gazeta sbs",
+        "url:https://news.google.com/rss/articles/cbmiwafbvv95cuxprgdbthjdru1js09ocvblzgzjtxzndzvsz0ztcjbrwk04bjryzs1ds2hycgxysjlurkzybw9vvlj3oum3bnleu1d4suxgetfrc0q2tgzhz3z4owl0rgv1vvfwshdqr0jtwxpytnfnd1lvz3dnr1hwshqydmpetzdwmkf2v1psdnndlvzquw9fou9wrkvybfm1z3zratzhbkhyazjqd3dscxjktmzkv0j4sjn1wkr0curesnf4t05owky?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Diretor da OMS pede que EUA suspendam sanções contra Cuba após piora na saúde - Brasil 247",
+      "url_agregador": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeDJEOHRlOG1ySXVHQmxvZTYtaU9PcFZZWWlwNFM0cHdJS0dSRnpXLWF6R1dyMTQ5dUhMYl9VUWlDX0hxZ0RScWZSVm12WjFlRmpBbEl4aXZhc2draEt3TnVHLWRaQUR2Ul9tN24waE9HU3R0SkxJRWJZOEp5bkl1bkRTUHFoS0R1a3A0OUtlcHVqb1RvRVlYS1J4cDBQd1NtSTNzQ1ByZGlVbnJ1djJN?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:saude:diretor da oms pede que eua suspendam sancoes contra cuba apos piora na saude brasil 247",
+        "url:https://news.google.com/rss/articles/cbmirwfbvv95cuxnedjeohrlog1ysxvhqmxvztytau9pcfzzwwlwnfm0chdjs0dsrnpxlwf6r1dymtq5duhmyl9vuwldx0hxz0rscwzsvm12wjflrmpbbel4axzhc2draet3tnvhlwraqur2ul9tn24wae9hu3r0skxjrwjzoep5bkl1bkrtuhfos0r1a3a0outlchvqb1rvrvlys1j4cdbqd1ntstnzq1byzglvbnj1djjn?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Novo centro de pesquisa investiga envelhecimento e saúde no Brasil - planetaosasco.com",
+      "url_agregador": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV2M3czRuNWNKT0Nxak1tVFgzTmxKZ1BKUmRNYlBnYVFPSGthdEdtMjRLay02Si1WRWZPaUllYmN3cGM2YzYtNU9iZEJpS1ZhV3htUWR1b2VFYm1pNHIxZnJrYmpUSEZ1el80NHNsWk1NZWVsZi1BeUkwbUxrRVd5YlpGd2JZeFQxcGZ1ZXI0UGNOMWUtTFVDT1V2T0VCdFZ4S0Y4TGI0dEJKZjF4ZGg5aHhn?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:saude:novo centro de pesquisa investiga envelhecimento e saude no brasil planetaosasco com",
+        "url:https://news.google.com/rss/articles/cbmisgfbvv95cuxov2m3czrunwnkt0nxak1tvfgztmxkz1bkumrnylbnyvfpsgthdedtmjrlay02si1wrwzpaullymn3cgm2yzytnu9izejps1zhv3htuwr1b2vfym1pnhixznjrympusez1el80nhnswk1nzwvszi1beukwbuxrrvd5ylpgd2jzefqxcgz1zxi0ugnomwuttfvdt1v2t0vcdfz4s0y4tgi0dejkzjf4zgg5ahhn?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "TCU manda Saúde reaver R$ 7 milhões pagos a ONG acusada de desviar emendas - Metrópoles",
+      "url_agregador": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd010cHVIWmlOSHRuNW10Z0RSMGM2TmlJMEx4UlJMWlFBYlNhZHl0anUwV29YTDVpeS15MFUyYWo1ai01dDVYeDkyN2JyZlpGLUgwcXRIZTRlTWhONU1nMzlrc0o0cENTRDJNU1c0aXBLX1B6WVc4RVZFUTlMaDFUMDBtX1ExdW9TVncwUTJabV9HTXR0QkxJel9keURoTVVRYlVPY0VBcHVNLXdlS0UybnFoWmItNFJmRm44XzRB?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:saude:tcu manda saude reaver r 7 milhoes pagos a ong acusada de desviar emendas metropoles",
+        "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxqd010chviwmloshrunw10z0rsmgm2tmljmex4uljmwlfbylnhzhl0anuwv29ytdvpes15mfuyywo1ai01ddvyedkyn2jyzlpglugwcxriztrltwhonu1nmzlrc0o0centrdjnu1c0axblx1b6wvc4rvzfutlmadfumdbtx1exdw9tvncwutjabv9htxr0qkxjel9keurotvvrylvpy0vbchvnlxdls0uybnfowmitnfjmrm44xzrb?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Brasil — Bolsonaro apresenta melhora no estado de saúde, diz boletim - Prensa Mercosur",
+      "url_agregador": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeWU4ODRIMXZvVTJYUHpoU004SnBMWkRPZWZjU1Njak5lcVR4SlRMU0FyRWhzZXFfN3hpbE5UajAzYU9SZHFKeV9jV3JlbUdSS0pQVzlseFZFQndxWWhMU1A1ak9ndThTS294dzRJQ0FfdE9tLXo2ekpSOUlTRVB0VUZ5TWxjVW5NYXNmejdoMTg3aUNYUjRPLXhsb2NzUzhmR3VCYzN4MA?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:saude:brasil bolsonaro apresenta melhora no estado de saude diz boletim prensa mercosur",
+        "url:https://news.google.com/rss/articles/cbmipwfbvv95cuxpewu4odrimxzvvtjyuhpou004snbmwkrpzwzju1njak5lcvr4slrmu0fyrwhzzxffn3hpbe5uajazyu9szhfkev9jv3jlbudss0pqvzlsefzfqndxwwhmu1a1ak9ndthts294dzrjq0ffde9tlxo2ekpsoultrvb0vuz5twxjvw5nyxnmejdomtg3aunyujrplxhsb2nzuzhmr3vcyzn4ma?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Em Brasília, Vilela busca recursos federais para fortalecer a saúde de Aparecida - Diário da Manhã",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVEtTc1JaWTBObGpFVHJOS0h1elUzcWFmTldLZzJITDl1MDY0UGRkV0l4REZwR3NZUTF3OUNEOGFpamU2ZlRjWHZ1NFJhWHBmRUJfUmpvNVozTi01S1VOOHRFMW94a1JzcGNXQkhTWW5Tb2Z2UEVlNlAwdEwzZS1PM3hwMEt0ak9OTUtGVU5qcThOcGQ4VWVmLTF0cjZ0U1lvSFpJQzhBOWhfMHBfd2oxanZvdE9McXMzbHRKMjZFS0R4M0Vzb1RKVEtIVHlDYURkRkZIQw?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:saude:em brasilia vilela busca recursos federais para fortalecer a saude de aparecida diario da manha",
+        "url:https://news.google.com/rss/articles/cbmi1afbvv95cuxovettc1jawtbobgpfvhjos0h1eluzcwfmtldlzzjitdl1mdy0ugrkv0l4rezwr3nzutf3ouneogfpamu2zlrjwhz1nfjhwhbmrujfumpvnvozti01s1voohrfmw94a1jzcgnxqkhtww5tb2z2uevlnlawdewzzs1pm3hwmet0ak9otutgvu5qcthocgq4vwvmltf0cjz0u1lvsfpjqzhbowhfmhbfd2oxanzvde9mcxmzbhrkmjzfs0r4m0vzb1rkvetivhldyurkrkziqw?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Atividade física ao ar livre: quais cuidados tomar? - Capital News",
+      "url_agregador": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdGRsd2k1MkZWaDR6aVJLTHBBY1JfUFNlOUJMNVc2bkVrdHhBeWZvajRTRHZQZUZrOWxvUGhtVEI3MG9KbllwS2hKd3dEVkdhWTdueWRVZ3NXWGVXX3F4bl9tblVIWHA1TUNhT3EybjN1NWN4UjY1cWdOVHRzb1hCRGowVEl2d1l2ZV8zYTZrNWZkajNZY1NHc1h5RTltUVdMQmRKMzJZajVzQlVm?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:fitness:atividade fisica ao ar livre quais cuidados tomar capital news",
+        "url:https://news.google.com/rss/articles/cbmirafbvv95cuxqdgrsd2k1mkzwadr6avjlthbby1jfufnloujmnvc2bkvrdhhbewzvajrtrhzqzuzrowxvughtvei3mg9kbllws2hkd3devkdhwtduewrvz3nxwgvxx3f4bl9tblviwha1tunht3eybjn1nwn4ujy1cwdovhrzb1hcrgowvel2d1l2zv8zytzrnwzkajnzy1nhc1h5rtltuvdmqmrkmzjzajvzqlvm?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Palmeiras comemora tetracampeonato da Libertadores em festa - futebolnews.com.br",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTRwVVZRcmRRbzhxMWZwS0VIbjBSV2NOcGtrbmRka28ycHI3WGdxOEp1cWY3NG1TalFLVU1FaEhiaXFyRjBmM0kxLWhqOVAwT3FyRnpGd3FmVXdCY3VsTWJTQVhLNUtYeXZJaUctc1hoUHBzeTd3R1lsTHpLR1JSRHBKNXZmSURh?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:fitness:palmeiras comemora tetracampeonato da libertadores em festa futebolnews com br",
+        "url:https://news.google.com/rss/articles/cbmiiafbvv95cuxqztrwvvzrcmrrbzhxmwzws0vibjbsv2nocgtrbmrka28ychi3wgdxoep1cwy3ng1talflvu1faehiaxfyrjbmm0kxlwhqovawt3fyrnpgd3fmvxdcy3vstwjtqvhlnutyexzjauctc1houhbzetd3r1lsthplr1jsrhbknxzmsurh?oc=5"
+      ]
+    },
+    {
+      "pilar": "pet",
+      "titulo": "Eixão Norte recebe feira gratuita de adoção de pet neste domingo (29/11) - Metrópoles",
+      "url_agregador": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHZvNHlZME5NQUk5YVF1NnFRUmNuOWFuSnFIdW93bGNLNXo3YVJEVUZzOUVaRjVPeTVoU3h6R2JsV1JGQ1UxV0o0azAteXY0OTJSTFJVdFF0SXdhRUhLOHhOcHI2T3JBOHIyRkxQblNCUkd5UDZKQ2p6M0ZfMHRNRG1xbHo0dUFWS2xoUGZoZThrS3hwOEkzVmdWSnF5OTk3bTVxdXhyUTRjb0Vidlh2dDFJd2I?oc=5",
+      "registrado_em": "2026-11-29T18:38:49+00:00",
+      "chaves": [
+        "title:pet:eixao norte recebe feira gratuita de adocao de pet neste domingo 29 11 metropoles",
+        "url:https://news.google.com/rss/articles/cbmitafbvv95cuxobhzvnhlzme5nquk5yvf1nnfrumnuowfusnfidw93bgnlnxo3yvjevuzzouvarjvpetvou3h6r2jsv1jgq1uxv0o0azatexy0otjstfjvdff0sxdhruhlohhochi2t3jbohiyrkxqblncukd5udzkq2p6m0zfmhrnrg1xbho0dufws2xougzozthrs3hwoekzvmdwsnf5otk3btvxdxhyutrjb0vidlh2ddfjd2i?oc=5"
       ]
     }
   ]
