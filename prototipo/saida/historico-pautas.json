@@ -1,7 +1,7 @@
 {
-  "atualizado_em": "2026-12-07T23:44:28+00:00",
+  "atualizado_em": "2026-12-08T21:53:04+00:00",
   "retencao_dias": 30,
-  "total_registros": 1305,
+  "total_registros": 1349,
   "registros": [
     {
       "pilar": "pet",
@@ -13051,6 +13051,446 @@
       "chaves": [
         "title:esportes:davi lucas souza machado brasilia basquete confederacao brasileira de basketball cbb",
         "url:https://news.google.com/rss/articles/cbmit0fvx3lxtfa5elvuvzl3qzr4zddnawvtc2fjvs1hndf0u2pnreq1tknhtedprge3b0o5uxvgvncyzndesvn5nw1jzu5pqu9ob2j6mkjpykk?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Estudo indica que creatina não altera níveis de gordura no sangue - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUGNOdmRsTzlWWGRzRGF1N0xkSTc1NWN1UGNhdGRSWHVrMnl5b01RbHliYkVSWFdWclZWaERCb0JBVWRUSmdsakdNUEFZdFdPcGRKU0JMRDl3X2NMbEVXVW9uS3h0NU8tRXhCT1poQXZXY1ZPUk1zWEkwMVJRWG9ob25CRWRMam5FUkdiMnlmOEo5U0F5RDBrUHVCa3VYRmJWa0FKQVRQOFZFMzNXSy13d19jNjV6cWtCNHQtdQ?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:fitness:estudo indica que creatina nao altera niveis de gordura no sangue agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmivafbvv95cuxougnodmrstzlwwgrzrgf1n0xkstc1nwn1ugnhdgrswhvrmnl5b01rbhliykvswfdwclzwaercb0jbvwrusmdsakdnuefzdfdpcgrku0jmrdl3x2nmbevxvw9us3h0nu8trxhct1poqxzxy1zpuk1zwekwmvjrwg9ob25crwrmam5fukdimnlmoeo5u0f5rdbruhvca3vyrmjwa0fkqvrqofzfmznxsy13d19jnjv6cwtcnhqtdq?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "A gigante do setor, ABC Fitness, adquire a Next Fit e fortalece sua liderança no mercado de tecnologia para fitness na América Latina e no mundo. - Jornal de Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNRmtqZlFRTmdNZmlHQWhTTmxtSGY4R29wQjRHdV9pa1BTa0QxZ1JHRjB6V2FyRDFRWEdQRjM3d192SzNrVHg1cDVTNFJULXk4b0RuUzZFaEhTMEd6WEE3WUNqWUFzUWwycXNlYXB6LXJOOURKcFdSSGpwa1RFU0JtQVdQMnk2RHhnUk13Y1d6LVFIaFNub254bE95ZGwwMlpSQW9iVEROTVRKVWsxa2N6YXJ5SVVlVTgzQngxdmR5QTN1b3NhN2YxdzBlcWYxZHQ3SlhQSWs4Z0pyZVpQS2M0SHRrZ3ZLeHRwWm5SM1BJbWphZzNhbVM2cnMtNmRwVjZJRDYyTzlxczlCdTNweXpkUk8zT3dob2F3alVOWTZ2NFd6cHZHaVRjQk93VQ?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:fitness:a gigante do setor abc fitness adquire a next fit e fortalece sua lideranca no mercado de tecnologia para fitness na america latina e no mundo jornal de brasilia",
+        "url:https://news.google.com/rss/articles/cbmiqwjbvv95cuxnrmtqzlfrtmdnzmlhqwhttmxtsgy4r29wqjrhdv9pa1bta0qxz1jhrjb6v2fyrdfrwedqrjm3d192sznrvhg1cdvtnfjulxk4b0ruuzzfaehtmed6wee3wunqwufzuwwycxnlyxb6lxjoourkcfdssgpwa1rfu0jtqvdqmnk2rhhnuk13y1d6lvfiafnub254be95zgwwmlpsqw9iverotvrkvwsxa2n6yxj5svvlvtgzqngxdmr5qtn1b3nhn2yxdzblcwyxzhq3slhqsws4z0pyzvpqs2m0shrrz3zlehrwwm5sm1bjbwphzznhbvm2cnmtnmrwvjzjrdyytzlxczlcdtnwexpkuk8zt3dob2f3alvowtz2nfd6chzhavrjqk93vq?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Bicheiro foi morto em estacionamento de shopping ao sair da academia no Rio - CNN Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVTRxX2tiWEh4dFllbU1Va3dxMnBGWnVYRVBXc3NJVHhzRXg1R3dqaFhmZmpfbzhob0RuTlo1T0tzd2xWRTZsRmsyR05BZV9Gd01SOTFzcnNNcGpsclRtQlhuNzBMMk1zWWVqQ1FjOVFjY1MtaDlNd2hrck1fcTB3al9wWXFfLTRJOTZwZ3FqZnR3em5UTWlXUGZ2aVdmMDQ3MTV3c19JQXVfX1lOVWRPS3c0bDc4aTBERmxLTTJjeXc5Z0E?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:fitness:bicheiro foi morto em estacionamento de shopping ao sair da academia no rio cnn brasil",
+        "url:https://news.google.com/rss/articles/cbmiwwfbvv95cuxqvtrxx2tiweh4dfllbu1va3dxmnbgwnvyrvbxc3njvhhzrxg1r3dqafhmzmpfbzhob0rutlo1t0tzd2xwrtzsrmsyr05bzv9gd01sotfzcnnncgpsclrtqlhunzbmmk1zwwvqq1fjovfjy1mtadlnd2hrck1fctb3al9wwxffltrjotzwz3fqznr3em5utwlxugz2avdmmdq3mtv3c19jqxvfx1lovwrps3c0bdc4atbermxlttjjexc5z0e?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Palmeiras transforma CT e hotel no Qatar em extensão da Academia de Futebol - Notícias ao Minuto Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVGF4ZEp0c190X0NRT2hpcW1RN1BYRVhxTDUzNjBlVF9TaVF6eWNzSThTRDVBUmtmQ2pTNFlkZmFvSkJvZGprLUlnWG5QSWg5d1U1TGItaUluNjhjSFRBeGotWjhIb0Z1dmFyeEFpQjlLVDNIVUQxYkJ6RzdfVjFxWVFlZ0huMUZLLUFkU1ZfbGdrbUowT2llbGQ5SDBoeGRIQl9wTzFrZFBOa1g5S2lpYXpGcl9SQWFrSW1tWmtrNFVnNDlURnc?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:fitness:palmeiras transforma ct e hotel no qatar em extensao da academia de futebol noticias ao minuto brasil",
+        "url:https://news.google.com/rss/articles/cbmixgfbvv95cuxnvgf4zep0c190x0nrt2hpcw1rn1byrvhxtduznjblvf9tavf6ewnzsthtrdvbumtmq2ptnflkzmfvskjvzgprlulnwg5qswg5d1u1tgitaulunjhjsfrbegotwjhib0z1dmfyeefpqjllvdnivuqxykj6rzdfvjfxwvflz0humuzllufku1zfbgdrbuowt2llbgq5sdboegriql9wtzfrzfboa1g5s2lpyxpgcl9sqwfrsw1twmtrnfvnndlurnc?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "CONTEÚDO SENSÍVEL: Vinicius Drumond foi executado na garagem de academia da Barra - SRzd",
+      "url_agregador": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSU9KTzF5VlZLLUx0RTFpWU9WekRjWDI0M0pnMlZzek9Ib2RYZHJjZzhKazlIU2JTV1J0Ymo5Z0Q0OTg3YWRPeTlkOE1CQkYwMkRfWWZTaFNYMFB4NS1TS1oyS2hYX1lEMzAtUWljVUk3a2hWbjVIMjVyMzhVZVVsNmVSZEZtT2JxbnBXckk2Uy1ya1c4c0RkMjU1aGp1NHU2d3V6Q3Rhdm4zM1I0TFFB?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:fitness:conteudo sensivel vinicius drumond foi executado na garagem de academia da barra srzd",
+        "url:https://news.google.com/rss/articles/cbmirwfbvv95cuxpsu9ktzf5vlzllux0rtfpwu9wekrjwdi0m0pnmlzzek9ib2ryzhjjzzhkazliu2jtv1j0ymo5z0q0otg3ywrpetlkoe1cqkywmkrfwwztafnymfb4ns1ts1oys2hyx1lemzatuwljvuk3a2hwbjvimjvymzhvzvvsnmvszeztt2jxbnbxckk2uy1ya1c4c0rkmju1agp1nhu2d3v6q3rhdm4zm1i0tffb?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Operação Catar: Palmeiras recria Academia de Futebol em hotel de luxo e treina em base da Argentina - UOL",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVmpsYlQ3dDdpdVRGYnhfNlE3anl3UHBueG5rcW5RdzA3aTBUZjM4anpxeWdBVnFLSng5bWFkSy1iYnJtdmhpcjlGbEwzREd0V29RTlMzY1FpaEFZemVROXVnQ0xUZ1BLM1hjMXlUV1pwbl96U3BHcUc1YzhxZTYyVmhpSW5EQUk4MFhNOWlaRFlHckdZZktnQURPUExDN09XYlU3LXh2Q3BtMlkxVVpPQ00wUGNYZ210MmRGenVJQ2RMS29wUDVkWQ?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:fitness:operacao catar palmeiras recria academia de futebol em hotel de luxo e treina em base da argentina uol",
+        "url:https://news.google.com/rss/articles/cbmiyafbvv95cuxnvmpsylq3dddpdvrgynhfnle3anl3uhbueg5rcw5rdza3atbuzjm4anpxewdbvnflsng5bwfksy1iynjtdmhpcjlgbewzred0v29rtlmzy1fpaefzemvroxvnq0xuz1blm1hjmxluv1pwbl96u3bhcuc1yzhxztyyvmhpsw5equk4mfhnowlarflhckdzzktnqurpuexdn09xylu3lxh2q3btmlkxvvppq00wugnyz210mmrgenvjq2rms29wudvkwq?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Herdeiro do jogo do bicho é executado com tiro na cabeça ao sair de academia em shopping no Rio de Janeiro - Gazeta de São Paulo",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMmVaVEs3aGZjcGVFUHZ6ZlFUbFZCLWEtdGtQSnVqVndQYlZmNzZBZ3kzUHpldmJqZWNlMldVdXdna3hlLWIybWJ0UTNXcnNOcU45QlBZc1lSVjZlWmE1SG5fYUtrSG1FQzM2MzZvbnRpTFljSnhQR0NCQ3pOSjZjT3lyd1BjSTNUUHJaQ2psa0g1dmJscFJlOXZpZ3k1SzlpYVhXRXZvZUN4SHNiTjJGeDZnMDZHM0hoc1dlWEtQcV9CNmJfVVpIS0Q4cE93WmRDUzFhaDAybWJwQQ?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:fitness:herdeiro do jogo do bicho e executado com tiro na cabeca ao sair de academia em shopping no rio de janeiro gazeta de sao paulo",
+        "url:https://news.google.com/rss/articles/cbmi2gfbvv95cuxommvaves3agzjcgvfuhz6zlfubfzclwetdgtqsnvqvndqylzmnzzbz3kzuhpldmjqzwnlmldvdxdna3hllwiybwj0utnxcnnocu45qlbzc1lsvjzlwme1sg5fyutrsg1fqzm2mzzvbnrptfljsnhqr0ncq3posjzjt3lyd1bjstnuuhjaq2psa0g1dmjscfjloxzpz3k1szlpyvhxrxzvzun4shnitjjgedznmdzhm0hoc1dlwetqcv9cnmjfvvpis0q4ce93wmrduzfhadaybwjwqq?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Luana Piovani critica Virginia por bate e volta com jatinho - CNN Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYXpNd2tTMUdzWkpFYjhPNjRsZ1FQUExMVFRmaTZOVVdRQWNlY1FJVU1VbFFQbTJEbnRiRThMbUhiSG0xZi15ZTZMTjQxeW9RRndZVllLZU80WTZheWNfVkdKQk9kZHgtMHE2eFZCUy1yWTUzX2tpazM2cU1odXhJcUIyUHkxb3EzOEJUQ1RWUDFReFJkVTFnQ2VFaUphZ3dQOWFCVnNUcXlDLVIzbWRJOXdvN01mNUpINUl3?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:fitness:luana piovani critica virginia por bate e volta com jatinho cnn brasil",
+        "url:https://news.google.com/rss/articles/cbmiuwfbvv95cuxpyxpnd2ttmudzwkpfyjhpnjrsz1fquexmvfrmatzovvdrqwnly1fjvu1vbffqbtjebnrirthmbuhisg0xzi15ztzmtjqxew9rrndzvlllzu80wtzhewnfvkdkqk9kzhgtmhe2efzcuy1ywtuzx2tpazm2cu1odxhjcuiyuhkxb3ezoejuq1rwudfrefjkvtfnq2vfauphz3dqowfcvnnucxldlvizbwrjoxdvn01mnupinul3?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Virginia Fonseca recebe críticas por pegar jatinho só para ir à academia - CNN Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUpWS1pKeWRHS1dxaEJrNkp2WUZvMGRkWUp0bThNVXRoQzZPTDZXYzE3QnFSN09icGJfV3dMdXJRUEdvUkd1ZUFGTldpLUVyRVNTa2E4Wlp2dTk0a1B0Sld6Ung3OHd3V2xnRjFtc3lKM1UtRnJYUnhNNkpSclJzY0JVempsVUs5VTkyX1BCeGR3aFNpblZvYTlnWGFVYmkzaENZbkpCM2ItcGtUSjJRMUFvRFJQZnFmRk93?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:fitness:virginia fonseca recebe criticas por pegar jatinho so para ir a academia cnn brasil",
+        "url:https://news.google.com/rss/articles/cbmiuwfbvv95cuxoaupws1pkewrhs1dxaejrnkp2wuzvmgrkwup0bthnvxroqzzptdzxyze3qnfsn09icgjfv3dmdxjruedvukd1zufgtldpluvyrvnta2e4wlp2dtk0a1b0sld6ung3ohd3v2xnrjftc3lkm1utrnjyunhnnkpscljzy0jvempsvus5vtkyx1bcegr3afnpblzvytlnwgfvymkzaenzbkpcm2itcgtusjjrmufvrfjqznfmrk93?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Bicheiro Vinicius Pereira Drumond é executado ao sair de academia na Barra da Tijuca - Rádio Itatiaia",
+      "url_agregador": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSmI2WmZtdVZwV25FNGM2YVVkVjlrc0ZlbTR3U21YMkttYkIxTnRjRXhGZHdtVUN4d1ZTUV8xbW9QeVJzZnFqemh4Z0VqWTdBN0dmTDNYVk5rbnpXWGYzRzI3ZEpOcFNQTlZoQmIzdGQ1S2Y2OE55bjRxSXMwVXUybzZVbWFTRWJabjF4Skx2SGtVdDItMXNHWjdBSlZubG1SQnItclBWX3NtamdxTG5id2lzaGVxY0ZqemRXS1BmLUhWdGJ2Y1cyZ1pUTm00UQ?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:fitness:bicheiro vinicius pereira drumond e executado ao sair de academia na barra da tijuca radio itatiaia",
+        "url:https://news.google.com/rss/articles/cbmizgfbvv95cuxnsmi2wmztdvzwv25fngm2yvvkvjlrc0zlbtr3u21ymkttykixtnrjrxhgzhdtvun4d1ztuv8xbw9qevjzznfqemh4z0vqwtdbn0dmtdnyvk5rbnpxwgyzrzi3zepocfnqtlzoqmizdgq1s2y2oe55bjrxsxmwvxuybzzvbwftrwjabjf4skx2sgtvdditmxnhwjdbslzubg1sqnitclbwx3ntamdxtg5id2lzagvxy0zqemrxs1bmluhwdgj2y1cyz1putm00uq?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Palmeiras replica estrutura da Academia no Catar para Copa Intercontinental - Agora Litoral",
+      "url_agregador": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSUpPbUM2UENLaUV4VzBXb2tPeTd0dHowZVRSWWtGeTNSQnQtZGtTWlUyMjVvcEJoY19HZDRfR2V1di1Ma0FBSEtwY0lZOUlqLW1kb2pONnM3bTZTMHVIQjBlN016TnBEQmlwdEE2V0RxUUlKcW1rY2JhQjFwODA3a3ZKcW9MdlZod1JhaEpZbmpQaEJqcGJBMGRWOWJZTUhCdDlvMXppQV94eDhYOFlXcWdOQ2VvcUtJbndkdXJCOXhfRWdaU1k3X2hNdk5kalU?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:fitness:palmeiras replica estrutura da academia no catar para copa intercontinental agora litoral",
+        "url:https://news.google.com/rss/articles/cbmizwfbvv95cuxpsuppbum2uenlauv4vzbxb2tpetd0dhowzvrswwtgetnsqnqtzgttwluymjvvcejoy19hzdrfr2v1di1ma0fbsetwy0lzoulqlw1kb2ponnm3btztmhviqjbln016tnbeqmlwdee2v0rxuulkcw1ry2jhqjfwoda3a3zkcw9mdlzod1jhaepzbmpqaejqcgjbmgrwowjztuhcddlvmxppqv94edhyoflxcwdoq2vvcutjbndkdxjcoxhfrwdau1k3x2hndk5kalu?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Hotel luxuoso e casa da Argentina na Copa: como Palmeiras recria a Academia de Futebol no Catar - ge",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcFJqZENyN1V0VVdZdEd6dmdlUWZOd2h6MF9nYVFKSG5lbG1YN3FSQ1VrbFgxNzNDTzBOWGVHSFp4aTBHWGJTRFdReWhRakpWRGhkWWZHbElrWE5iOFQyRDRvNEJlNWpmQXU3Vk00elFPdUw5RmlCdVltODRKY1NOLVAyTkZRNU94aU1WNGpPdllidUZxbjJlN25JRzZoMDJ0aEdoU1dYcmtOdnVNNXpySTg5eGhrSmJsQ0pyTXh5MEJJc1hrN3VJcklQUEJOLW1jOWV6dVZ4b21SOXF2OUZqSnB3WmswZGZ5bm9LU1Bob1NRR01hdVFR0gGGAkFVX3lxTE5wWGF5cjE0bTZUVFpBdTlDREUzRVlkTG0tbUg1eXowVEpBcGdsTGVEbmhibVctRkZ4Yjh4NmIzMHE0Q3lZS2VkaEU0ejEyNmJ0bE93QnFuMU1RS2tPYjM4ekFqaTE2cXl4Qy1MS284ZFhnNjhmQ2U4bzVqRlE5c1NhMUtQRlpvcWFtTUVOMi1MRmV6MmpYQ0cxeFdqVlZjdEJrc2lrYUdxZ2xPb3QtOGlJYzdJUW5HNFYzQVRVa0F0NjlQWW9MYlFlRWU2MEFlYUpvUTNWSk5oTDZ3bjN3M0NTOHZzSW1lVjNjRkFhNl84SFZLbmlkdkFjNkNRMjRmdlNhQ2xzNmc?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:fitness:hotel luxuoso e casa da argentina na copa como palmeiras recria a academia de futebol no catar ge",
+        "url:https://news.google.com/rss/articles/cbmi9wfbvv95cuxncfjqzenyn1v0vvdzded6dmdluwzod2h6mf9nyvfksg5lbg1yn3fsq1vrbfgxnzndtzbowgvhsfp4atbhwgjtrfdrewhrakpwrghkwwzhbelrwe5iofqyrdrvnejlnwpmqxu3vk00elfpduw5rmlcdvltodrky1nolvaytkzrnu94au1wngppdlliduzxbjjln25jrzzomdj0aedou1dycmtodnvnnxpystg5eghrsmjsq0pytxh5mejjc1hrn3vjcklquejolw1jowv6dvz4b21soxf2ouzqsnb3wmswzgz5bm9lu1bob1nrr01hdvfr0gggakfvx3lxte5wwgf5cje0btzuvfpbdtldreuzrvlktg0tbug1exowvepbcgdstgvebmhibvctrkz4yjh4nmizmhe0q3lzs2vkaeu0ejeynmj0be93qnfumu1rs2tpyjm4ekfqate2cxl4qy1ms284zfhnnjhmq2u4bzvqrle5c1nhmutqrlpvcwfttuvomi1mrmv6mmpyq0cxefdqvlzjdejrc2lryudxz2xpb3qtogljyzdjuw5hnfyzqvrva0f0njlqww9mylflrwu2meflyupvutnwsk5otdz3bjn3m0ntohzzsw1lvjnjrkfhnl84sfzlbmlkdkfjnknrmjrmdlnhq2xznmc?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Mostra se Rasgum ocupa o CCBB Brasília com música da Amazônia - Agita Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVVyVkxaZFRaems2T0p2aVVpclZjeTJiVHFZbFpYSXVSTEtCS1gwMGNlLTExRGFxczlhVV8yM2dpMXkyWjdRQlZab0xJR2NTanQ5am5JUFhKMWhjNm9sY0Z1X3Y0aHh6RV9mUmV0VUV5OHFIWnBHZHpLVENfYzFJMHh4YXBhbWRIWE1MSzc2TlFhV2lTeEZiT1F2d3pOdzBWVTJJcGlicHpUZmhFamc?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:lazer:mostra se rasgum ocupa o ccbb brasilia com musica da amazonia agita brasilia",
+        "url:https://news.google.com/rss/articles/cbmirgfbvv95cuxqavvyvkxazfraems2t0p2avvpclzjetjivhfzbfpysxvstetcs1gwmgnlltexrgfxczlhvv8ym2dpmxkywjdrqlzab0xjr2ntanq5am5jufhkmwhjnm9sy0z1x3y0ahh6rv9mumv0vuv5ohfiwnbhzhplvenfyzfjmhh4yxbhbwriwe1mszc2tlfhv2lteezit1f2d3podzbwvtjjcglichpuzmhfamc?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Geninho busca apoio em Brasília para aeroporto e internacionalização do turismo - Gazeta de Rio Preto",
+      "url_agregador": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN0ZoRGVqOUtiVWE1ZjhaaE5SMzh6UXVzeFRyeGRUc1J1NmxZak13cGhLZmhucjlDWndGR3o5cy1VRG5OLU9tTEFvNVpCZWRQY0xvQzYteEtQYjdvQnU0VEVLNFprX3p3YTZhZ0NPYXlfZTBRTHFaSkNFanlUNGl0ODVZaS0tUUxaSlVQRkFOWm5uZjhxZWpWX0Y5SzYtMnlycjNxeV82YV9qUHlBYWRLc2UwTDQ0Vlk?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:lazer:geninho busca apoio em brasilia para aeroporto e internacionalizacao do turismo gazeta de rio preto",
+        "url:https://news.google.com/rss/articles/cbmitwfbvv95cuxqn0zorgvqoutivwe1zjhaae5smzh6uxvzefryegruc1j1nmxzak13cghlzmhucjldwndgr3o5cy1vrg5olu9ttefvnvpczwrqy0xvqzyteetqyjdvqnu0vevlnfprx3p3ytzhz0npyxlfztbrthfasknfanlungl0odvzas0tuuxaslvqrkfowm5uzjhxzwpwx0y5szytmnlycjnxev82yv9quhlbywrlc2uwtdq0vlk?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Formação profissional, oportunidades e equidade de gênero nos bastidores da cultura - Brasília ETC",
+      "url_agregador": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS3Y1VzBDaktYZHl2U3FYNHdpdFRVYllULTdGamgyRkJ4QWZHaGx5TVl0WnYyczhNU1RMemhuOVd4d2dpSmFjX29nNDNKWkJybkcxV0E0VWhfbklDYVlFRHdFTWJoeGhIel9aQjdqTlkxd052SnItQ0tWTEhWVWVyaUpZLUZLQjJpWmR1SFBDWUZPajgzamhTLV95dkUzb0ZiNFl5LXNpN0xrNVo1QktR?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:lazer:formacao profissional oportunidades e equidade de genero nos bastidores da cultura brasilia etc",
+        "url:https://news.google.com/rss/articles/cbmirwfbvv95cuxos3y1vzbdaktyzhl2u3fynhdpdfrvyllultdgamgyrkj4qwzhagx5tvl0wnyyczhnu1rmemhuovd4d2dpsmfjx29nndnkwkjybkcxv0e0vwhfbkldyvlfrhdftwjoeghiel9aqjdqtlkxd052snitq0twtehwvwvyaupzluzlqjjpwmr1sfbdwuzpajgzamhtlv95dkuzb0zinfl5lxnpn0xrnvo1qktr?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Sobre o Cadê Brasília: história, propósito e atuação - Cadê Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RUGpaNE5TNUVDOF8xLTl2dDRQUkZMUWFrTHVVWS0xRjRvMS1ZQmtZRFJNVU1PSlFYX3AyM3VLWUU1Mk4zUmYyemlCdUFidnhwZFVMeUxuM3R5ckRqbGlN?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:lazer:sobre o cade brasilia historia proposito e atuacao cade brasilia",
+        "url:https://news.google.com/rss/articles/cbmix0fvx3lxte1rugpane5tnuvdof8xltl2ddrqukzmuwfrthvvws0xrjrvms1zqmtzrfjnvu1pslfyx3aym3vlwuu1mk4zumyyemlcdufidnhwzfvmeuxum3r5ckrqbgln?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Webinar na quarta (9) ensina turismo a atender neurodivergentes; aeroporto de Brasília tem sala sensorial - soubrasilia.com",
+      "url_agregador": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS3NyWTJhcjRUM3hyaTAtT2E3emdDMS1UbTlBdDl5X1JVYnZYVC11UHBka1FLRUtyelR0VHpiWUdDLXFvWFdub05XbmJLTmlnbnhqV0FpdU5lSUtIaXJrSGhGSzU1YzcyX1czeGZzVDNDRDBjZTB2Z3lHOVZST2FQWFltU2p0dHR1M2JaQ0U0WURXajBGeTFPdkQ3UkdVUy02UW9MR0VVN2lOaTJt?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:lazer:webinar na quarta 9 ensina turismo a atender neurodivergentes aeroporto de brasilia tem sala sensorial soubrasilia com",
+        "url:https://news.google.com/rss/articles/cbmirafbvv95cuxns3nywtjhcjrum3hyatatt2e3emddms1ubtlbddl5x1jvynzyvc11uhbka1flrutyelr0vhpiwuddlxfvwfdub05xbmjltmlnbnhqv0fpdu5lsutiaxjrsghgszu1yzcyx1czegzzvdndrdbjztb2z3lhovzst2fqwfltu2p0dhr1m2jaq0u0wurxajbgetfpdkq3ukdvuy02uw9mr0vvn2loatjt?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Palácio da Alvorada terá shows gratuitos de Natal em Brasília - Agita Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XbEVleVVvdGVBSG92ZnU1OU5pemxCTDdfd0xBc012bjhUY1hmX0VrXzYwLTZfR3hqSjgwbkV0STM3Mm83MDlsOVRpOWk2TERVSURnVFQzMlNYSGt0T0pUS0RXVklkU19rbjN0RWhNcEN0QWc?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:lazer:palacio da alvorada tera shows gratuitos de natal em brasilia agita brasilia",
+        "url:https://news.google.com/rss/articles/cbmic0fvx3lxte5xbevlevvvdgvbsg92znu1ou5pemxctddfd0xbc012bjhuy1hmx0vrxzywltzfr3hqsjgwbkv0stm3mm83mdlsovrpowk2tervsurnvfqzmlnysgt0t0pus0rxvklku19rbjn0rwhncen0qwc?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Corrida Tardezinha com show de Thiaguinho chega a Brasília em 2027 - Agita Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tRXdYN0JxVEVjYmNxMTdjQmU5cUtJa0dwNGtVUV9ESGl0emxnS1B6aU42VlJCN1pqdnZneDUtNTNlM1hLZHhuSGJmcjVjODI5RUZhcEYwWDZTR3k2MnAwZFF6cjVNZVlyVmtMNzh0eThNOGxLRE94UHQ3MFo0QQ?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:lazer:corrida tardezinha com show de thiaguinho chega a brasilia em 2027 agita brasilia",
+        "url:https://news.google.com/rss/articles/cbmifkfvx3lxte5trxdyn0jxvevjymnxmtdjqmu5cutja0dwngtvuv9esgl0emxns1b6au42vljcn1pqdnznedutntnlm1hlzhhusgjmcjvjodi5ruzhceywwdztr3k2mnawzff6cjvnzvlyvmtmnzh0ethnogxlre94uhq3mfo0qq?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Governo Omar: Sidney Leite na Saúde, Lene no Turismo e Átila em Brasília - Diário da Capital",
+      "url_agregador": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3p5RTMwMEtWMXp6NDZPemZZQ2dOZnpJOTBSaUQ3bFVtUnBNQi1vRjl5NDZ5ZkZ3MFhMMTZlN2tHOURUalhlSFhnOXh5RjZnRWdSV2tpZjlLcTBDYW42WXJFVHMzSm1Ra3V2cmVRcHpuWEpza0FpMll3NlFJMmx2RWVVRzhBaFRXQ0xaMURTdDZJdW5STmtHLUNMT1JwR2pzaDRlVEEzUWwxR0tI?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:lazer:governo omar sidney leite na saude lene no turismo e atila em brasilia diario da capital",
+        "url:https://news.google.com/rss/articles/cbmirafbvv95cuxpd3p5rtmwmetwmxp6ndzpemzzq2doznpjotbsauq3bfvtunbnqi1vrjl5ndz5zkz3mfhmmtzln2thourualhlsfhnoxh5rjznrwdsv2tpzjllctbdyw42wxjfvhmzsm1ra3v2cmvrchpuwepza0fpmll3nlfjmmx2rwvvrzhbafrxq0xamurtddzjdw5stmthlunmt1jwr2pzadrlveezuwwxr0ti?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Bruno e Marrone em Brasília - Agita Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jQ3M0NUpkMlI4aFM3SUhpdGk4MGRlOWlXSkJUc0ttZzE2ZnhqazdKd3pOMkxEa2NPbGNfN09SQl9oR3VHaTJGT3lJbk5rd1JVVi0wS0NfNFRNMFR1MEJXM3k4ck40b0t3ZEFLYm8tWQ?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:lazer:bruno e marrone em brasilia agita brasilia",
+        "url:https://news.google.com/rss/articles/cbmib0fvx3lxte1jq3m0nupkmli4afm3suhpdgk4mgrlowlxskjuc0ttzze2znhqazdkd3pomkxea2npbgnfn09sql9or3vhatjgt3ljbk5rd1jvvi0ws0nfnfrnmfr1mejxm3k4ck40b0t3zeflym8twq?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Turismo inclusivo para neurodivergentes é tema de webinar em Brasília - Agita Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTGh4Qk12Y1NhS2E0Z2dxdlUtRFMxWFA4YTdJc19ZemhGRzJZSHhIYzkyOW94aDJRMzdkZ0dGUVMwckxMZXVKWFE3U3hUbFhtQ3pXSDRONlJIM0IzN2VtT052NklrSEhUc2pSdnlYV3M2azBnTFcyWWhPczNvTUtkZnE0RzlwMl90RDB0Qmo2MVFXbXk3amV0MVRSVWxmOVp4OTFGZFlBZDVlQkc1dGl3LQ?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:lazer:turismo inclusivo para neurodivergentes e tema de webinar em brasilia agita brasilia",
+        "url:https://news.google.com/rss/articles/cbmisafbvv95cuxptgh4qk12y1nhs2e0z2dxdlutrfmxwfa4ytdjc19zemhgrzjzshhiyzkyow94adjrmzdkz0dguvmwckxmzxvkwfe3u3hubfhtq3pxsdronljim0izn2vtt052nklrsehuc2psdnlyv3m2azbntfcywwhpcznvtutkzne0rzlwml90rdb0qmo2mvfxbxk3amv0mvrsvwxmovp4otfgzflbzdvlqkc1dgl3lq?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Brasília terá concerto de ópera gratuito neste sábado - DF Soberano",
+      "url_agregador": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ1E4cEswaVNsWFAydjQ5allFOExLQmEyUW5PYWg1Z2FiTlE2b0F5VDN5a0Z2Q1d1dmkwcXMwZnNYTW4zRnFJc3hnX1lDUWlsaWFSTW9UNVlGclVjOWdjcUV6cHdra2FoRmg3ZTQ4RnBSUzJLaGFLMlBkaE9VckNaY0FTaDRUUF94RUVSY0kwdUtoeThoZnUzcmt1TE9VLUZfTWZ4SHFPNlhkekR6ci1yem96ZFY2M1FmWnhlMlhkeUNVbDRGaVV3?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:lazer:brasilia tera concerto de opera gratuito neste sabado df soberano",
+        "url:https://news.google.com/rss/articles/cbmixwfbvv95cuxqq1e4ceswavnswfaydjq5allfoexlqmeyuw5pywg1z2fitle2b0f5vdn5a0z2q1d1dmkwcxmwznnytw4zrnfjc3hnx1lduwlsawfstw9unvlgclvjowdjcuv6chdra2formg3ztq4rnbsuzjlagflmlbkae9vcknay0ftadruuf94ruvsy0kwdutoethoznuzcmt1te9vluzftwz4shfpnlhkekr6ci1yem96zfy2m1fmwnhlmlhkeunvbdrgavv3?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Brasil que acolhe: como tornar o turismo mais inclusivo para pessoas neurodivergentes - Agência Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSDBBTHk1WVNCZGlsX2JXVzVRcXRCeWtCeWJzbFZBVnp4Z2ZpYmRkREpnNE1Kbng0Mjc3UWFoRy1qMXVwSzVlcVA2bHJQMEhnRGJPZ0Yyc0ROOHY5NjNuR3BUd1pNWE9pU01GbDhQX1VoSExWcjZuRm5ydi05TzZrYzNPNkZIOUZoZVF1OF81RTNEa21pN3VpTXloOTFzdWVNWUZudkp2U0syejdiZnI0WVFvUFJIV1pobUt1Sw?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:lazer:brasil que acolhe como tornar o turismo mais inclusivo para pessoas neurodivergentes agencia brasilia",
+        "url:https://news.google.com/rss/articles/cbmivafbvv95cuxqsdbbthk1wvnczglsx2jxvzvrcxrcewtcewjzbfzbvnp4z2zpymrkrepnne1kbng0mjc3uwfory1qmxvwszvlcva2bhjqmehnrgjpz0yyc0roohy5njnur3bud1pnwe9pu01gbdhqx1vosexwcjzurm5ydi05tzzryznpnkziouzozvf1of81rtnea21pn3vptxlootfzdwvnwuzudkp2u0syejdizni0wvfvufjiv1pobut1sw?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Brasília recebe corrida com show de Thiaguinho - Curta Mais - Goiânia",
+      "url_agregador": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdVBjZFlXVFg1MzNrcHRLb0NlVEk1SmtLdHRMcUtWQ2d4UDRPZ2lIRXhQeHpFbU05azB5WXpHYlB4R1EwMldnX19wa3o3YUFvRjVRUmRoVXhSX1hZdUl1OEE2UDE2ZFFGcXN3eTdMamFWVkRXVjBEcTJRY3IxX25wVHJsbHRiNEktR0pWQTJXSjF4VXJZdXR3?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:esportes:brasilia recebe corrida com show de thiaguinho curta mais goiania",
+        "url:https://news.google.com/rss/articles/cbmilwfbvv95cuxodvbjzflxvfg1mznrchrlb0nlvek1smtldhrmcutwq2d4udrpz2lirxhqehpfbu05azb5wxphylb4r1ewmldnx19wa3o3yufvrjvrumrovxhsx1hzdul1oee2ude2zffgcxn3etdmamfwvkrxvjbectjry3ixx25wvhjsbhrinektr0pwqtjxsjf4vxjzdxr3?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Letícia Bufoni troca o skate pelas pistas de corrida na série Acelera, Letícia - Jornal de Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMkItNWRXWGRLcHFTZzRoeVZPOWFxQjVYcDRWWXV0SUlzYmNxbEZSS0cxb3pUXzJuUlRTZ1pMT1B0NmhUS19JZVh1Y1ZDeXJqMWlLNWxTdzJ3TzhXVlU5emtQdFdoVmJjUlZjMkIwVzhleDA2cjJ5X0N3ZlgzbUJ0TWc2Y3dTSjdZVG80UGpRSnUwYkdLRGJnX09OV3pUcDduYThvbGNSem5Qd0d1NDlNZnZXZ3UzcG9BQmQwS1ZSY28tTU5GTElOMEJvTFhLNW0ySGV1ZQ?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:esportes:leticia bufoni troca o skate pelas pistas de corrida na serie acelera leticia jornal de brasilia",
+        "url:https://news.google.com/rss/articles/cbmi1afbvv95cuxpmkitnwrxwgrlchftzzroevzpowfxqjvycdrwwxv0sulzymnxbezss0cxb3puxzjuulrtz1pmt1b0nmhus19jzvh1y1zdexjqmwllnwxtdzj3tzhxvlu5emtqdfdovmjjulzjmkiwvzhleda2cjj5x0n3zlgzbuj0twc2y3dtsjdzvg80ugprsnuwykdlrgjnx09ov3pucdduythvbgnsem5qd0d1ndlnznzxz3uzcg9bqmqws1zsy28ttu5gtelomejvtfhlnw0ysgv1zq?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Brasília Basquete enfrenta Unifacisa e Fortaleza pelo NBB - Distrito do Esporte",
+      "url_agregador": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTVFiYm5qeGEySVRYZ29BcU1IWmU1QVRRaW9NZGVadWxmRk5odGxPQWZ5SWFDbkZhdUFaZndaQW14S3Q4ekloSTlQM1ZvamVUSGwyNjNzYnczbjNxOV9DVW01WExnY29SdGVsSl9tOUNXNldBSHJ3OFJ1eHcxM1lwX1RFVkdwMmUybnhIcg?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:esportes:brasilia basquete enfrenta unifacisa e fortaleza pelo nbb distrito do esporte",
+        "url:https://news.google.com/rss/articles/cbmijafbvv95cuxntvfiym5qegeysvryz29bcu1iwmu1qvrraw9nzgvadwxmrk5odgxpqwz5swfdbkzhdufazndaqw14s3q4eklostlqm1zvamvusgwynjnzynczbjnxov9dvw01wexny29sdgvssl9tounxnldbshj3ofj1ehcxm1lwx1rfvkdwmmuybnhicg?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Ceilândia termina 2026 como clube mais bem ranqueado do DF - Esportes Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdkVuZkVjSnVNb2pabnNTUzJLMFROZGlTZjZqUGF6VnBRSmp3ZFgzRTAtMjBIS3d6N3hPdnNuSmFkQ2NXdU1xUllkeXVvcWJGcUNESmhSa1ZxeC1XN01VQ1ZkY1hHMWtZM05MZlk3cFYzTmI4dHN5eG5ZZVItZjBTVTJ2YTc4a2ZaTXFuemZFbWRObmotRHlQLWNhZ3MwblVfMmtKaUJ5SjRiREE?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:esportes:ceilandia termina 2026 como clube mais bem ranqueado do df esportes brasilia",
+        "url:https://news.google.com/rss/articles/cbmiqwfbvv95cuxndkvuzkvjsnvnb2pabnntuzjlmfrozgltzjzqugf6vnbrsmp3zfgzrtatmjbis3d6n3hpdnnusmfkq2nxdu1xullkexvvcwjgcunesmhsa1zxec1xn01vq1zky1hhmwtzm05mzlk3cfyztmi4dhn5eg5zzvitzjbtvtj2ytc4a2zatxfuemzfbwrobmotrhlqlwnhz3mwblvfmmtkauj5sjriree?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Escalações e Desfalques de Futebol Hoje – Prováveis Escalações e Lesionados | All Football - 懂球帝",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Qbkc5OUZ4dEZFaFduU0o4ZjVrWndjWVFqbkJ4S2xBeUJjU1RIN2xCWXJ3WTdfUTZrRTJZdzR3eVdfcDQwMnZkTFB3?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:esportes:escalacoes e desfalques de futebol hoje provaveis escalacoes e lesionados all football",
+        "url:https://news.google.com/rss/articles/cbmiskfvx3lxte5qbkc5ouz4dezfafduu0o4zjvrwndjwvfqbkj4s2xbeujju1rin2xcwxj3wtdfutzrrtjzdzr3evdfcdqwmnzktfb3?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Paulistano x CAIXA/Brasília Basquete – NBB 2026/27 – Jogo 157 - Olimpíada Todo Dia",
+      "url_agregador": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16U2JMTTFRVUtVTVBsRmladElqQVZFdXpoS0VmaF9WZUJQdFl0QWNhTlhYeWthQzQ2LXFnZVR4MERTeGdnRDU1dzhneTZmYm9leWxubnNrVDJKM0J4Y2tIUi1lNndodjlDellyOFdmV0s?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:esportes:paulistano x caixa brasilia basquete nbb 2026 27 jogo 157 olimpiada todo dia",
+        "url:https://news.google.com/rss/articles/cbmicefvx3lxte16u2jmttfrvutvtvbsrmladelqqvzfdxpos0vmaf9wzujqdfl0qwnhtlhyewthqzq2lxfnzvr4mertegdnrdu1dzhnetzmym9lewxubnnrvdjkm0j4y2tiui1lnndodjldellyofdmv0s?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Futebol do DF fora da elite: o que falta para um clube de Brasília chegar à Série A - Critical Hits",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRTRUQnFiR29aRWk1WTdlNXZNUllqaFhlUjJMeVlGY0NBNFVuZWczclQzNkFlTXc3NDdlNGF1UmxvUzlucnppT1NnTktzeGJGRXptRVNiTVlzNGU4SEphZ3NadnVicWtuQXVYVy1DS3FGY1pFMGRTMkIzNTBlQkpVMm1PRGtPNTN2WGNUYk5mY3dNcDliTnZKOUFRU3NMemFmOTczc0tKbEpjM0JSQThvbUY4ZzZ4YWIz?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:esportes:futebol do df fora da elite o que falta para um clube de brasilia chegar a serie a critical hits",
+        "url:https://news.google.com/rss/articles/cbmiuafbvv95cuxprtruqnfir29arwk1wtdlnxznullqafhlujjmevlgy0nbnfvuzwczclqznkfltxc3nddlngf1umxvuzlucnppt1nntktzegjgrxptrvnitvlzngu4sephz3nadnvicwtuqxvyvy1ds3fgy1pfmgrtmkizntblqkpvmm1prgtpntn2wgnuyk5my3dncdlitnzkoufru3nmemfmotczc0tkbepjm0jsqthvbuy4zzz4ywiz?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Camarote Metrópoles vibra com Palmeiras e Grêmio na final da Copa do Brasil - Metrópoles",
+      "url_agregador": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaFQxQzVmUVlCM1ZwNkVKQVpUU2g5TXRYaGRsbE9pRXdqRmxiMnk3cUV5OXhiNnBZWHVHbHkyRklYMzRET0lJdEdkY2NpbEdCcG83dHBHSHI2X2JtTFlBc2RHYWtSWlFkaU1hRHlIanVYdzRwQzRlUlVWT0tESTgyQlFjQTVKUUUwNW0wLS1yOC0tUnFERFUxaGVSVXk3V3pPZ0lkTW1LZnZjUHl1bThWMVFmWGxNZFd2eFJUTU02SG1CWEtOa1E?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:esportes:camarote metropoles vibra com palmeiras e gremio na final da copa do brasil metropoles",
+        "url:https://news.google.com/rss/articles/cbmixgfbvv95cuxqafqxqzvmuvlcm1zwnkvkqvpuu2g5txryagrsbe9prxdqrmximnk3cuv5oxhinnbzwhvhbhkyrklymzret0ljdedky2npbedccg83dhbhshi2x2jttflbc2rhywtswlfkau1hrhlianvydzrwqzrlulvwt0testgyqlfjqtvkuuuwnw0wls1yoc0tunferfuxagvsvxk3v3ppz0lktw1lznzjuhl1bthwmvfmwgxnzfd2efjutu02sg1cwetoa1e?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Economia Prateada:Anahp discute longevidade e aponta tendências na saúde - Times Brasil | CNBC",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbnMzT0YwbVRJc1RqTlkzQVdueG9sQzFVYzFHLWJOU0ZWX3kyc21EOHpybERqQnNnR1NJeHFBV1FkV0lHOVNCeTUtNFp6YWhYRmoyMmxVdUVsMWthbmdsTTQ3VGk1RGxpdk05TTlsenR5T2RMQXp6ZVVBRlZIUTltb1p6WVh5T3R4dlh0V3lSN2FPelVDbDZFaGZuNjJsWll5TmJkWm56UlkyTTNxZHM5d3pOVGYxTTRhVE1qNU1DaHZuWlk?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:saude:economia prateada anahp discute longevidade e aponta tendencias na saude times brasil cnbc",
+        "url:https://news.google.com/rss/articles/cbmiwwfbvv95cuxpbnmzt0ywbvrjc1rqtlkzqvdueg9sqzfvyzfhlwjou0zwx3kyc21eohpyberqqnnnr1njehfbv1fkv0lhovncetutnfp6ywhyrmoymmxvduvsmwthbmdsttq3vgk1rgxpdk05ttlsenr5t2rmqxp6zvvbrlziutltb1p6wvh5t3r4dlh0v3lsn2fpelvdbdzfagzunjjswll5tmjkwm56ulkyttnxzhm5d3povgyxttrhve1qnu1dahzuwlk?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "SUS troca insulina NPH por glargina; veja quem tem direito - Brasil 61",
+      "url_agregador": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVngwaDhIN0FuRlpmS2hMN3F1X3R2ZG56NFRXVFVKMXIzVWo1SFZsdGFvNlNRbjZqcjhfLTliRDVLdFBtc0lRR2EzdjQxVmdTZkRMSjYtNmZ4aHdSSUNoYnp6WFZIWkJiT3IyOEItc2dobDRLOEFhR2N2Mk9JNGNRQnZLdjVpNjdZMlUzdm93aW1GTVFUZk5n0gGcAUFVX3lxTE16a3B5VEhWc21OdC1zczg2MzJ5ZWJDaGhWcS1FdTFOcWt2UEtCbFlGdkdBUThMV2kyaFVlU2d2cHJhakVzV0hYaHdScGlpRmxLMXZhbDN6RHFJN2FIQ1pydWY4dktSaXVYYkdMSUdVbmhlWTRiRFFfcUVRQ1BzUlk1RWRQUzQyMHlZSzNEblZORmx0d3lkb1BHTUxBbA?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:saude:sus troca insulina nph por glargina veja quem tem direito brasil 61",
+        "url:https://news.google.com/rss/articles/cbmilwfbvv95cuxqvngwadhin0furlpms2hmn3f1x3r2zg56nfrxvfvkmxizvwo1sfzsdgfvnlnrbjzqcjhfltlirdvldfbtc0lrr2ezdjqxvmdtzkrmsjytnmz4ahdssunoynp6wfziwkjit3iyoeitc2dobdrloefhr2n2mk9jngnrqnzldjvpnjdzmluzdm93aw1gtvfuzk5n0ggcaufvx3lxte16a3b5vehwc21odc1zczg2mzj5zwjdaghwcs1fdtfocwt2uetcbflgdkdbuthmv2kyafvlu2d2chjhakvzv0hyahdscglprmxlmxzhbdn6rhfjn2fiq1pydwy4dktsaxvyykdmsudvbmhlwtrirfffcuvrq1bzulk1rwrquzqymhlzszneblzormx0d3lkb1bhtuxbba?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Brasil e Cuba planejam vacina terapêutica contra câncer - Tribuna do Paraná",
+      "url_agregador": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTHVNZDJRRWxyOG5GdVZ1U3hSREhxYzExcnlpMTI1Sl9iZl9QS2tlT2kwVk0wZURyWndUQWZmR1I5dDJCNkMyR1NXUXE2Y21GejJpTEhaYndtdXZZWlBvX29BWUVQQVFGT1JnU25NU3k5MXplaFk3bnd0dWY2UUVFZFJSUFdmbTlIcWNzU0JkVFNZTDlSdmN3OWRBbnljUlQ2d1JDNHA3Z1V5VFhZaVdPNUctYVfSAboBQVVfeXFMT1ZweWhXazBhWWRYcFk3ckdYbTdkamtGT0JpWWpLVmlwZGxVV2Q5TXdhTk9tZGtJWU02cDJaZUxrMHdzNzhpS0FtR28tUlM0VnBCZDZyYXoyeXlxMzFGQmttUEpyM1R0VkxCMWFqMXU0SmFmTGwtRFhpQURSQXFnbFZ6ak5RTDNOTEdBc1JuQUZ2RmlYOEZoVDAwUGZYamF2R3VuSFlPS2Y1R25HclRFanlJaEZxTDQ5SVln?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:saude:brasil e cuba planejam vacina terapeutica contra cancer tribuna do parana",
+        "url:https://news.google.com/rss/articles/cbmitafbvv95cuxothvnzdjrrwxyog5gdvz1u3hsrehxyzexcnlpmti1sl9izl9qs2tlt2kwvk0wzurywnduqwzmr1i5ddjcnkmyr1nxuxe2y21gejjptehayndtdxzzwlbvx29bwuvqqvfgt1jnu25nu3k5mxplafk3bnd0dwy2uuvfzfjsufdmbtlicwnzu0jkvfnztdlsdmn3owrbbnljulq2d1jdnha3z1v5vfhzavdpnuctyvfsabobqvvfexfmt1zwewhxazbhwwrycfk3ckdybtdkamtgt0jpwwplvmlwzgxvv2q5txdhtk9tzgtjwu02cdjazuxrmhdznzhps0ftr28tulm0vnbczdzyyxoyexlxmzfgqmttuepym1r0vkxcmwfqmxu0smfmtgwtrfhpqursqxfnbfz6ak5rtdnotedbc1juquz2rmlyoezovdawugzyamf2r3vusflps2y1r25hclrfanljaezxtdq5svln?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Viva Leve Club é lançado em Brasília com proposta de unir bem-estar e conexões entre mulheres - Portal Lago Sul",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZEdWQUpVUGVvS0FyaWNSWFExcHp2S2NrcUpNLWM2UEM3NkNiZldCYTU2UVlWQ0N0MXQ3ZWpSMlFjRVN6akpWbHdBaWprdmUxNzh2bmNQdGw3VHRPZ3lyZUYwdy03QUJpMmNvOWNvYXZBWWJPWjVUM21SWEdNeUJxUi1mSkNzVHY1X1k4Qkc5aFJDZVYzY2ZpLXFuQkgwckxIZWJqV1ZwU2g4eFBzckVoRXJMcnh0Qm8w?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:saude:viva leve club e lancado em brasilia com proposta de unir bem estar e conexoes entre mulheres portal lago sul",
+        "url:https://news.google.com/rss/articles/cbmiuafbvv95cuxpzedwqupvugvvs0fyawnswfexchp2s2nrcupnlwm2uem3nknizldcytu2uvlwq0n0mxq3zwpsmlfjrvn6akpwbhdbawprdmuxnzh2bmnqdgw3vhrpz3lyzuywdy03qujpmmnvownvyxzbwwjpwjvum21swedneujxui1msknzvhy1x1k4qkc5afjdzvyzy2zplxfuqkgwckxizwjqv1zwu2g4efbzckvorxjmcnh0qm8w?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Viva Leve Club é lançado em Brasília com proposta de unir bem-estar e conexões entre mulheres - Brasília ETC",
+      "url_agregador": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb214bklGS0RYamVucm1OZFdqZTZoclZaUTByMzVKVXRsb1dzZlFIejlqWWtVaThidjBYN2FsTnRtS2dRY3hhb2VDc184WUZQcThwWk54YmFoZmp0cy1hQ1o4UDNtQW8wbG4tNl93bzJzTnQ5S1FNVC1uNHFBWnJzdnlKWTMyS2ZEOUZEaFVuZjRsOFRfcnpfQUx4VVRnbXVuQkxjelhySXlHcWc5MXlvUlR2R19ycTg1eHU3blVR?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:saude:viva leve club e lancado em brasilia com proposta de unir bem estar e conexoes entre mulheres brasilia etc",
+        "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxqb214bklgs0ryamvucm1ozfdqztzoclzautbymzvkvxrsb1dzzlfiejlqwwtvathidjbyn2fstnrts2dry3hhb2vdc184wuzqcthwwk54ymfozmp0cy1hq1o4udntqw8wbg4tnl93bzjztnq5s1fnvc1unhfbwnjzdnlkwtmys2zeouzeafvuzjrsofrfcnpfqux4vvrnbxvuqkxjelhysxlhcwc5mxlvulr2r19yctg1ehu3blvr?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Em Cuba, Padilha discute proposta de vacina contra o câncer - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeXozWDA5SG1TSFBqbVJpQzY3R29mNm5Ja1l1UGp4aFpvQktTQU9SQ2Jpd0xLbmNIMkdrbGpNZ05ZeEdLOTZBVUc0SXFyYUltNU5GanU5M0dla2d1RnVVajYzbG9peklKQXpRNnJ5cjQ5N0lhR2VGcm8ycjZyZ2pMU1M4OW4zX21OcUVaWTJVZWZvRXdmT2dzQlRCQVNzT25IbUJkMzlWSTk1RWlrU3hudUVMMA?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:saude:em cuba padilha discute proposta de vacina contra o cancer agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmiswfbvv95cuxqexozwda5sg1tsfbqbvjpqzy3r29mnm5ja1l1ugp4afpvqkttqu9sq2jpd0xlbmnimkdrbgpnz05zeedlotzbvuc0sxfyyultnu5ganu5m0dla2d1rnvvajyzbg9peklkqxprnnj5cjq5n0lhr2vgcm8ycjzyz2pmu1m4ow4zx21ocuvawtjvzwzvrxdmt2dzqlrcqvnzt25ibujkmzlwstk1rwlru3huduvmma?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Plano Brasil Saúde apoia evento esportivo Corrida 100% Você em Salvador com participação de Bell Marques... - SEGS Portal Nacional",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZGNKUGVkUzhKVkFneHNYaVNsYmVjS0NIT3dfcXlkZ3M4QzlwTEk0RmdEMjBIS2lOeGFaclVNUW0ydE1lRVBlcXVfcmNUVDdodzA3cENPU0VWazZUajVNbEx0ak8yaFBPd0x3cWV6X212M1hLdzBFdWd0dTFvN3FnVHh4ZFNHeWJxZHVyRlNTRU9aUjJ1X3V6aEFzYWxvX2xUbnJTbThMWlF1YWFrVHZXVG4xX2RLUVZXZVZjTHpIQVo5VmhBUnJCT3FuczVuSU8xSXFiM2J6MFBnZ9IB3wFBVV95cUxPVFV2R2QwYk9hWGJ0TDFyYU51a0tyS0k3cWF3VHpiWlJiMGRKLTVvWk1Rb1M5N0lhMlpZWk5nUDMwMUhsRHI3bkg0VE90QTQ0eE9PcFFQa05GSUV6SFN6WkxSN2pNVFpvc1MxNmNMc1JPOS1pUDR1SmhVX29ZT1lTYnZyVXhqREszRThwNGlmUkNZRkhJaTVHU0sxcjlSVzVvTWJjYnY5bi0zem1IQ2VKTnVIVmRSTWZzTnIzVnlScWpiZGM3TGV2bXVmd3RvMnM0Z0xRUkhVVmo4T2JqelR3?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:saude:plano brasil saude apoia evento esportivo corrida 100 voce em salvador com participacao de bell marques segs portal nacional",
+        "url:https://news.google.com/rss/articles/cbmi2gfbvv95cuxpzgnkugvkuzhkvkfnehnyavnsymvjs0nit3dfcxlkz3m4qzlwtek0rmdemjbis2loegfaclvnuw0yde1lrvblcxvfcmnuvddodza3cenpu0vwazzuajvnbex0ak8yafbpd0x3cwv6x212m1hldzbfdwd0dtfvn3fnvhh4zfnhewjxzhvyrlntru9aujj1x3v6aefzywxvx2xubnjtbthmwlf1ywfrvhzxvg4xx2rluvzxzvzjthpiqvo5vmhbunjct3fuczvusu8xsxfim2j6mfbnz9ib3wfbvv95cuxpvfv2r2qwyk9hwgj0tdfyyu51a0tys0k3cwf3vhpiwljimgrkltvvwk1rb1m5n0lhmlpzwk5nudmwmuhsrhi3bkg0ve90qtq0ee9pcffqa05gsuv6sfn6wkxsn2pnvfpvc1mxnmnmc1jpos1pudr1smhvx29zt1ltynzyvxhqreszrthwnglmuknzrkhjatvhu0sxcjlsvzvvtwjjyny5bi0zem1iq2vktnvivmrstwzztnizvnlscwpizgm3tgv2bxvmd3rvmnm0z0xrukhvvmo4t2jqelr3?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Precariedade das calçadas no Brasil é risco à saúde e desafio à mobilidade urbana | Balanço Social - VEJA",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMnUwQzFoNWRidEFkSzVyT1VrTFBEWmttZ0xTVFByeWVPQmRjbmM5VkdfWjZhS1BoRnUwQjZqbEFLWW9FbzlmSlFsWU15QnBfMXAxNXppdjVDWlhHSzBVOTU5MlJvZWpOQWhnU0xmazd5TEdVVWFwTjZ6VUlsRWl5ejU3RHZlbURZaWhiNTRtYVFCUXNuaXlRVFZmZjdtRGhGbTlaS0R4WmZSSjU0ZHA3bE91Ry1seHU2Qko5LTlBcWdqTjNKM3BUNHF3?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:saude:precariedade das calcadas no brasil e risco a saude e desafio a mobilidade urbana balanco social veja",
+        "url:https://news.google.com/rss/articles/cbmiygfbvv95cuxomnuwqzfonwridefkszvyt1vrtfbewmttz0xtvfbyewvpqmrjbmm5vkdfwjzhs1bornuwqjzqbeflww9fbzlmslfswu15qnbfmxaxnxppdjvdwlhhszbvotu5mljvzwpoqwhnu0xmazd5tedvvwfwtjz6vulsrwl5eju3rhzlburzawhintrtyvfcuxnuaxlrvfzmzjdtrghgbtlas0r4wmzssju0zha3be91ry1sehu2qko5ltlbcwdqtjnkm3bunhf3?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Brasil completa primeiro ano livre de febre aftosa sem vacinação: o que mudou para a pecuária em 2026? - CompreRural",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUTZIWXFUTlhJV0U2TVl1dENpa0hGcTBqQnRRaWZDQjBzVlRmY2tQaDd3M0hvNE5zUDVwSjlJNWZCODlEdzFuNE10R21LLTYyRVJrRVVEMDhvaVNsZ3RKbjV4eDM3eFlJbUctWGIxa2dscVVMcXJXWF8xNm9RRG83am1GVGRfZTZ2Ulp2Y2NmVHhLVXJ6NG5WV1Nkd2liNnA5MjJJbXRpTjNjM1lHQmdkU2ZmRXNRS1RWYU9nM3pCU0lQSU5OaDl4Yg?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:saude:brasil completa primeiro ano livre de febre aftosa sem vacinacao o que mudou para a pecuaria em 2026 comprerural",
+        "url:https://news.google.com/rss/articles/cbmiyafbvv95cuxoutziwxfutlhjv0u2tvl1denpa0hgctbqqnrrawzdqjbzvlrmy2tqadd3m0hvne5zudvwsjljnwzcodledzfune10r21lltyyrvjrrvvemdhvavnsz3rkbjv4edm3efljbuctwgixa2dscvvmcxjxwf8xnm9rrg83am1gvgrfztz2ulp2y2nmvhhlvxj6ng5wv1nkd2linna5mjjjbxrptjnjm1lhqmdku2zmrxnrs1rwyu9nm3pcu0lqsu5oadl4yg?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Inadimplência bate recorde no Brasil | SEGS Portal Nacional de Seguros, Saúde, Info, Ti, Educação - SEGS Portal Nacional",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWWZqcVJEZ05ZZmVtQ29ub0E1ZVAwNU4zQkxvajgyR1hscW5DNTNVR0JlWDJQRlROSUZ5TU9ySUZxZVViVHhFc2haZ2pzSWgzclFwMXVCcGVMYUNVVUZ3dmtWXzE5c0FoN0xvV1dNaWFKTjdLVUpUTlFQZ1VGNm5DLUotaXJqX2Vf0gGOAUFVX3lxTE1QNExYRXQ0YlFKMWw4aGJWY3lpbEZNWTdXd1NZemljdk1uRGtnWGp3Y19PRFg0TGR0dlcwajRudm9Sczg4bGZYWUVCVmtrRXJfUDR3amt4U1ZRUlJ2UjRSNktmeHIwOUFZczhyRTJKdl91a3BJZUZjdEI3SjlGbE0zTnpzbThPdHhaZGJERFE?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:saude:inadimplencia bate recorde no brasil segs portal nacional de seguros saude info ti educacao segs portal nacional",
+        "url:https://news.google.com/rss/articles/cbmiiafbvv95cuxpwwzqcvjez05zzmvtq29ub0e1zvawnu4zqkxvajgyr1hscw5dntnvr0jlwdjqrlrosuz5tu9ysuzxzvvivhhfc2haz2pzswgzclfwmxvccgvmyunvvuz3dmtwxze5c0fon0xvv1dnawfktjdlvuputlfqz1vgnm5dluotaxjqx2vf0ggoaufvx3lxte1qnexyrxq0ylfkmww4agjwy3lpbeznwtdxd1nzemljdk1urgtnwgp3y19prfg0tgr0dlcwajrudm9sczg4bgzywuvcvmtrrxjfudr3amt4u1zrulj2ujrsnktmehiwoufzczhyrtjkdl91a3bjzuzjdei3sjlgbe0ztnpzbthpdhhazgjerfe?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Ferramenta com IA ajuda na tomada de decisão sobre câncer de mama - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM1A5UTU3NlU1dHJYMzV6bWlqQWltbnc2dkNkMDNJWG9rcFpwNEhQanQwQ011bG4tN1JxSlJ5bUktTXZjZnJtdHlIaEh2andpSUhiSHZMbzdsSmNvZVZNOVNqUE11alZEaXZZRUZlVVhQQ2U2dUd2emZwREFOdGZwMk02UTkyVnRUODhFbGw2X3UtSmh6bnZDb0ROTndlU3JfQVg2NGtZMkF0QkQyRHF6eVFtaXB6RUM2bVM3aA?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:saude:ferramenta com ia ajuda na tomada de decisao sobre cancer de mama agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmivafbvv95cuxom1a5utu3nlu1dhjymzv6bwlqqwltbnc2dknkmdnjwg9rcfpwnehqanqwq011bg4tn1jxslj5bukttxzjznjtdhliaeh2andpsuhishzmbzdssmnvzvznovnque11alzeaxzzruzlvvhqq2u2dud2emzwrefodgzwmk02utkyvnruodhfbgw2x3utsmh6bnzdb0rotndlu3jfqvg2ngtzmkf0qkqyrhf6evftaxb6rum2bvm3aa?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Saúde digital no Brasil: o que os dados de 2026 revelam - Serasa Experian",
+      "url_agregador": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV2R6eWY4WWZhRC15YVF0eWlkY09lRDB2eU5paE1nb0t1YlBGQnNXNWJZOWNEbHY5X1hqSjRQWV8wcHFwZ2NvTmVka042UktVNURrU0JPbHZaNHFEdDMxWF9sVEVoYk96dkZSYXFxM2d3SkhXSi01M0hpUFRuMmdva0tES0trbE9YQlNPcUZB?oc=5",
+      "registrado_em": "2026-12-08T21:53:04+00:00",
+      "chaves": [
+        "title:saude:saude digital no brasil o que os dados de 2026 revelam serasa experian",
+        "url:https://news.google.com/rss/articles/cbmijgfbvv95cuxqv2r6ewy4wwzhrc15yvf0ewlky09lrdb2eu5pae1nb0t1ylbgqnnxnwjzownebhy5x1hqsjrqwv8wchfwz2nvtmvka042uktvnurru0jpbhzanhfeddmxwf9svevoyk96dkzsyxfxm2d3skhxsi01m0hpufrummdva0tes0trbe9yqlnpcuzb?oc=5"
       ]
     }
   ]
