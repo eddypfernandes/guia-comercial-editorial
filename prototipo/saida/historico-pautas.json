@@ -1,288 +1,8 @@
 {
-  "atualizado_em": "2026-12-19T15:26:48+00:00",
+  "atualizado_em": "2026-12-19T23:49:06+00:00",
   "retencao_dias": 30,
-  "total_registros": 1360,
+  "total_registros": 1353,
   "registros": [
-    {
-      "pilar": "esportes",
-      "titulo": "Canaã mantém parte do elenco para estreia na elite do futebol do DF - Esportes Brasília",
-      "url_agregador": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWEwd1c5UUNrLTZ4WHRpYXEybk5ORTNFcXJVamlrMGlJSmItaEZ6eGJScGNBWjFEaFJaTG4xeHUwS29UdHVUbGg5bFBZX2F1R2ZzS2s1djBqLXBxQkVlMEJyODQtSEdodVJ1ZTVhY3ltdU45cG0zMG5lMERHVkVueVhYRXpuRzd1NW5BU0h0X0I5MlhlVlA2aVhXRU1ZVll4cmtSOVpQWThMSjhWajJ4elV0elZkemM?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:esportes:canaa mantem parte do elenco para estreia na elite do futebol do df esportes brasilia",
-        "url:https://news.google.com/rss/articles/cbmitwfbvv95cuxnvwewd1c5uunrltz4whrpyxeybk5ortnfcxjvamlrmgljsmitaez6egjscgnbwjfeafjatg4xehuws29udhvubgg5bfbzx2f1r2zzs2s1djbqlxbxqkvlmejyodqtsedodvj1ztvhy3ltdu45cg0zmg5lmerhvkvuevhyrxpurzd1nw5bu0h0x0i5mlhlvla2avhxru1zvll4cmtsovpqwthmsjhwajj4elv0elzkemm?oc=5"
-      ]
-    },
-    {
-      "pilar": "esportes",
-      "titulo": "Após quatro edições de talks e uma corrida, Viva Leve lança comunidade feminina em Brasília - Blog do Amarildo",
-      "url_agregador": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObGJmb2VhTnUtZHl3cDQ2WkI2ZDRHb3o3RFFIUjZhZ3hPSFY1b2g5ZmtwYXduMThpTlBBdmo0bGFLM2JQVE5TekE5a0dkajlpdmFaWm1TUTBzTnhMbkpOQkJhUzliUE9SX3RXcXMxd1RmaEw5LXVzT0dneHBVQ1p5V3lHZS02MmFJd2ZNN3ZmUW9LQk1ZaXFOb2VaNUQtek1MbEtMNmg0ZnB5Q2h4WU1SUmhOeHFjXzl1X0E4bG1B?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:esportes:apos quatro edicoes de talks e uma corrida viva leve lanca comunidade feminina em brasilia blog do amarildo",
-        "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxobgjmb2vhtnutzhl3cdq2wki2zdrhb3o3rffiujzhz3hpsfy1b2g5zmtwyxdumthptlbbdmo0bgflm2jqve5teke5a0dkajlpdmfawm1tutbztnhmbkpoqkjhuzliue9sx3rxcxmxd1rmaew5lxvzt0dnehbvq1p5v3lhzs02mmfjd2znn3zmuw9lqk1zaxfob2vanuqtek1mbetmnmg0znb5q2h4wu1sumhoehfjxzl1x0e4bg1b?oc=5"
-      ]
-    },
-    {
-      "pilar": "esportes",
-      "titulo": "Distrito Federal começa busca por medalhas nas Paralimpíadas Escolares 2026 - Metrópoles",
-      "url_agregador": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSU0zU1EtRkhicmUxcmdOTDFfODZ0T1NzT1hnVE5nUHhBcUZYeVZLSUtZWW4wd0lUTlBTWkd3cWpJbExwWHdLd25Wc1ZNRzdPVUgweml5MUE2em9acnFPdU80OWhQM0YyX2t6eTFybE9NUWowLWVsd1g3YVd1ckVMSmM3ZGZCTEJodk90WlBPMmFrTVRVUFdUdXN6X01xbW5LX3U2SGt5MmhIM2RzbkFmeA?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:esportes:distrito federal comeca busca por medalhas nas paralimpiadas escolares 2026 metropoles",
-        "url:https://news.google.com/rss/articles/cbmisafbvv95cuxnsu0zu1etrkhicmuxcmdotdffodz0t1nzt1hnve5nuhhbcuzyevzlsutzww4wd0lutlbtwkd3cwpjbexwwhdld25wc1znrzdpvugweml5mue2em9acnfpdu80owhqm0yyx2t6etfybe9nuwowlwvsd1g3yvd1ckvmsmm3zgzctejodk90wlbpmmfrtvrvufdudxn6x01xbw5lx3u2sgt5mmhim2rzbkfmea?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Passeio gratuito no Parque da Cidade: Brasília recebe \"Vila da Prevenção\" com vacinação contra a dengue e atividades educativas - Visite Brasília",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMjRRQXpteS1ESUV1WTBSNHVrbW1td3B4cUVOU2dXY0VnQ3lOZEdGb3F3cVdUNjV2VGtOVGcxWnlrY2dfX3NObVJMeXkxVkkzaDQ4YmxMSFRZSWpTR0REVWNWU3pRTDdzSG85U2NSRDlQYmJteEpNVTFSU2JfMjFsT3gzWWxuN20yUEE4MC1fcjdnLUpoMTJSa0l3Wmpnc0dXdmstLUlrM3FzZG5GZjZCXzN4YUlUdE54T2MwSi0wR3FiQXNwNGNtVHM3azI2eGNLMG1RVi0td0Y3RkN3WDMtZWNkQUpVX1B4SGc2VlBIcmRnTlNvUVE?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:saude:passeio gratuito no parque da cidade brasilia recebe vila da prevencao com vacinacao contra a dengue e atividades educativas visite brasilia",
-        "url:https://news.google.com/rss/articles/cbmi9gfbvv95cuxqmjrrqxptes1esuv1wtbsnhvrbw1td3b4cuvou2dxy0vnq3lozedgb3f3cvdunjv2vgtovgcxwnlry2dfx3nobvjmexkxvkkzadq4ymxmsfrzswptr0revwnwu3prtddzsg85u2nsrdlqymjteepnvtfsu2jfmjfst3gzwwxun20yuee4mc1fcjdnlupomtjsa0l3wmpnc0dxdmstlulrm3fzzg5gzjzcxzn4yulude54t2mwsi0wr3fiqxnwngntvhm3azi2egnlmg1rvi0td0y3rkn3wdmtzwnkqupvx1b4sgc2vlbicmrntlnvuve?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "HU Brasil e Opas assinam Carta de Brasília para fortalecer sistemas públicos de saúde - Clube Notícia",
-      "url_agregador": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNazdNcXFqOFdJOFljSUhMS25tZHF1X0JfWWJrLTJHbDlwWWwySTk1MC0zcndqM0tNUWtfNmd0Z1ZTLUV6V3p4ZzRXc3NzRTU5WV9wM1cyWnQwNDJVeVdhQnpnSF9rSWdPX01QR2VTbzZiT2d2WExuQWU5NDlmMndnOTNCODNoamZYdGJ3NG5KOVBKaEd6TlhsNl9LS1VQdFNBT0EzS3VDbW0xQ1FxOXJMVEYzZ0I?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:saude:hu brasil e opas assinam carta de brasilia para fortalecer sistemas publicos de saude clube noticia",
-        "url:https://news.google.com/rss/articles/cbmitafbvv95cuxnazdncxfqofdjofljsuhms25tzhf1x0jfwwjrltjhbdlwwwwystk1mc0zcndqm0tnuwtfnmd0z1ztluv6v3p4zzrxc3nzrtu5wv9wm1cywnqwndjvevdhqnpnsf9rswdpx01qr2vtbzzit2d2wexuqwu5ndlmmndnotncodnoamzydgj3ng5kovbkaed6tlhsnl9ls1vqdfnbt0ezs3vdbw0xq1fxoxjmveyzz0i?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Câncer de próstata: Brasil tem cerca de 50 mortes por dia - Agora RN",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVExJMnY4Nk8xOWlKQS1qODMxaVE4S0EzZURabUpFNGd6VFhoMHFmLVhERWx3TTVBbzZzbTlPMmV3d05tcml6dXFBc3k5b1VqNklYRWx3M3Frc3JxQTc4SFdadmdEM2NfdWVQZFNJY3VxV1BPaEU1S3hGRWtRMXlMZk13?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:saude:cancer de prostata brasil tem cerca de 50 mortes por dia agora rn",
-        "url:https://news.google.com/rss/articles/cbmiggfbvv95cuxnvexjmny4nk8xowlkqs1qodmxave4s0ezzurabupfngd6vfhomhfmlvherwx3ttvbbzzzbtlpmmv3d05tcml6dxfbc3k5b1vqnklyrwx3m3frc3jxqtc4sfdadmdem2nfdwvqzfnjy3vxv1bpaeu1s3hgrwtrmxlmzk13?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Natália Guimarães atualiza estado de saúde da Miss Brasil: 'Passou por um médico' - Rádio Itatiaia",
-      "url_agregador": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaDJYeTl5a0hGYVZHaDA0ZzdoWGJsdWtfQWZPWjZvQVcxazBRQkd1NEpnYW52R0dGZDhKVEFSTl84eWYwamhaQnZRb0V2dkJqX3Qtek5ITzB5RXZHS3FLeDNBZE1ZT18xVDlaWDBHaGpyaWJmRGdmdjc2Q3pJQkRDVWhyVmJtRjhveFNkOXJrVE9lREJtdFNJX0VvMTIyVlRKeUVyX0tOUGVmeXZGUlNwLURCek5XRkJWajJZd3lsUQ?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:saude:natalia guimaraes atualiza estado de saude da miss brasil passou por um medico radio itatiaia",
-        "url:https://news.google.com/rss/articles/cbmivwfbvv95cuxpadjyetl5a0hgyvzhada0zzdowgjsdwtfqwzpwjzvqvcxazbrqkd1nepnyw52r0dgzdhkvefstl84ewywamhaqnzrb0v2dkjqx3qtek5itzb5rxzhs3flednbze1zt18xvdlawdbhagpyawjmrgdmdjc2q3pjqkrdvwhyvmjtrjhvefnkoxjrve9lrejtdfnjx0vvmtiyvlrkeuvyx0tougvmexzgulnwlurcek5xrkjwajjzd3lsuq?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Às vésperas da final do Miss Universo, Miss Brasil é afastada por questões de saúde - Rádio Itatiaia",
-      "url_agregador": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUWkwTWR0WFFBcTBEUjRwVkNLcWVIRGI5S2VYVlR0eTVsQ3N3aVhoc3R4RzJjZW1JY1Z0M2xFTGZrQks3LTc3SV9Kb3hrdk5ZRlVlTlNod2o4bmJaRWotekJUR3lqdWR4dWFGWXVVc3J4WnByZXA4Tjg0d1YwT0w2aTlrRHhUd3NpR1BuVmtBQzlYRC1RcjRvM0k2N2RpWmV1dlY3X1h5TS1INmszZHU1Rktidmx4QkpSVU4tQ29hdHphcVFF?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:saude:as vesperas da final do miss universo miss brasil e afastada por questoes de saude radio itatiaia",
-        "url:https://news.google.com/rss/articles/cbmixafbvv95cuxouwkwtwr0wffbctbeujrwvknlcwvirgi5s2vyvlr0etvsq3n3avhoc3r4rzjjzw1jy1z0m2xftgzrqks3ltc3sv9kb3hrdk5zrlvltlnod2o4bmjarwotekjur3lqdwr4dwfgwxvvc3j4wnbyzxa4tjg0d1ywt0w2atlrrhhud3npr1buvmtbqzlyrc1rcjrvm0k2n2rpwmv1dly3x1h5ts1inmszzhu1rktidmx4qkpsvu4tq29hdhphcvff?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Nova variante de covid se espalha pelo mundo e chegada a Brasil é iminente - Tribuna do Paraná",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN1NEdlNWbTNLYl9ZUmNWYks5bnF3MHhRMkRaenR1bUM3c3JtV2dHMVF1U2hvUllsQ25aamFabzhjUXU3WjBxa2lqdmtIUkpuOVBWNmhheVJJd3ZhRDF0YU9YdWVialRNdTBzdHlFZEZ2UE5WUUJOZEYwdkI1UVdEa1lrUUM2QVpqaER0UGhwZ0hnaFNTMWVaU1Uyd0dpMjZ3Z2VMcm9QZUdjdHJkajdpeTFEYmFZcFRoWXd1WXJVMkdseGpPWFZRadIBzgFBVV95cUxPU0YzcTc2QUNVMjVBUDlIWkN4OWN6dzZuUXN5a3MwMU5NNEdSUDB1WGxSeUJjLXN1SDk5d3ZTcGFjOEVOSXVRYUVNM2VFbi0zRXVxUVVIR0d4MHFwSlFHdFR2c1lWaWhveHJCVmh0SV9WT21XaEdhMXFaeVlvMTRweTJEckhSczBZLTBqS3NOamtaRVFJM2szam0yNjdzZFAzOFlIdnpHTE9PaGpIdnNkMC10eUF4WHZ1QXdtYWVjWGRGaFExQ3FBYXUtb1ZCdw?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:saude:nova variante de covid se espalha pelo mundo e chegada a brasil e iminente tribuna do parana",
-        "url:https://news.google.com/rss/articles/cbmiyafbvv95cuxpn1nedlnwbtnlyl9zumnwyks5bnf3mhhrmkraenr1bum3c3jtv2dhmvf1u2hvullsq25aamfabzhjuxu3wjbxa2lqdmtiukpuovbwnmhhevjjd3zhrdf0yu9ydwvialrndtbzdhlfzez2ue5wuujozeywdki1uvdea1lruum2qvpqaer0ughwz0hnafntmwvau1uyd0dpmjz3z2vmcm9qzudjdhjkajdpetfeymfzcfrowxd1wxjvmkdsegppwfzradibzgfbvv95cuxpu0yzctc2qunvmjvbudliwkn4own6dzzuuxn5a3mwmu5nnedsudb1wgxseujjlxn1sdk5d3ztcgfjoevosxvryuvnm2vfbi0zrxvxuvvir0d4mhfwslfhdfr2c1lwawhvehjcvmh0sv9wt21xaedhmxfaevlvmtrwetjeckhsczbzltbqs3noamtarvfjm2szam0ynjdzzfazoflidnphte9pagpidnnkmc10euf4whz1qxdtywvjwgrgafexq3fbyxutb1zcdw?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Brasil mantém certificado de país livre do sarampo, enquanto casos aumentam nas Américas; OPAS reconhece ações de vacinação e vigilância - Jornal Grande Bahia",
-      "url_agregador": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQMnBqOEZzTDBCMDM4U0ppUUxLcXBGUVhYUkFWMF9nMU1UaXBzQmdZTHY5SzFPbnJWRmszQUNNdjBPQlY5ZkdyVkwxQkMxNVBjTkljOTlsNEViYlhlMmJ5a25yUm1VRWxIcFBiVGMxQjQwTS03RVhHckVjb1hDcE40a09RSmJOcGRseTFBaWFLRVRBTktMV2lwRkxxZDZWVEcwbUp0SDEzR29rM09jdUFKWElvWTZPS1BqVTRBLVVVeFJyVzZUb2JINHI1dWZYSEQ2UGFydmt5c2tGTHgzUzFmc0s2cm14TkRJNzhuMnFJSDVrRDBGVXUtMkY1Wi1MZzlXemZCcTVTWQ?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:saude:brasil mantem certificado de pais livre do sarampo enquanto casos aumentam nas americas opas reconhece acoes de vacinacao e vigilancia jornal grande bahia",
-        "url:https://news.google.com/rss/articles/cbmihwjbvv95cuxqmnbqoezztdbcmdm4u0ppuuxlcxbguvhyukfwmf9nmu1uaxbzqmdzthy5szfpbnjwrmszqunndjbpqly5zkdyvkwxqkmxnvbjtkljotlsneviylhlmmj5a25yum1vrwxicfbivgmxqjqwts03rvhhckvjb1hdce40a09rsmjocgrsetfbawflrvrbtktmv2lwrkxxzdzwvecwbup0sdezr29rm09jdufkwelvwtzps1bqvtrblvvvefjyvzzub2jinhi1dwzyseq2ugfydmt5c2tgthgzuzfmc0s2cm14tkrjnzhumnfjsdvrrdbgvxutmky1wi1mzzlxemzcctvtwq?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Incertezas tributárias preocupam o setor da saúde no Brasil - Medicina S/A",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qS1RvZkxEZ2d1RHhrYWhycjRKMk1uWUs0NUFtZFpaalhFS0FZQjBfcE5vYTJBbGRfWEhaWGV6dUhQeGV4blFlM2U4TXo0Z3dJeVFzal9ta1BDcW9qeWJsbWN5WVcxUQ?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:saude:incertezas tributarias preocupam o setor da saude no brasil medicina s a",
-        "url:https://news.google.com/rss/articles/cbmizkfvx3lxte1qs1rvzkxez2d1rhhrywhycjrkmk1uwus0nuftzfpaalhfs0fzqjbfce5vytjbbgrfwehawgv6duhqegv4blflm2u4txo0z3djevfzal9ta1bdcw9qewjsbwn5wvcxuq?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "DF não repassa verba para pagar equipes do Zoológico desde junho; animais podem ficar sem cuidados - G1",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUmxNZ2FDY3BrOEtyS0NNalhZcnNGdGxMVV96WEY2bjVKUDFlTjVBQWNpZ3VWY0ZnZFM2RXFEVTRmdzRETi05MnlKZldycjdSck82SGZFb1R1TjlHME1SM0tRbUlsWG96aHZXcEx2dFBBWHlPaWVsSE9XWHptcG9GQ09MZGZ5eERnS0NqUExEOVU1ZnNfZjdjbjJNbnNUS0RYaXNubndQU0NJckRSS21mX2NFSWJBSHczNGJxWFJzUjFJdmNicW1zYWx3dGN4NHo0ZWdlc09xang3Y0U1R2Y4VUhCMHFtcUtNSEdKRjByeUx1VjhfUGfSAYQCQVVfeXFMUEdadUQ4VlpUTTFlblRjZmtJeXFPV3ZmUFBWSXRXdjBiaHBiYkNJTkJXMEEyRlNLZnBvTTFFdVFtSkZaaXJxa2ZPZHJzM2dqSHFORUE0VEVYWXdQRldhYldxUHpMTnBoUmIwSEdnd2VDdXR3T3dqeGkyZDY3QmRMejhvODVWWTJjTl83WXBQbW5lODU4a25jWnQ1MF9lbDdUc1k5NWdtRk9SdDItZ1NWUEE2VDRyeEwzaW51OVlNWkJXS0ZvYjZRellEblRyQXgwN2paWk5rSzlqdmUybTUwenpBUmJ6a2tsNFNJLUZaU2RvMEF0TGw3WlhpaHFLZVlLaWpIVEo?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:saude:df nao repassa verba para pagar equipes do zoologico desde junho animais podem ficar sem cuidados g1",
-        "url:https://news.google.com/rss/articles/cbmi9gfbvv95cuxqumxnz2fdy3broetys0nnalhzcnngdgxmvv96wey2bjvkudfltjvbqwnpz3vwy0znzfm2rxfevtrmdzreti05mnlkzldycjdsck82sgzfb1r1tjlhme1sm0trbulswg96ahzxcex2dfbbwhlpawvsse9xwhptcg9gq09mzgz5eerns0nquexeovu1znnfzjdjbjjnbnnus0ryaxnubndqu0njckrss21mx2nfswjbshczngjxwfjzujfjdmnicw1zywx3dgn4nho0zwdlc09xang3y0u1r2y4vuhcmhftcutnsedkrjbyeux1vjhfugfsayqcqvvfexfmuedaduq4vlputtflblrjzmtjexfpv3zmufbwsxrxdjbiahbiyknjtkjxmeeyrlnlznbvttffdvftskzaaxjxa2zpzhjzm2dqshforue0vevywxdqrldhyldxuhpmtnboumiwsednd2vddxr3t3dqegkyzdy3qmrmejhvodvwwtjjtl83wxbqbw5lodu4a25jwnq1mf9lbdduc1k5nwdtrk9sdditz1nwuee2vdryeewzaw51ovlnwkjxs0zvyjzrelleblryqxgwn2pawk5rszlqdmuybtuwenpbumj6a2tsnfnjluzau2rvmef0tgw3wlhpahflzvllawpiveo?oc=5"
-      ]
-    },
-    {
-      "pilar": "fitness",
-      "titulo": "Edgard Corona recebe prêmio internacional de liderança na indústria fitness durante evento nos Estados Unidos - Brasil Inovador",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaFhIcS1waFVicXZYdTNqcktQNDRXRFRNck9lWDRwRFozbWY5OEdVVWJvME5IdWlxV0ZPN2VDcWRjMlJ3SGxQN2xCSHFwSWpqemN3elFDejZyY0ZkX0RTdGhjeUxLZXpkUmJNOEF6Z09LVnZHdFJwRlFreHdqQzZ6VWpHdURnTkhDSU1aWnA3akgxTS1jaE9qVTZ6cm1IV3dLazNacnpJZ2RFUGtWcnNSX01hVFMwdW5UTTItN2xUVFJza3JuZTF6RWE3c21YdVRRX0dnNlZwdw?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:fitness:edgard corona recebe premio internacional de lideranca na industria fitness durante evento nos estados unidos brasil inovador",
-        "url:https://news.google.com/rss/articles/cbmi1wfbvv95cuxpafhics1wafvicxzydtnqcktqndrxrfrnck9lwdrwrfozbwy5oedvvwjvme5idwlxv0zpn2vdcwrjmlj3sgxqn2xcshfwswpqemn3elfdejzyy0zkx0rtdghjeuxlzxpkumjnoef6z09lvnzhdfjwrlfrehdqqzz6vwphdurntkhdsu1awna3akgxts1jae9qvtz6cm1iv3dlaznacnpjz2rfugtwcnnsx01hvfmwdw5uttitn2xuvfjza3juztf6rwe3c21ydvrrx0dnnlzwdw?oc=5"
-      ]
-    },
-    {
-      "pilar": "fitness",
-      "titulo": "Brasil — Cecrei promove evento ao ar livre para receber a comunidade neste domingo - Prensa Mercosur",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRnZWbF9VNkg2U1o3TTBTMVN5X2owT2hQUWM2R3h5bWxtbkN2S04xM2tSdE1ZWEpqZWx2M1RfOHFhZVJIU18xbllfUm85ZG50X0RoNER2MHJCLWFzbnl5YjFEcXZ0ejlxeHlIQmFJdnVHZzVJejNCaGd6TWVaMmJ1RHVFdEhLX0sxQkR0b3M1Tm9hQ0kxX3VsZnFUem1iODQwMG8ySmllckg1b1hFZkRjRVR4ZjNEdHBtTVZJ?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:fitness:brasil cecrei promove evento ao ar livre para receber a comunidade neste domingo prensa mercosur",
-        "url:https://news.google.com/rss/articles/cbmiuwfbvv95cuxqrnzwbf9vnkg2u1o3ttbtmvn5x2owt2hquwm2r3h5bwxtbkn2s04xm2tsde1zwepqzwx2m1rfohfhzvjiu18xbllfum85zg50x0roner2mhjclwfzbnl5yjfecxz0ejlxehliqmfjdnvhzzvjejncagd6twvammj1rhvfdehlx0sxqkr0b3m1tm9hq0kxx3vsznfuem1iodqwmg8ysmllckg1b1hfzkrjrvr4zjnedhbttvzj?oc=5"
-      ]
-    },
-    {
-      "pilar": "fitness",
-      "titulo": "Potiguar Victória Barros encerra parceria com academia de ex-treinador de Serena Williams e volta a treinar no Brasil - Agora RN",
-      "url_agregador": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlhZN1BISzB0QjZkeV9Rc0FDdFdNM1JkTGZYeHZNbGVZai04M0JmdGxONDAtRDlBV1l4TzJBa0RNc1FzZWw3WlU3Zm9yY1IwZkx4TUxRbWVCVlFLbW5NQXNoSDJtRGZkN0ZCYl8tcmphWF90T0ZLSDV2UV9ZcWdYWFdIN2xPUG12RVhaZ3lR?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:fitness:potiguar victoria barros encerra parceria com academia de ex treinador de serena williams e volta a treinar no brasil agora rn",
-        "url:https://news.google.com/rss/articles/cbmijgfbvv95cuxqwlhzn1biszb0qjzkev9rc0fddfdnm1jktgzyehznbgvzai04m0jmdgxondatrdlbv1l4tzjba0rnc1fzzww3wlu3zm9yy1iwzkx4tuxrbwvcvlflbw5nqxnosdjtrgzkn0zcyl8tcmphwf90t0zlsdv2uv9zcwdywfdin2xpug12rvhaz3lr?oc=5"
-      ]
-    },
-    {
-      "pilar": "fitness",
-      "titulo": "Dor depois do treino: ortopedista explica quando é normal e quando é sinal de lesão - Webrun",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWR0cDhEXzZjX0N5Q3d6V3JJUEFUbk92REN3el81NG4weUN0ZGJPNmhPSVNvbTBoNWpJV09OdU5TNzhodFJkSjZCcEo2ZG4tM1p3VzhUU0s4YTlhT29fc0NERGVKcVVnRktiOTB0Z2Y1ZFpNZlF4eWljZ2FmTC1UVGQ4U2xNbmdSelhveXhzZzI1UHV0bVFGWGRWbFRncWxjSkRidGRZeWQ?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:fitness:dor depois do treino ortopedista explica quando e normal e quando e sinal de lesao webrun",
-        "url:https://news.google.com/rss/articles/cbmiqafbvv95cuxnrwr0cdhexzzjx0n5q3d6v3jjuefubk92ren3el81ng4weun0zgjpnmhpsvnvbtbonwpjv09odu5tnzhodfjksjzcceo2zg4tm1p3vzhuu0s4ytlht29fc0nergvkcvvnrktiotb0z2y1zfpnzlf4ewljz2fmtc1uvgq4u2xnbmdselhvexhzzzi1uhv0bvfgwgrwbfrncwxjskridgrzewq?oc=5"
-      ]
-    },
-    {
-      "pilar": "fitness",
-      "titulo": "Rosmeri Wenzel passa a integrar Academia de Letras do Brasil - Grupo A Hora",
-      "url_agregador": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbjV5X05qZnpiNTRlUHdRTk1IaTVyQVpxekNGdHFWS2F3VG1QQVQ1Y2FZUFc3YTFWUUpsakU2bmpseEdNZmNJTU9xd0NDNlVKeWNjZE9NRGtnWlZyOVV1V2tGZzdsay1NN0d1eEFaMkUwMVhnT092c3NNQ0plS1NxLTY4bmZSWlkyNHFwVzhnS2RYZHJBNnFlcnAxWFdLRzBVY3QxdWY0Y0RMS1Za?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:fitness:rosmeri wenzel passa a integrar academia de letras do brasil grupo a hora",
-        "url:https://news.google.com/rss/articles/cbmirafbvv95cuxpbjv5x05qznpintrluhdrtk1iatvyqvpxekngdhfws2f3vg1qqvq1y2fzufc3ytfwuupsaku2bmpseednzmnjtu9xd0ndnlvkewnjze9nrgtnwlzyovv1v2tgzzdsay1nn0d1eefamkuwmvhnt092c3nnq0pls1nxlty4bmzswlkynhfwvzhns2ryzhjbnnflcnaxwfdlrzbvy3qxdwy0y0rms1za?oc=5"
-      ]
-    },
-    {
-      "pilar": "fitness",
-      "titulo": "Marmitas Clover Detox lança kit fitness em Brasília para quem utiliza Mounjaro - EldoGomes.com.br",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MaUg1ZU1XaF95MlBtdWZrUjlUWk0yd2RfUnJjby1VQUNNUVFHZklTRmN2M2RVSTFEQUZkUUlybUN5WjFQOFV1Z0hHSHVpNzBoVkE?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:fitness:marmitas clover detox lanca kit fitness em brasilia para quem utiliza mounjaro eldogomes com br",
-        "url:https://news.google.com/rss/articles/cbmiukfvx3lxte5maug1zu1xaf95mlbtdwzrujluwk0yd2rfunjjby1vqunnuvfhzkltrmn2m2rvstfequzkuulybun5wjfqofv1z0hhshvpnzbovke?oc=5"
-      ]
-    },
-    {
-      "pilar": "fitness",
-      "titulo": "Melhor marmita fitness em Brasília é na Clover Detox - EldoGomes.com.br",
-      "url_agregador": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWXF6QUFlcGtydnZYWVZ4TThqTDZSTGYxcFdBMTZKR2M4X3JxTHB3eUNmWXVfMlJWTUJnV2M3SDlmZG56amdoZ1l3WUwta29WZEswdEhuQkJodkJ3NDZGTlZRY2lLUGdYZkt6QVd1UU1OaUc1bUNyLVRnZGx5WlZpVjcxLXY?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:fitness:melhor marmita fitness em brasilia e na clover detox eldogomes com br",
-        "url:https://news.google.com/rss/articles/cbmihafbvv95cuxowxf6quflcgtydnzywvz4tthqtdzstgyxcfdbmtzkr2m4x3jxthb3eunmwxvfmljwtujnv2m3sdlmzg56amdoz1l3wuwta29wzeswdehuqkjodkj3ndzgtlzry2llugdyzkt6qvd1uu1oauc1bunylvrnzgx5wlzpvjcxlxy?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Turismo e empreendedorismo: lideranças de Brasília prestigiam os 60 anos da Embratur - Jornal de Brasília",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNTk4akdXaVdNalA4ZVdxU29ObjBtLXJDYURYY2NaU0VtWlh1UFI5ek9iaThCcGJIQWh4aThzNUl5NjVpV2pWTXRXSkVUWDFSQkQxMTA0UXZKSDMtaXA5aXV0eGxtWEtZWHFrU3MyODFMUEFDM3FhSGlpUzZscENKZU1Qd0xDcVplNGd6R0dxdHdjZjFDZ1ozc0Y1cGxmX2ZwcU80cHdZYmoyUlo2ZnlZNEJENEJDdlhhaGZRVzVHUVJkWWtPbkJaR1N1eWw1NHNLdF9Jbm92RQ?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:lazer:turismo e empreendedorismo liderancas de brasilia prestigiam os 60 anos da embratur jornal de brasilia",
-        "url:https://news.google.com/rss/articles/cbmi1wfbvv95cuxpntk4akdxavdnala4zvdxu29objbtlxjdyuryy2nau0vtwlh1ufi5ek9iathccgjiqwh4athznul5njvpv2pwtxrxskvuwdfsqkqxmta0uxzksdmtaxa5axv0egxtwetzwhfru3myodfmuefdm3fhsglpuzzscenkzu1qd0xdcvplngd6r0dxdhdjzjfdz1ozc0y1cgxmx2zwcu80chdzymoyulo2znlznejenejddlhhagzrvzvhuvjkwwtpbkjar1n1eww1nhnldf9jbm92rq?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Conselhos Regionais de Cultura do DF reabrem inscrições de candidatos em 28 regiões - soubrasilia.com",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdlNUcU56cnBZZ3NsUHBBWnpOYnBvZ1JVeU5iSnlMNGZPd3N4QmllcDlReXVkN2J4RFdNYUFGeE5HYXhIQmNRak0zSFN5V3NkY01zVGlob0M4QmsxcUo4VG5TTjdkbFhkZGNCNGFHVm9YTkJid0ZNQ0EzVjV6XzZJVTB2d21aTmp4RHFyR2RJOHBzck5ZamNnVnZaeXEtMTdwbEdzVkFiRWxCVXNCNm5JT2MyekxrT0tmQkE?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:lazer:conselhos regionais de cultura do df reabrem inscricoes de candidatos em 28 regioes soubrasilia com",
-        "url:https://news.google.com/rss/articles/cbmiugfbvv95cuxndlnucu56cnbzz3nsuhbbwnpoynbvz1jveu5isnlmngzpd3n4qmllcdlrexvkn2j4rfdnyufgee5hyxhiqmnrak0zsfn5v3nky01zvglob0m4qmsxcuo4vg5ttjdkbfhkzgncngfhvm9ytkjid0znq0ezvjv6xzzjvtb2d21atmp4rhfyr2rjohbzck5zamnnvnzaexetmtdwbedzvkfirwxcvxncnm5jt2myekxrt0tmqke?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Eventos esportivos alteram o trânsito neste fim de semana - Jornal de Brasília",
-      "url_agregador": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUlkNjFFR3AzTlFXNXFkYVFQNW9kekdtT3pYMi03LXp4eERFOUZleDJQeTJhUVZEcjJBakpYeTR0TkVaT2x3TG1PdHg4enZwRUpHVmEyVFdMSmRnUHZSLXhxeFFHekZnVHM4SzVZcjMtTUVUQmJSd0dOb095NmVGUnlydVpoM0pYNi1LOGdCSDlTUTh6UDBpODhEUXNPa1NK?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:lazer:eventos esportivos alteram o transito neste fim de semana jornal de brasilia",
-        "url:https://news.google.com/rss/articles/cbmioafbvv95cuxplulknjffr3aztlfxnxfkyvfqnw9kekdtt3pymi03lxp4eerfouzledjqetjhuvzecjjbakpyetr0tkvat2x3tg1pdhg4enzwruphvmeyvfdmsmrnuhzslxhxeffhekznvhm4szvzcjmttuvuqmjsd0dob095nmvgunlydvpom0pyni1logdcsdltuth6udbpodheuxnpa1nk?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Bloqueios no trânsito de Brasília afetam Plano Piloto neste fim de semana - Agita Brasília",
-      "url_agregador": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYmFWVDM4RS1BczhZTVhnSHE0dTZfNDhlSGd3aGhsX3hxZS1RZm9CV1Jxek9wb1dUOTJYYkF2ZHhnZGdBU2NWOFhvVXREYlh2YmRCVlRmZ05FRHQ5TUlvaF9IUEZNWUNGUFhNdHJxUk4zckh5VEY1cUVBNWNBRjZ2a3BCWTM1dE5kWk1pa1MwWQ?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:lazer:bloqueios no transito de brasilia afetam plano piloto neste fim de semana agita brasilia",
-        "url:https://news.google.com/rss/articles/cbmijwfbvv95cuxnymfwvdm4rs1bczhztvhnshe0dtzfndhlsgd3aghsx3hxzs1rzm9cv1jxek9wb1duotjyykf2zhhnzgdbu2nwofhvvxreylh2ymrcvlrmz05frhq5tulvaf9iueznwungufhndhjxuk4zckh5vey1cuvbnwnbrjz2a3bcwtm1de5kwk1pa1mwwq?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Eventos esportivos alteram o trânsito neste fim de semana – Agência Brasília - bombabomba.com.br",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQTZ6QlpMSDBBR2M1SUZwLVNOMHUybWxKd3hKckthVkNXYV9lOWw3SWJqRUNBV2p3by1RVnFqQmpuRWlWY3ljWWxaYVBNNmdBbTJWVTRuN2d0eXMyY25BdXFiZWlhYThVQThubnhSbGx5eVJ4TnE0ZFJxM0ZTeE5kQ09pTV9FeHhJVnZEajBnNWZrc09ONmtnSWhCcjNNM2xlZDdj?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:lazer:eventos esportivos alteram o transito neste fim de semana agencia brasilia bombabomba com br",
-        "url:https://news.google.com/rss/articles/cbmiowfbvv95cuxpqtz6qlpmsdbbr2m1suzwlvnomhuybwxkd3hkckthvknxyv9loww3swjqrunbv2p3by1rvnfqqmpurwlwy3ljwwxayvbnnmdbbtjwvtrun2d0exmyy25bdxfizwlhythvqthubnhsbgx5evj4tne0zfjxm0ztee5kq09ptv9fehhjvnzeajbnnwzrc09onmtnswhccjnnm2xlzddj?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Festival de música e dança no Rio de Janeiro valoriza cultura negra - Agência Brasil",
-      "url_agregador": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbXdsLWN2VGtodW9ZQTFSUEI2S2xBSkE3VlBKcVpuM0VETFp4dVdBM0pSd0t1Z0NXTW1UQTQyZFJwUzh4ZWJYSHJWSW1wSW5KUG9JZmhpdVlsOGhvZ1RKX2NnMHIyVWtkb0I3YlVCYWtpMVpibHNIZERCc3lOdWZubTM5V3g1c0x4WTUwUmxteHE3eXJhWWRweFNGLU81SWFsTlE3TGN2MTFJZnE5V3pDMExpVjlfcEJPQWJ1Y0NSTQ?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:lazer:festival de musica e danca no rio de janeiro valoriza cultura negra agencia brasil",
-        "url:https://news.google.com/rss/articles/cbmivwfbvv95cuxnbxdslwn2vgtodw9zqtfsuei2s2xbske3vlbkcvpum0vetfp4dvdbm0psd0t1z0nxtw1uqtqyzfjwuzh4zwjyshjwsw1wsw5kug9jzmhpdvlsoghvz1rkx2nnmhiyvwtkb0i3ylvcywtpmvpibhnizercc3lodwzubtm5v3g1c0x4wtuwumxtehe3exjhwwrwefnglu81swfstle3tgn2mtfjzne5v3pdmexpvjlfcejpqwj1y0nstq?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Sesc-DF Celebra a Consciência Negra com Arte e Cultura - Jornal Brasília Capital",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb0V0TTFCUXQ1eE5MdldDQ3pVSGFuTzZNZVdjTjh3QmwzOVQxMXFmd3gyM3ZSengxSWU1YkhQVW5VQ1hRelBOR0tVRVB6ZlQyNEhIOS1xNW5kMDFJNUJ4YndkN193QURpLU9jU1ZiYmhsNjdEQ2VyR3BZTkNmM0pxOXp3dTRZT0dj?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:lazer:sesc df celebra a consciencia negra com arte e cultura jornal brasilia capital",
-        "url:https://news.google.com/rss/articles/cbmiiafbvv95cuxqb0v0ttfcuxq1ee5mdlddq3pvsgfutzznzvdjtjh3qmwzovqxmxfmd3gym3zsengxswu1ykhqvw5vq1hrelbor0tvrvb6zlqynehios1xnw5kmdfjnuj4yndkn193qurplu9ju1ziymhsnjdeq2vyr3bztknmm0pxoxp3dtrzt0dj?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "10 razões para baixar o Balladz, aplicativo criado em Brasília que conecta pessoas e eventos - EldoGomes.com.br",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYUlLOUhib05IV3owT3AwZ3NKUTFENFRfTzU4LUEwSmxIMHJURW53MnlYbmZxeHNUaDNQQ1RHcTBrUEVtcmhqZ1NfazNieFRhbmlzci15S2VXVzY2YlpWVEwyNEJIM25Wbkd1UF9YZG1maGZ5ZW0wMlZ6TVpUR0tvNjF3blRRV3dfeXUtX3lzeFlXSHUtRlJiRkRiSmRCcnk2RzhmdkYtVHpBQ2F3a2d1YW9fTEFRaEVf?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:lazer:10 razoes para baixar o balladz aplicativo criado em brasilia que conecta pessoas e eventos eldogomes com br",
-        "url:https://news.google.com/rss/articles/cbmiuafbvv95cuxoyullouhib05iv3owt3awz3nkutfenfrftzu4luewsmximhjurw53mnlybmzxehnuadnqq1rhctbruevtcmhqz1nfazniefrhbmlzci15s2vxvzy2ylpwvewynejim25wbkd1uf9yzg1magz5zw0wmlz6tvpur0tvnjf3blrrv3dfexutx3lzeflxshutrljirkrismrccnk2rzhmdkytvhpbq2f3a2d1yw9ftefraevf?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Embratur celebra 60 anos em Brasília com festa que reúne lideranças do turismo e ex-presidentes - Mercado e Eventos",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPanA3QzlMajhVcGM4a2tqRXRzMVRjSUczZXVqWUh3d0JCYWVmZjB6R1RoV3JPV21aWm11VmgwcThheHhGS05ZcGZybG9DakNGbXR0aUVsa2FGX1A5cjdJNjEzQmZ3T2NnLUpRbmZaYmFqQ0tPMk0wWkQwZjV5eGVnVHVNMHNRdE8yVXBLaGZfcU05azRlMU5PTXJ3bkxxV0cyNVhQOVgtVUpJdWxURzdiZEpzUnVOQ21WQUVuZ2ROekozWnNzdWc0Mk1fTEsxYnk2SjJtMVJtOVFwWWZrRXZfVGVR?oc=5",
-      "registrado_em": "2026-11-19T18:56:44+00:00",
-      "chaves": [
-        "title:lazer:embratur celebra 60 anos em brasilia com festa que reune liderancas do turismo e ex presidentes mercado e eventos",
-        "url:https://news.google.com/rss/articles/cbmi4gfbvv95cuxpana3qzlmajhvcgm4a2tqrxrzmvrjsuczzxvqwuh3d0jcywvmzjb6r1rov3jpv21awm11vmgwcthhehhgs05zcgzybg9dakngbxr0auvsa2fgx1a5cjdjnjezqmz3t2nnluprbmzaymfqq0tpmk0wwkqwzjv5egvnvhvnmhnrde8yvxblagzfcu05azrlmu5ptxj3bkxxv0cynvhqovgtvupjdwxurzdizepzunvoq21wquvuz2roekozwnnzdwc0mk1ftesxynk2sjjtmvjtovfwwwzrrxzfvgvr?oc=5"
-      ]
-    },
     {
       "pilar": "saude",
       "titulo": "Jornalista da Agência Brasil conquista Prêmio SBIm de Jornalismo em Saúde - Fato Paulista",
@@ -13601,6 +13321,216 @@
       "chaves": [
         "title:esportes:brasilia basquete perde para o pinheiros e estaciona na 8a posicao do nbb metropoles",
         "url:https://news.google.com/rss/articles/cbmirgfbvv95cuxoamdevffjuzlptjbjzfrzawi3rnbmqwp4anbvt0k1bnoxntdpdg9yuehxtmczejdqlufmv1jramlkefjmwugwbldma1jpqk5nzu1xodbpzerxvfhfs2xxmk9tatntexh2d1vzay1an3vymhp0cezbmgjqytq3ahgycef3ddhhb3r1cxruogphymfasnz3n3lklxrssgnnsnlpvdlynvo0rm5hvwj4sve?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Rio de Janeiro foi o berço do fisiculturismo no Brasil antes da febre fitness, aponta resgate histórico - RioPress",
+      "url_agregador": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV2hyMEw1UThBWVhtX1lxM1hzVkFfWHRVanBISTM5VlJuUVoxaGVhaXNSQjFYTVV0WkxMRnJrc2owQXdKdlMzaDVhQ2tNLW5BX205emtWR0Q0b3g4VE40ZGh1VEtvaFFqVF9kRHFFNmdmRkppd1N5eFNrMWlYRzVYamNmT3lsVlROYXZuMEVCOXNiWEozdktQaXVUN0VwNVNoQVVnQnNqTHd6b3Ntcmg3elVuZ3ljUlctcnpHUkVCbWFJYW9Xenc?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:fitness:rio de janeiro foi o berco do fisiculturismo no brasil antes da febre fitness aponta resgate historico riopress",
+        "url:https://news.google.com/rss/articles/cbmixgfbvv95cuxnv2hymew1uthbwvhtx1lxm1hzvkffwhrvanbistm5vljuuvoxagvhaxnsqjfytvv0wkxmrnjrc2owqxdkdlmzadvhq2tnlw5bx205emtwr0q0b3g4ve40zgh1vetvaffqvf9krhffnmdmrkppd1n5efnrmwlyrzvyamnmt3lsvlroyxzumevcoxniweozdktqaxvun0vwnvnoqvvnqnnqthd6b3ntcmg3elvuz3ljulctcnphukvcbwfjyw9xenc?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Morre Ivan Presença, símbolo da cultura no Distrito Federal, aos 77 anos - Diário Goianiense",
+      "url_agregador": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMkZVeGViN0l2NG9FUmU5SlJPWTlWNjF2RjJZeTNnNGR3dG1tbnFzSW9YcmdoNUJ5a0V4U1A1S3IybDh3RDNxWDNCNWNlTWEtNWltaEtTMll3bDlIMnI2TFl0SldiUHVRSjFXZWVjbjYwblpPT3hnRWFTaVZkSXVRZ2p1TWZTd3o2UG5yUTVTM2lEci1ZYlVMclk5bk1OZ29kNVEzbEZ4Nml5RUp3UVhDWTNMaU0?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:lazer:morre ivan presenca simbolo da cultura no distrito federal aos 77 anos diario goianiense",
+        "url:https://news.google.com/rss/articles/cbmitafbvv95cuxomkzvegvin0l2ng9fumu5sljpwtlwnjf2rjjzetnnngr3dg1tbnfzsw9ycmdonuj5a0v4u1a1s3iybdh3rdnxwdncnwnltwetnwltaettmll3bdlimni2tfl0sldiuhvrsjfxzwvjbjywblppt3hnrwftavzksxvrz2p1twztd3o2ug5yutvtm2leci1zylvmclk5bk1oz29knvezbez4nml5rup3uvhdwtnmau0?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Brasília ganha exposição gratuita com painel de 2 mil brinquedos - Agita Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSEJKZl9XYkIwZlRfVzd0VXNLTTUwamdsNWlsNDJpQkxWWm9KQWRmWnNRRVZ4cTJoaEVHdWloc1RCbHBSbVJfWnd6WEoyNW15WXJpWklMbTBESjAxUzI0ZTN2aS1jcGFrdG9GM0FLM21SdklRV2QxTDNkaXpZeUhBbEFWaEg4RW0teFZmSndhSUZlVE81eGZ6SWpsamhoZW9pRmV1c0VvRXQ?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:lazer:brasilia ganha exposicao gratuita com painel de 2 mil brinquedos agita brasilia",
+        "url:https://news.google.com/rss/articles/cbmiqafbvv95cuxqsejkzl9xykiwzlrfvzd0vxnlttuwamdsnwlsndjpqkxwwm9kqwrmwnnrrvz4ctjoaevhdwloc1rcbhbsbvjfwnd6weoynw15wxjpwklmbtbesjaxuzi0ztn2as1jcgfrdg9gm0flm21sdklrv2qxtdnkaxpzeuhbbefwaeg4rw0tefzmsndhsuzlve81egz6swpsamhozw9prmv1c0vvrxq?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Festival inédito de funk estreia em Brasília com shows de MC Don Juan e DJ GBR - Agita Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WeXNrZnNDcWlPNmpwM205SjJaN0tZQTNhQVk3UlZrbF9wNTNZVEJaRVM4dDNReXplMWJXeXhjeUFXU3FjVXZrY2Y1ZjkxRElzM2NXOHppNXJGd0NvVXdXQzNXRjNHQmN0MDdWVU52Z3dpQWFWV3c?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:lazer:festival inedito de funk estreia em brasilia com shows de mc don juan e dj gbr agita brasilia",
+        "url:https://news.google.com/rss/articles/cbmidkfvx3lxte1wexnrznndcwlpnmpwm205sjjan0tzqtnhqvk3ulzrbf9wntnzvejarvm4ddnrexplmwjxexhjeufxu3fjvxzry2y1zjkxrelzm2nxohppnxjgd0nvvxdxqznxrjnhqmn0mddwvu52z3dpqwfwv3c?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Férias escolares em Brasília: 5 passeios para aproveitar com as crianças, entre eles um gratuito - Correio Braziliense",
+      "url_agregador": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWlU0b3I1VHBXM1NMRUctd3lYR21fMl9lUG9OTTg3SHRmd2FDOFppM2k5YmlrTWgyQUZpRmgyejBDYnV3SlFfOGxIUE1HTXc0cEdHenlDdVpndHJGSUlETjdIWGMxdFJvMHFQY09BVnJKa0tpWWE5bWJwd0xlVEd4dFlLM1U0WExkYWlXTkNGZkJJZ3IyRlkyNlYxT19kYkMzcl9BLXU5bzQ2Z2lOTmc?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:lazer:ferias escolares em brasilia 5 passeios para aproveitar com as criancas entre eles um gratuito correio braziliense",
+        "url:https://news.google.com/rss/articles/cbmirgfbvv95cuxqwlu0b3i1vhbxm1nmructd3lyr21fml9lug9ottg3shrmd2fdofppm2k5ymlrtwgyquzprmgyejbdynv3slffogxiue1htxc0cedhenlddvpndhjgsuletjdiwgmxdfjvmhfqy09bvnjka0tpwwe5bwjwd0xlved4dfllm1u0wexkywlxtkngzkjjz3iyrlkynlyxt19kykmzcl9blxu5bzq2z2lotmc?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "O que fazer em Brasília hoje: passeios grátis e roteiros - soubrasilia.com",
+      "url_agregador": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RN1J3eEZoYUVWdUotb204ZmMzV1JHcEZaVmtjRlpQLURSczRSMk5pSk8wTVNwQnNjZGo4MGhZMlFGY2p4R2VnbW1JLUNhVkhpVVBaeWVzMkRiMk1YYVdraWRPNVVpZ2ZVdUFzR1J0OA?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:lazer:o que fazer em brasilia hoje passeios gratis e roteiros soubrasilia com",
+        "url:https://news.google.com/rss/articles/cbmib0fvx3lxte9rn1j3eezoyuvwduotb204zmmzv1jhcezavmtjrlpqlursczrsmk5psk8wtvnwqnnjzgo4mghzmlfgy2p4r2vnbw1jlunhvkhpvvbaewvzmkrimk1yyvdrawrpnvvpz2zvdufzr1j0oa?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Eventos gratuitos em Brasília: 6 opções de lazer para as férias - Agita Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaEV0NE5sY0ZjWHdVUl9vRjVBQmNHYVFndGt1WmdHYnI0eUFFS08wQy1ub1lXSHBwV0ZGMFh0QlAwa250WTFxZ1NKd05zQk05RXFVbFZCY2hjblNpTnFGMFk5U3phSldJejlEZHFEaHRhcFFTTmlFT2tuM0V6V1p5c2xTLTFqeUVqel92blV1akhQQQ?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:lazer:eventos gratuitos em brasilia 6 opcoes de lazer para as ferias agita brasilia",
+        "url:https://news.google.com/rss/articles/cbmikgfbvv95cuxoaev0ne5sy0zjwhdvul9vrjvbqmnhyvfndgt1wmdhyni0euffs08wqy1ub1lxshbwv0zgmfh0qlawa250wtfxz1nkd05zqk05rxfvbfzcy2hjblnptnfgmfk5u3phsldjejlezhfeahrhcffttmlft2tum0v6v1p5c2xtltfqeuvqel92blv1akhqqq?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Férias em Brasília: 6 eventos gratuitos para curtir em família - Curta Mais - Goiânia",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRmZydjRDamhlRVNoMnozQ2JmYnNQb2hkN2JmYTE1dTd5T3RuRmJlZE5FbFZBZVFxN2hxS1pxT2hUdUEzMnJmdXQzUnd0RFlubW1ZMjhVc3RpbE4xRU5ub2FkbWZGMUN3N1ZsM1hvTEo2NHRKVTV6U2wzRlRwTVNjS0JueUlaVXNmZ3RCa0lrd3ZtVHMwQ0tOZGhneWZuRExfUldobnk4Qk1LWVFpWERHOWN6VnA1SXdqazNad19nT1hodk0?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:lazer:ferias em brasilia 6 eventos gratuitos para curtir em familia curta mais goiania",
+        "url:https://news.google.com/rss/articles/cbmiwwfbvv95cuxnrmzydjrdamhlrvnomnozq2jmynnqb2hkn2jmyte1dtd5t3rurmjlze5fbfzbzvfxn2hxs1pxt2huduezmnjmdxqzund0rflubw1zmjhvc3rpbe4xru5ub2fkbwzgmun3n1zsm1hvteo2nhrkvtv6u2wzrlrwtvnjs0jueulavxnmz3rca0lrd3ztvhmwq0tozghnewzurexfuldobnk4qk1lwvfpwerhown6vna1sxdqaznad19nt1hodk0?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Nuno Ramos apresenta exposição Tcha-Tcha-Tcha em Brasília até janeiro | Radioagência Nacional - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSXV3MVJrVTNWYWt5b3NoRGJTbnhEYlpWMHBkWGJFSmFKYXFxUHczbVpPQkp3cy11VUkyQ3JpUkUteE5vQVJPUXlyY1AxNFFQRDhYZDhETWVZeTl0YkFLREN5bXlFYlJjYXM2M0k3OWoxcEI0Q25OZ2IyVnFUMzB5ZnVpcWE5c0Y5b19ocUVuTWtsdFVQVkExVURxYk5JNDhfN0Jfb1lzQTNEWTJYZVNyYk1DQVljWDU4cTd0TVh1eTNKekdwQzVOVk5fMGZnS3lWM3c?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:lazer:nuno ramos apresenta exposicao tcha tcha tcha em brasilia ate janeiro radioagencia nacional agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmi0gfbvv95cuxosxv3mvjrvtnwywt5b3norgjtbnheylpwmhbkwgjfsmfkyxfxuhczbvppqkp3cy11vukyq3jpukutee5vqvjpuxlyy1axnffqrdhyzdhetwvzetl0ykflren5bxlfyljjyxm2m0k3owoxcei0q25oz2iyvnfumzb5znvpcwe5c0y5b19ocuvutwtsdfvqvkexvurxyk5jndhfn0jfb1lzqtnewtjyzvnyyk1dqvljwdu4ctd0tvh1etnkekdwqzvovk5fmgzns3lwm3c?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Livreiro Ivan Presença, símbolo da cultura no DF, morre aos 77 anos - Correio Braziliense",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZldLb0tlRGpqUFBPNGZ5cXk3aFFQRjBqeWRMT0E5cmRuTWhOQ0NEVVVrLVhBNXoycHdSN09kNzRENXlLbTBtS1dTVVZkdWF6TU90R0x3b1hBY0piT29ib2hBOVRqOU5LRjA0NjBVY2x3c1h2N0sxank5Z3V2RUxvX24zLTBCX2FQQzJHeGxDbXhlTjRyd1B3TG5JdHRrS3UtMXFiUTJGSU43STR1TGNzLWJKaGFZU0xuX2stVlRBc3NZM0M2ZFRoTFJuWVQ5Uzdo0gHWAUFVX3lxTE51Y1dVazJCMWlPZEpzZlA2X0hJQ3BQaDNjSm9yUDhMVTFZMl95VmNBLUFlLUJPbW05M3lsS2lRWW9hZDIxOFhUQVFkay1NTkZTVklZWm1Qamt3ME5lMEl3NDdPS0Zpall0TVMxNWU5SC1DVVNrOEl0akJJWFlqa0hWMFFmQUFoYXJjSnBlWGhXMzR2ZmY1cjExMF9WZ3h0Y3RqTzRzUWxGcHJiSjBLaEg5VGRUbkk4VU5lZXh0eGVJSUFBNUJfaXAtWDN3RzFMNkFna3RXTVE?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:lazer:livreiro ivan presenca simbolo da cultura no df morre aos 77 anos correio braziliense",
+        "url:https://news.google.com/rss/articles/cbmi0afbvv95cuxpzldlb0tlrgpqufbpngz5cxk3affqrjbqewrmt0e5cmrutwhoq0nevvvrlvhbnxoychdsn09knzrenxllbtbts1dtvvzkdwf6tu90r0x3b1hby0pit29ib2hbovrqou5lrja0njbvy2x3c1h2n0sxank5z3v2ruxvx24zltbcx2fqqzjhegxdbxhltjryd1b3tg5jdhrrs3utmxfiutjgsu43str1tgnzlwjkagfzu0xux2stvlrbc3nzm0m2zfrotfjuwvq5uzdo0ghwaufvx3lxte51y1dvazjcmwlpzepzzla2x0hjq3bqadnjsm9yudhmvtfzml95vmnblufllujpbw05m3lss2lrww9hzdixofhuqvfkay1ntkztvklzwm1qamt3me5lmel3nddps0zpall0tvmxnwu5sc1dvvnroel0akjjwflqa0hwmffmqufoyxjjsnblwghxmzr2zmy1cjexmf9wz3h0y3rqtzrzuwxgchjisjblaeg5vgrubkk4vu5lzxh0egvjsufbnujfaxatwdn3rzfmnkfna3rxtve?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Corrida de Natal do Metrópoles movimenta Brasília neste fim de semana - Capital Política",
+      "url_agregador": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwTXIwb3lKOFdPM1p5N21kYm1pc1lHYmVMQ3h6dTNYeTVvU0dkOTVuQmloQ3J2LTVRcjcwYW1fOFYtX0liZHNPRFJiekhCSnZjMnN1V2QtVTA4ZWZIZzFQWjYtdGxNS3kxMjFoa0dUa0VLNHJwZmVzamFnTVgtRFk?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:esportes:corrida de natal do metropoles movimenta brasilia neste fim de semana capital politica",
+        "url:https://news.google.com/rss/articles/cbmif0fvx3lxtfawtxiwb3lkofdpm1p5n21kym1pc1lhymvmq3h6dtnyetvvu0dkotvuqmloq3j2ltvrcjcwyw1fofytx0lizhnprfjiekhcsnzjmnn1v2qtvta4zwzizzfqwjytdgxns3kxmjfoa0dua0vlnhjwzmvzamfntvgtrfk?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Brasília Basquete perde do Pinheiros, mas segue vivo no Super 8 - Distrito do Esporte",
+      "url_agregador": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORDZwdGFOdkdZZFAzWi0xNkVEbG5IdGJrcXFQS215WTNyYmw1UkZ0bjJ0ekNhUzJpVkJpUkN1Q243eWFQcndINW15dDl0cEhoUGVQZFNteGJMQXQ5eHZVQ2xMVzI1VXhwYlRyTTdhN3BNZm10YU5RN25MeGoxdEdwLWFLTm95Y2RPeVMwRmxR?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:esportes:brasilia basquete perde do pinheiros mas segue vivo no super 8 distrito do esporte",
+        "url:https://news.google.com/rss/articles/cbmijgfbvv95cuxordzwdgfodkdzzfazwi0xnkvebg5idgjrcxfqs215wtnyymw1ukz0bjj0eknhuzjpvkjpukn1q243ewfqcndinw15ddl0cehougvqzfntegjmqxq5ehzvq2xmvzi1vxhwylryttdhn3bnzm10yu5rn25megoxdedwlwfltm95y2rpevmwrmxr?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "NBB CAIXA 2026/27 | CAIXA/Brasília x Pinheiros – Liga Nacional de Basquete - Liga Nacional de Basquete",
+      "url_agregador": "https://news.google.com/rss/articles/CBMifkFVX3lxTE82ZkZjaGVrbjQ1N29ZczZweWhkVVQ5bk15MkRPWDJ1VVExSjJpcl9kQkR6ckZaVDlwZmpsTzRTM3BTMXludmtKOHA3X19HT09sTW45YnNFa2EyYkRoeXNCTDhhMnczWkxLRkRQU2JnSUN6YTNyWUhVekpLd0FOZw?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:esportes:nbb caixa 2026 27 caixa brasilia x pinheiros liga nacional de basquete liga nacional de basquete",
+        "url:https://news.google.com/rss/articles/cbmifkfvx3lxte82zkzjagvrbjq1n29zczzwewhkvvq5bk15mkrpwdj1vvexsjjpcl9kqkr6ckzavdlwzmpstzrtm3btmxludmtkoha3x19ht09stw45ynnfa2eyykroexnctdhhmnczwkxlrkrqu2jnsun6ytnywuhvekpld0fozw?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Em evento no Obelisco de Buenos Aires, Tevez promove seu jogo de despedida do futebol - Jornal de Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORnVTNVhIM2NWSlpMX2JCN0R3S1phdnFFQ3RCSEREakpGVXNfN1B5Z2FwT1QxQnFGY3NsSG9YbFhFbjNndDlEeVB3NVhuVGd6RzlQUEhKZDJjeklmNXpDRmR4MktrUTdvbVVLSFdCUDhfb2h5cF9hTERxRWxRWDNQWmRLZTU0NjIxd0hHb0dCdGdqMmNTaVNFV2hFM3BWLWZ3Vk9oQ2ZpM3Mtd0lLWUR3X1E3ZjcwLWFJRW1KVHZJNmtTbEk?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:esportes:em evento no obelisco de buenos aires tevez promove seu jogo de despedida do futebol jornal de brasilia",
+        "url:https://news.google.com/rss/articles/cbmiwwfbvv95cuxornvtnvhim2nwslpmx2jcn0r3s1phdnffq3rcsereakpgvxnfn1b5z2fwt1qxqnfgy3nssg9ybfhfbjnnddleevb3nvhuvgd6rzlquehkzdjjeklmnxpdrmr4mktrutdvbvvlsfdcudhfb2h5cf9hterxrwxrwdnqwmrlztu0njixd0hhb0dcdgdqmmntavnfv2hfm3bwlwz3vk9oq2zpm3mtd0llwur3x1e3zjcwlwfjrw1kvhzjnmttbek?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Brasil deve registrar menor número de casos de malária em 48 anos - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYXZJUl9HY0NXTkNIc3UtbDlVTDU2dmRiWVhyUEFDcDJXbENCSnZuNUJDaWdFVEtVQ2R0UWpMcnlXNDRYWGtNUk5jXy1FQU9lT2RsZXdIU3dwUjBlWmZVRS1jaXltaUltSEVReWxWRkxIYkZhNzE1XzJwWTJDdVJSZ3NwdVpNS1hyanpZRVpzYVF2UGxieENMNlB5OTBab1UyQ0FHcFRtdGN5WW1laGxzRFpBTU9wcUp0UjNSeA?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:saude:brasil deve registrar menor numero de casos de malaria em 48 anos agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmivafbvv95cuxnyxzjul9hy0nxtknic3utbdlvtdu2dmriwvhyuefdcdjxbencsnzunujdawdfvetvq2r0uwpmcnlxndrywgtnuk5jxy1fqu9lt2rszxdiu3dwujblwmzvrs1jaxltaultsevrewxwrkxiykzhnze1xzjwwtjddvjsz3nwdvpns1hyanpzrvpzyvf2ugxieenmnlb5otbab1uyq0fhcfrtdgn5ww1lagxzrfpbtu9wcup0ujnsea?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Distrito Federal recebe 500 frascos da vacina contra mpox - Secretaria de Saúde do Distrito Federal",
+      "url_agregador": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX29BRFotM3h0akNKbGp6QlgtdV92R1pHS21rWVlyby04dVA2NVE2MFNUbGpxdjZqalE2M1ZrMEFZV2dyb0VURU1LSTlpV3RVV1BtcHNTMkp0VUN2N1R6eTF4R0FRbTlySEhobTlRVVp6anlEcGkyR09POXduY21PeWkwMTgzNDFLUG1JS19Cemc?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:saude:distrito federal recebe 500 frascos da vacina contra mpox secretaria de saude do distrito federal",
+        "url:https://news.google.com/rss/articles/cbmikafbvv95cuxox29brfotm3h0aknkbgp6qlgtdv92r1phs21rwvlyby04dva2nve2mfnubgpxdjzqale2m1zrmefzv2dyb0vuru1lstlpv3rvv1btchntmkp0vun2n1r6etf4r0frbtlysehobtlrvvp6anlecgkyr09poxduy21pewkwmtgzndflug1js19cemc?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "BioSummit Brasil: como ampliar a voz dos pacientes nas decisões sobre tratamentos no SUS - Biored Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHpLemUyUFlsR3kxemwxclZubENqM3E4VkJLdHcxb2VTeTlrNFJZSjAyanZ0QnVzU015V1ZmYTZxLWJTZlRjZGpXSTZHamdIakdvV05URTBtRGtFeTNXYlFndzYyQ29TaVBBdG1WbzExNkNZMUhNTmRZczVxVDR0V19CTVBZNVF1NnIxelFGaVdUMXE5M0RFdzVJS012bzVaSTNuWXgwMmlMWkRfN2ozX3hwdm8zX0U?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:saude:biosummit brasil como ampliar a voz dos pacientes nas decisoes sobre tratamentos no sus biored brasil",
+        "url:https://news.google.com/rss/articles/cbmitwfbvv95cuxnzhplemuyuflsr3kxemwxclzubenqm3e4vkjldhcxb2vtetlrnfjzsjayanz0qnvzu015v1zmytzxlwjtzlrjzgpxstzhamdiakdvv05urtbtrgtfetnxylfndzyyq29tavbbdg1wbzexnknzmuhntmrzczvxvdr0v19ctvbznvf1nnixelfgavdumxe5m0rfdzvjs012bzvastnuwxgwmmlmwkrfn2ozx3hwdm8zx0u?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "BioSummit Brasil: incorporação de tratamentos precisa se transformar em acesso no SUS - Biored Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQzB2dHVlVFRYb0pSdGttZ1dORGl1ZnRLelNhQVhudzhXUVdyWU5Ecnc1M21Gd0dQZXltRHl5MWh1V3B6ZTZUOU5EdmZJR1UxSXRuSGxIcUxyblROQktZRFR6WkRvVC1TZk1RTU9GdU5fYW1YWmxqRHdFeS1DWEtQaVhSMzZpSnMxeHViZFY1S0VhOGdnV2ZubUVBUjg5cHVLU1BxR1B3R0luRndHY2JKNnNhcmw4a1B1?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:saude:biosummit brasil incorporacao de tratamentos precisa se transformar em acesso no sus biored brasil",
+        "url:https://news.google.com/rss/articles/cbmiuafbvv95cuxpqzb2dhvlvfryb0psdgttz1dorgl1znrlelnhqvhudzhxuvdywu5ecnc1m21gd0dqzxltrhl5mwh1v3b6ztzuou5edmzjr1uxsxrusgxicuxyblroqktzrfr6wkrvvc1tzk1rtu9gdu5fyw1ywmxqrhdfes1dwetqavhsmzzpsnmxehvizfy1s0vhogdnv2zubuvbujg5chvlu1bxr1b3r0lurndhy2jknnnhcmw4a1b1?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Com menor número de casos em 48 anos, Brasil se aproxima da eliminação da malária - Agência Gov",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdDBwbEphUXBuc014cnRPNlRXSGNmaW1Tc3ZseDUxR2RMV2hZdGxVVVlQbnpmeHNoTUs2OUxWdC1mbExnQTJ2OVZ6Vm56a3BLcmpNTXlDd1R2U0h6UzBBUkJFMThrenVuOEJmRzdLdEp3cTduVWsxOWkzc0VodzA4RzVmeF9HVUxONHcza0dPQnJHbC1EcG1mR0J0R3FRbmlVbE9QNVhfeDRqZjFUdzBqX0o5RTFRdWlqb0ptM19GY2gyUmFFNG04azJDOUFDd0UxSlNpZjJVQU5KWjg?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:saude:com menor numero de casos em 48 anos brasil se aproxima da eliminacao da malaria agencia gov",
+        "url:https://news.google.com/rss/articles/cbmi2wfbvv95cuxnddbwbephuxbuc014cnrpnlrxsgnmaw1tc3zseduxr2rmv2hzdgxvvvlqbnpmehnotus2ouxwdc1mbexnqtj2ovz6vm56a3blcmpntxldd1r2u0h6uzbbukjfmthrenvuoejmrzdldep3ctduvwsxowkzc0vodza4rzvmef9hvuxonhcza0dpqnjhbc1ecg1mr0j0r3frbmlvbe9qnvhfedrqzjfudzbqx0o5rtfrdwlqb0ptm19gy2gyumffng04azjdoufdd0uxslnpzjjvqu5kwjg?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Dayse Amarilio focou mandato em saúde pública e no cuidado com profissionais da área - Câmara Legislativa do Distrito Federal - CLDF",
+      "url_agregador": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTEFFUUwxVERhd25wSEtBbFlsZm5ZbjlNbDcwaUtxOGhmYjZGOGd4Z0VDVTYtcEhXWGtmX3BEWjAwOG9pTXRPU2dtMXZXWVVyd0FLZlVQRUZPaG5yOHBjXzB2UVg2QmJRUm9uRTU0cnRrbkNaTmdVNVYtZmtSMmtuUE1CeU95SXVUTlo3Mk1LVmhld0w2M3lSb3VKWlVYd2s4ZzlHVEhzODNNenljNFpRTg?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:saude:dayse amarilio focou mandato em saude publica e no cuidado com profissionais da area camara legislativa do distrito federal cldf",
+        "url:https://news.google.com/rss/articles/cbmisafbvv95cuxnteffuuwxverhd25wsetbbflszm5zbjlnbdcwautxoghmyjzgogd4z0vdvtytcehxwgtmx3bewjawog9ptxrpu2dtmxzxwvvyd0flzlvqruzpag5yohbjxzb2uvg2qmjrum9urtu0cnrrbknatmdvnvytzmtsmmtuue1ceu95sxvutlo3mk1lvmhld0w2m3lsb3vkwlvyd2s4zzlhvehzodnnenljnfprtg?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Núcleos comunitários buscam fortalecer a prevenção de desastres e a participação popular no RS - Brasil de Fato",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUE1RMUtnYlJnTG1CQzdIS3hMUkdwXzdXc2U5SjVNaktwcGJKUGFqdEJRZ1RIQTVoelgzRzJsMmlfbkM5dVdHWG5iUDRnSkVnSjBZU19KUUJkTG1uMUlXdGRjbkxVcF9aQ25kSVJaa1pxWElmbW1pWDM3RTlkLWI0VU9oaF9yNURaZEs4a2lDYk5CRGhnM3NWajNSOVo4OTBJR2xtZmVyTlVEekQ1b0NVMXVId1R5WXI5bkp0cjhjUk11OUpHeVZveU1uWVZuenBJT3BVbw?oc=5",
+      "registrado_em": "2026-12-19T23:49:06+00:00",
+      "chaves": [
+        "title:saude:nucleos comunitarios buscam fortalecer a prevencao de desastres e a participacao popular no rs brasil de fato",
+        "url:https://news.google.com/rss/articles/cbmi1afbvv95cuxpue1rmutnyljntg1cqzdis3hmukdwxzdxc2u5sjvnaktwcgjkugfqdejrz1riqtvoelgzrzjsmmlfbkm5dvdhwg5iudrnskvnsjbzu19kuujktg1umulxdgrjbkxvcf9aq25ksvjaa1pxwelmbw1pwdm3rtlklwi0vu9oaf9ynurazes4a2ldyk5crghnm3nwajnsovo4otbjr2xtzmvytlveekq1b0nvmxvid1r5wxi5bkp0cjhjuk11ouphevzveu1uwvzuenbjt3bvbw?oc=5"
       ]
     }
   ]
