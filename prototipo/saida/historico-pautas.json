@@ -1,198 +1,8 @@
 {
-  "atualizado_em": "2026-12-19T00:17:59+00:00",
+  "atualizado_em": "2026-12-19T15:26:48+00:00",
   "retencao_dias": 30,
   "total_registros": 1360,
   "registros": [
-    {
-      "pilar": "lazer",
-      "titulo": "Brasília recebe reunião do Fornatur para debater avanços e perspectivas do turismo brasileiro - VOENEWS",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTdGNkE1VUZHc3o2MjgxTVNoN2NTZTByZDFTRXB2OVcxZDN2NFR6aW5EWTRzQjMyMWlQbWJDRFJ4Mk1BWU1KUGhfRmc2dm5ibHExMHpQaW80X2dxOUJQV2NrRUtPMnh3T0QzN3hJMzNlS3hBUEhDZ05uSmlTdHNuLUc3WjJVdzFPSW9KbTBhRV83WE5DcDE5NXRLaWVyUXBIOW5MTUJicTF6bUhWMUR3M3l3Q2dKMHNh?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:lazer:brasilia recebe reuniao do fornatur para debater avancos e perspectivas do turismo brasileiro voenews",
-        "url:https://news.google.com/rss/articles/cbmiuafbvv95cuxnetdgnke1vuzhc3o2mjgxtvnon2ntztbyzdftrxb2ovcxzdn2nfr6aw5ewtrzqjmymwlqbwjdrfj4mk1bwu1kughfrmc2dm5ibhexmhpqaw80x2dxoujqv2nrrutpmnh3t0qzn3hjmznls3hbuehdz05usmltdhnuluc3wjjvdzfpsw9kbtbhrv83we5dcde5nxrlawvyuxbiow5mtujictf6buhwmur3m3l3q2dkmhnh?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Entenda como a reforma tributária ameaça continuidade de incentivos à cultura no DF - Brasil de Fato",
-      "url_agregador": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeHJ3bEg0QmhxQjNKejlySzRSTzA5ckxaMUljSlNGQnlSNFJDUGJhYy16a2RsVW1VN0RJeHVubHd3VmJQQzJBdmJWX1dJRjVKbVU4ZUlYcWNxUnM5M1k3VWdQUU5FX21kMWhzWmt5bmFadE9ETjlEWEtZYWdkdW1hanFsaTlxTUJzZGZINmhZelVFUTk5UHJlenR2RGxwb0libzlGOXVORl9VUFhBanh5ajhWc3hhZ3dWYjlFSlNFNUNYZE1hb1E?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:lazer:entenda como a reforma tributaria ameaca continuidade de incentivos a cultura no df brasil de fato",
-        "url:https://news.google.com/rss/articles/cbmixgfbvv95cuxqehj3beg0qmhxqjnkejlyszrstza5ckxamuljslngqnlsnfjdugjhyy16a2rsvw1vn0rjehvubhd3vmjqqzjbdmjwx1djrjvkbvu4zulycwnxunm5m1k3vwdquu5fx21kmwhzwmt5bmfade9etjlewetzywdkdw1hanfsatlxtujzzgzinmhzelvfutk5uhjlenr2rgxwb0libzlgoxvorl9vufhbanh5ajhwc3hhz3dwyjlfslnfnunyze1hb1e?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "[VÍDEO]: Prefeito de Caicó bate a porta do Ministério do Turismo em Brasília - Blog do Robson Pires",
-      "url_agregador": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTkhwbW5KNHYtU0lzRzktMWdyUXJwQlE5aDNoNGpYMkpfMjhvdXYwVkl6eHBrT1QtU040WW0xd3RLUm1wM1FaZ0NQSEoxQUtoM1BKNFNEakJPSWhTakdsWlRGMzJGMjhDY2JGZmU1a19LNEF6RHlUd3VOSkVLUDhVVlZOT2N3ZVdkcHM2NHhiQmVWVHlQQVVuQmk5cmZsUXNwOUZicVJraw?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:lazer:video prefeito de caico bate a porta do ministerio do turismo em brasilia blog do robson pires",
-        "url:https://news.google.com/rss/articles/cbmipwfbvv95cuxptkhwbw5knhytu0lzrzktmwdyuxjwqle5adnongpymkpfmjhvdxywvkl6ehbrt1qtu040ww0xd3rlum1wm1faz0nqseoxqutom1bknfneakjpswhtakdswlrgmzjgmjhdy2jgzmu1a19lnef6rhlud3voskvludhvvlzot2n3zvdkchm2nhhiqmvwvhlqqvvuqmk5cmzsuxnwouzicvjraw?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "TEDx Universidade de Brasília acontece nesta quinta-feira (19), com programação aberta ao público - Visite Brasília",
-      "url_agregador": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWk8tYUZHc3hoeGdTSVdBa3E4aWFqUDkxeHE3anFicHBBR1BYYjRWa2JfQTV2RF9KdVlxRUdEUkZEWGRGR1p2TnVUVURzV0sxQWxCNVZkN1JXLXhhUDEzZHNjWTlvOENXbjBPaEpyOEtfVXQ3LWF2b2FZcFQxRmdfcnRsQVZMTTdmb0dtazF5aF9RT3JQNmVtVDFmV3A3dDFtYlZEa01jeXZ2XzIyVlZTLUVobWI5ZXBPNjVQc3h1b2t1Y2MyWEVnQmZ0RmZOdw?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:lazer:tedx universidade de brasilia acontece nesta quinta feira 19 com programacao aberta ao publico visite brasilia",
-        "url:https://news.google.com/rss/articles/cbmizgfbvv95cuxpwk8tyuzhc3hoegdtsvdba3e4awfqudkxehe3anfichbbr1byyjrwa2jfqtv2rf9kdvlxrudeukzewgrgr1p2tnvuvurzv0sxqwxcnvzkn1jxlxhhudezzhnjwtlvoenxbjbpaepyoetfvxq3lwf2b2fzcfqxrmdfcnrsqvzmttdmb0dtazf5af9rt3jqnmvtvdfmv3a3ddftylzea01jexz2xziyvlztluvobwi5zxbpnjvqc3h1b2t1y2mywevnqmz0rmzodw?oc=5"
-      ]
-    },
-    {
-      "pilar": "esportes",
-      "titulo": "Sobradinho EC anuncia reforços e renovações para a temporada 2027 - Esportes Brasília",
-      "url_agregador": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmdKbHl3YmJCbmVlbXJuS3dPeHNXYnZaTjc5SGlaRFN5OVZ2MHVJZmhLTjBEd1ZZXzZZXzVxejk5SGc4bGkzdXM3TEF1a0RSTk80bGNJRDk3QUZIYXd3Nk90aU0tVDVwY3BVVWFTN01RRlpXNVNuYndtdHdDeE9pWmI2ZHBvamFadGVtOWhiRFFVeTFhXzlwTjFLQXFlZ192SVEwcXVaMVhrNEVmcUdybENfWXE?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:esportes:sobradinho ec anuncia reforcos e renovacoes para a temporada 2027 esportes brasilia",
-        "url:https://news.google.com/rss/articles/cbmitafbvv95cuxnvmdkbhl3ymjcbmvlbxjus3dpehnxynzatjc5sglarfn5ovz2mhvjzmhltjbed1zzxzzzxzvxejk5sgc4bgkzdxm3tef1a0rstk80bgnjrdk3quziyxd3nk90au0tvdvwy3bvvwftn01rrlpxnvnuyndtdhddee9pwmi2zhbvamfadgvtowhirffvetfhxzlwtjflqxflz192svewcxvamvhrnevmcudybenfwxe?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Agência Brasil vence prêmio nacional de jornalismo em saúde e ciência - Agora Litoral",
-      "url_agregador": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNldfczFSU3ZvSmk5QXZnN1hUU1BQbGRhWGRUemg3d0hnYnRxSEhIbjZidno1cVBVd1prZWRWQXlKVTZGdFBUbDkwc0hWQzRBSmFjOFJKTmRzNHVXTkstNzE1QXRpNm0wbGdlU0ZIVTJaWmtUZ1Q1WmZBbEpBU19lQ1l1UDA4UU5LOUpNTlE0RDZJT1dZbVRGc0YwV3B4Y1VZWXoyQnZHUXNGWEp4RXc?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:saude:agencia brasil vence premio nacional de jornalismo em saude e ciencia agora litoral",
-        "url:https://news.google.com/rss/articles/cbmirgfbvv95cuxnnldfczfsu3zvsmk5qxznn1huu1bqbgrhwgruemg3d0hnynrxsehibjzidno1cvbvd1przwrwqxlkvtzgdfbubdkwc0hwqzrbsmfjofjktmrznhvxtkstnze1qxrpnm0wbgdlu0zivtjawmtuz1q1wmzbbepbu19lq1l1uda4uu5loupntle0rdzjt1dzbvrgc0ywv3b4y1vzwxoyqnzhuxngwep4rxc?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "De faixa a coroa: A seis dias da final, Miss Brasil passa mal e se afasta da agenda do Miss Universo 2026 - UOL",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOak9iRkx5Q0ZPS19jSXFLR2FaYTRoUVEzbjl2RUNwTTJENGVjd2dFeFdEblJWdkVzZU9lVFFabkhWWVpGMjlQNWZVa2huMXlJX1lBU2YyMVl3cThBTTQ2M2tYUHcxcVJxUEVKUFRvdERtLU5kRVpXaEZMQTFsa2FKZ2d1Z2lSLVRFVkF3T0lkakhxRHV2ck5HaTdxS0NKTUlYWWxGNmF0WXlKd3FvT2dlZTVEVThaeWtTWk5mRDlnMFZTeDFKYVNHUWxoaHRZcmpidFdFRlp0ajM2a0lqbWRURVp4akFfV2RvTlFSaA?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:saude:de faixa a coroa a seis dias da final miss brasil passa mal e se afasta da agenda do miss universo 2026 uol",
-        "url:https://news.google.com/rss/articles/cbmi7afbvv95cuxoak9irkx5q0zps19jsxflr2faytrouvezbjl2runwttjengvjd2dfefdebljwdkvzzu9lvffabkhwwvpgmjlqnwzva2humxljx1lbu2yymvl3cthbttq2m2tyuhcxcvjxuevkufrvdertlu5krvpxaezmqtfsa2fkz2d1z2lslvrfvkf3t0lkakhxrhv2ck5hatdxs0nktulywwxgnmf0wxlkd3fvt2dlztvevthaewttwk5mrdlnmfztedfkyvnhuwxoahrzcmpidfdfrlp0ajm2a0lqbwrurvp4akffv2rvtlfsaa?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Casos de mpox caem 90% no Brasil em 2026, aponta Ministério da Saúde - Rede Onda Digital",
-      "url_agregador": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IS2pBQi02OGZJYktzUlRnRmEzdm9Gc3VnWEFobnM4WUM4NzJuRy1Cbzd6VW51ZGdfZ0NCdmswMU5GdjRjZm4zMXNtTV9mdFNzRE5TemNlSzFsOHpKVk5HWk5nX1NlWkRla0NTbUxfSXlNV0E?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:saude:casos de mpox caem 90 no brasil em 2026 aponta ministerio da saude rede onda digital",
-        "url:https://news.google.com/rss/articles/cbmic0fvx3lxte5is2pbqi02ogzjyktzulrnrmezdm9gc3vnwefobnm4wum4nzjury1cbzd6vw51zgdfz0ncdmswmu5gdjrjzm4zmxnttv9mdfnzre5temnlszfsohpkvk5hwk5nx1nlwkrla0ntbuxfsxlnv0e?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Menos abatimento para a saúde - Jornal de Brasília",
-      "url_agregador": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeVZaU1dJUnBBdVNsV2UwMkN4TzIwZXB0QnBXbWtxTnRyRHc5YlBXdU5Vak5MUFJ3UmtLdFVKcHdHbnRCbVBhd3U1RzJXSFVUWUlaRFVaUE1YTjhiVlBOU0RsWWxRZ3VLRHJNOEVfVDljTGZvNkNnYTg3bVpjQVBlSm5NTmIzTXFtOC1CeV9COURscEJEZzctc3ZYaw?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:saude:menos abatimento para a saude jornal de brasilia",
-        "url:https://news.google.com/rss/articles/cbmimwfbvv95cuxpevzau1djunbbdvnsv2uwmkn4tziwzxb0qnbxbwtxtnryrhc5ylbxdu5vak5mufj3umtldfvkchdhbnrcbvbhd3u1rzjxsfvuwularfvaue1ytjhivlbou0rswwxrz3vlrhjnoevfvdljtgzvnknnytg3bvpjqvblsm5ntmiztxftoc1cev9courscejezzctc3zyaw?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Brasil mantém certificação de país livre do sarampo, confirma Opas - Leouve",
-      "url_agregador": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX0lMWnBQVUxtZkZIeDFqNEtOMjNmSFdvSWpvMWNFVWJiZU1mZUF5Q1UwNm41d3pDMktITFJjdk81V3NiNzh1MDdxOGNCUjh0XzlJeVpxT2Rxbl93YzJCZHVwMTEyOWJLS095bXlZXzdiU1VLNElzV0xYWUJaOWtuTmJqY2F0ZElaWVFlR2gySGRVVHBGWDBTb0VRUQ?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:saude:brasil mantem certificacao de pais livre do sarampo confirma opas leouve",
-        "url:https://news.google.com/rss/articles/cbmimwfbvv95cuxpx0lmwnbqvuxtzkziedfqnetomjnmsfdvswpvmwnfvwjizu1mzuf5q1uwnm41d3pdmktitfjjdk81v3ninzh1mddxogncujh0xzljevpxt2rxbl93yzjczhvwmteyowjls095bxlzxzdiu1vlnelzv0xywujaowtutmjqy2f0zelawvflr2gysgrvvhbgwdbtb0vruq?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Saúde envia mais 1.000 frascos de vacina contra mpox ao Rio - TV Sim Brasil",
-      "url_agregador": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWJqZUhwbjRLemFnMXQ4Mzd5Y2pGTXJKd2VTb0RxOTZvdmNrZFlWQTMwem5OMWc1elQtSjJDWmZlc3A5ZlFuSTVIMkd3c18zX05OMGxKY211QVRSaWFmaVZ3UndvQUtlNmRmYUd1SVcwanFaenRmN19ESjBHUDhLbTdISFR6RFRUbWVOa1FocDNTa3pLa21ZVkdaTkg2dWMzNHVjQzBOVzZEN2hGTlE?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:saude:saude envia mais 1 000 frascos de vacina contra mpox ao rio tv sim brasil",
-        "url:https://news.google.com/rss/articles/cbmirgfbvv95cuxqlwjqzuhwbjrlemfnmxq4mzd5y2pgtxjkd2vtb0rxotzvdmnrzflwqtmwem5omwc1elqtsjjdwmzlc3a5zlfustvimkd3c18zx05omgxky211qvrsawfmavz3undvqutlnmrmyud1svcwanfaenrmn19esjbhudhlbtdisfr6rfrubwvoa1focdnta3pla21zvkdatkg2dwmznhvjqzbovzzen2hgtle?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Vitru Educação expande operação presencial com nova faculdade de saúde em São Paulo - Brasil Inovador",
-      "url_agregador": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcmRfMDA2akZxZGxGeDQzNEFrM3NVRTZELVNsd2NPN2hKbWZVdFhsN21mV1Buc0JPb1IwSWlUR24xdHVjUTRLT19DSnV1V21oV19uNXI5TUtLdE9tS2YwRmpfbWVHblRjbzh1MkVyS1V1YjRLQ0FyUnVXVXhpQVdGd25SSDVhZjZXb1RTc1NLUUtSLWRYNXlGYTdmSkdBNU1ic3k0S3VhLWlYaEo1eUo3NnZwWmI?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:saude:vitru educacao expande operacao presencial com nova faculdade de saude em sao paulo brasil inovador",
-        "url:https://news.google.com/rss/articles/cbmitafbvv95cuxocmrfmda2akzxzgxgedqznefrm3nvrtzelvnsd2npn2hkbwzvdfhsn21mv1buc0jpb1iwswlur24xdhvjutrlt19dsnv1v21ov19unxi5tutlde9ts2ywrmpfbwvhblrjbzh1mkvys1v1yjrlq0fyunvxvxhpqvdgd25ssdvhzjzxb1rtc1nluutslwrynxlgytdmskdbnu1ic3k0s3vhlwlyaeo1euo3nnzwwmi?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Profissionais da prefeitura apresentam iniciativa para atenção odontológica a acamados em mostra do ‘Brasil Sorridente’ - Prefeitura de Manaus",
-      "url_agregador": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWctWmFXbWs2bDVBbXRKYzF4NVYzbElDbGFIby1BYW14QWlveDhtcjdRSjZrZVpVajYtOFJHVWwtM3FZbDc5RXBzenVQZi1OcnhoN3I0eEV2NUtqYlRiM0ltTlRXLXc2SlJoMXV0TFpMb3VVM3hCdXYtWnRNQnlkd3JoUEFZQ1dKRkQzbzR1Sl96YXcxcXRMNVl4bkRnRmJ0SFRUYw?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:saude:profissionais da prefeitura apresentam iniciativa para atencao odontologica a acamados em mostra do brasil sorridente prefeitura de manaus",
-        "url:https://news.google.com/rss/articles/cbmipafbvv95cuxqswctwmfxbws2bdvbbxrkyzf4nvyzbeldbgfiby1byw14qwlvedhtcjdrsjzrzvpvajytofjhvwwtm3fzbdc5rxbzenvqzi1ocnhon3i0eev2nutqylrim0lttlrxlxc2sljomxv0tfpmb3vvm3hcdxytwnrnqnlkd3jouefzq1dkrkqzbzr1sl96yxcxcxrmnvl4bkrnrmj0sfruyw?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Agência Brasil fica em 1º no Prêmio Einstein; jornalistas são destaque - Agência Brasil",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVWNXWE1XdXdjay1JcjRoQUNDWUtQRXdFQ1RoeWhnQlMtTjVBWUR1NmkxVTZuSXpMU2FJS05LaGFwLTE5SkpsTXpqRjMxbWN2ZXdzai1yMXd3ZVpsX3B5S3doUEpEQ3k0bUVLUlN5cUJYc2lsQVV5Nk1nWVdYWi1EM0QtZEhxbzVWdVdvakhnbmQ0azJRMWFUUERrZGtUVDZsbHpYNHhpVUd6ZUpJLVRLdTllLWdBbXFWQ2tHMUFfVmZtTlNzVVZVNXhXQ05qRVZWeWdLQUNhc3Rld0lv?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:saude:agencia brasil fica em 1o no premio einstein jornalistas sao destaque agencia brasil",
-        "url:https://news.google.com/rss/articles/cbmi3afbvv95cuxovwnxwe1xdxdjay1jcjroqundwutqrxdfq1roewhnqlmttjvbwur1nmkxvtzusxpmu2fjs05lagfwlte5skpstxpqrjmxbwn2zxdzai1ymxd3zvpsx3b5s3douepeq3k0buvluln5cujyc2lsqvv5nk1nwvdywi1em0qtzehxbzvwdvdvakhnbmq0azjrmwfuuerrzgtuvdzsbhpynhhpvud6zupjlvrldtlllwdbbxfwq2thmuffvmzttlnzvvzvnxhxq05qrvzwewdlqunhc3rld0lv?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "SP recebe novas doses da vacina contra a mpox; saiba quem pode receber - Agência Brasil",
-      "url_agregador": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcmM2MDJIeG5QQ2ttVXJYTXlTUWZXeWFKWWJaMjREWTZQNGRELXBGZ201OEFULUVzQWJ6V0V3Ynhad2RJWjBiNDRrMnNDVjZ0SjI2eXdrVFRqaEQtVHJYZERDd1pkakJlcmRpWHFRaXZIUndVal9UVmtrN2xxTlVJcy10S2toQloxU0p5Rzg2eUZHaTVMMDNXYk1ORlZBMTBDRl9JSjIxbW1ObTJGYXRUMDdWNjlOTTFCaW9Jc19uaw?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:saude:sp recebe novas doses da vacina contra a mpox saiba quem pode receber agencia brasil",
-        "url:https://news.google.com/rss/articles/cbmivwfbvv95cuxqcmm2mdjieg5qq2ttvxjytxltuwzxewfkwwjamjrewtzqngrelxbgz201oefuluvzqwj6v0v3ynhad2rjwjbindrrmnndvjz0sji2exdrvfrqaeqtvhjyzerdd1pkakjlcmrpwhfraxziundval9uvmtrn2xxtlvjcy10s2toqloxu0p5rzg2euzhatvmmdnxyk1orlzbmtbdrl9jsjixbw1obtjgyxrumddwnjlottfcaw9jc19uaw?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Avanço do sarampo no Brasil e nas Américas acende alerta para vacinação em Balsas - Diário Sul Maranhense",
-      "url_agregador": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWU4zdUJMVGVOaG9uUDlycGNfc3ZsZHF0NHJwNm4tbFVjU1BXVTVEUktGYTNONnZDSjZSWDFhajhnQWtPQjBhbmdjZzdzZm5FOGFlRUZ3VHBkYnNpRV8wRkVreWZzSklfSzU1MmxUQ01UZ0xlemNOV0wyYXpPbTFSV0FZNzNyWkQ5WFpXNkZnQ201NksxdFRPOFo5bE1fRjd5dDRSRG5xaXJwcmhtaGZ4YWt2NTNfTVExUk9NQnZ2ZHhmckNidEFN?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:saude:avanco do sarampo no brasil e nas americas acende alerta para vacinacao em balsas diario sul maranhense",
-        "url:https://news.google.com/rss/articles/cbmixwfbvv95cuxqwu4zdujmvgvoag9uudlycgnfc3zszhf0nhjwnm4tbfvju1bxvtveuktgytnonnzdsjzswdfhajhnqwtpqjbhbmdjzzdzzm5fogflruz3vhbkynnprv8wrkvrewzzsklfszu1mmxuq01uz0xlemnov0wyyxppbtfsv0fznznywkq5wfpxnkznq201nksxdfrpofo5be1frjd5ddrsrg5xaxjwcmhtagz4ywt2ntnftvexuk9nqnz2zhhmcknidefn?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Saúde faz alerta pela vacinação contra a Covid 19 – Agência Brasil Central - Goias.GOV",
-      "url_agregador": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUkNUaTh6RnhUOG1VYWJNUndaOEtyajlTOWZ1S0tnZC1VTnVpSWxRd0NOYzlZbUFJazNRTlpVakdMME8wdnpQd2RSWmgwYm1ieFpUZmdkNDFkLU9ILVZ3aUxCeHNCamhNZ0J3cldHbEdCeEFaNlFjQ2xCRHc1bHo5Zg?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:saude:saude faz alerta pela vacinacao contra a covid 19 agencia brasil central goias gov",
-        "url:https://news.google.com/rss/articles/cbmigafbvv95cuxnuknuath6rnhuog1vywjnundaoetyajltowz1s0tnzc1vtnvpswxrd0noyzlzbufjaznrtlpvakdmme8wdnpqd2rswmgwym1iefpuzmdkndfklu9ilvz3auxcehncamhnz0j3cldhbedceefanlfjq2xcrhc1bho5zg?oc=5"
-      ]
-    },
-    {
-      "pilar": "fitness",
-      "titulo": "No lançamento da Revista Brasileira, os caminhos do Brasil - Academia Brasileira de Letras |",
-      "url_agregador": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNXAybXFIU0RaUVJIY1hIRjhPNi0xWTNJMURhak1GeG9MbHZGTFRWcTRsTHRRMFh6VzFqaFVxVFhnY1p2SjNQUlQ0VlZPYlNoRVNKVVFGSWF6SVk2bHNFSlZVTWxTaEx6dEszaC1KZmJOUkphZV9FbTJscDhaZjBwTjd5RnItNXJPX0NreDJKRG5zU2YyWDRkUkpR?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:fitness:no lancamento da revista brasileira os caminhos do brasil academia brasileira de letras",
-        "url:https://news.google.com/rss/articles/cbmimgfbvv95cuxpnxaybxfiu0rauvjiy1hirjhpni0xwtnjmurhak1geg9mbhzgtfrwctrsthrrmfh6vzfqafvxvfhny1p2sjnqulq0vlzpylnorvnkvvfgswf6svk2bhnfslzvtwxtaex6deszac1kzmjoukphzv9fbtjscdhazjbwtjd5rnitnxjpx0nredjkrg5zu2yywdrkukpr?oc=5"
-      ]
-    },
-    {
-      "pilar": "fitness",
-      "titulo": "Plano de R$ 99 mil, bar all inclusive: por dentro da academia com a mensalidade mais cara do Brasil - Terra",
-      "url_agregador": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdFFPTWVVYjQxYWh4aHhpUjR5VmEwUTgya3pmaDJlS0xhQ2xoam5ZM3JMQlJWbDJSMFYtbk1UdURDUjVXY3otOEpRbEFmMHhyN1pvZ1RVRUNJN3A1UmRGZy1MTHp4RG55SVlvckFHVEpmdWtsWktSMk9feTBCREVMTElyM3hvdUtsdkVWQnhlMldQbjhpZEFEQU9wdlhNVVJfd2N6ejhfYXBSaEFFSnF4LXFsYVY2dmpQN1BwZFhOcGVDZm5pakxIRUY5WWlMa2hBRGJoMHBjRUdOLVl3WDJubmc5ZTJWdG1GZEtTX1dWWWYzdkdUSDMtUEtWa1ZLWWwwd053THVodw?oc=5",
-      "registrado_em": "2026-11-19T02:29:02+00:00",
-      "chaves": [
-        "title:fitness:plano de r 99 mil bar all inclusive por dentro da academia com a mensalidade mais cara do brasil terra",
-        "url:https://news.google.com/rss/articles/cbmihwjbvv95cuxndffptwvvyjqxywh4ahhpujr5vmewutgya3pmadjls0xhq2xoam5zm3jmqljwbdjsmfytbk1udurdujvxy3otoeprbefmmhhyn1pvz1rvrunjn3a1umrgzy1mthp4rg55svlvckfhvepmdwtswktsmk9fetbcrevmtelym3hvdutsdkvwqnhlmldqbjhpzefequ9wdlhnvvjfd2n6ejhfyxbsaeffsnf4lxfsyvy2dmpqn1bwzfhocgvdzm5pakxiruy5wwlma2hbrgjomhbjrudolvl3wdjubmc5ztjwdg1gzettx1dwwwyzdkdusdmtuetwa1zlwwwwd053thvodw?oc=5"
-      ]
-    },
     {
       "pilar": "esportes",
       "titulo": "Canaã mantém parte do elenco para estreia na elite do futebol do DF - Esportes Brasília",
@@ -13601,6 +13411,196 @@
       "chaves": [
         "title:lazer:gdf anuncia licitacao de r 6 milhoes para construcao de centros culturais metropoles",
         "url:https://news.google.com/rss/articles/cbmiuafbvv95cuxps2fwdzj4uhppnxlxtnfnmhpveetnalrrmef5mjb5alhxtfzhqwtnslb2ddvqnvvjn1vknfllehv4r1jkv2fjngz0edkxmhgtbw5peejtv1qwyjf6q0xgcm53bvqzs19sbupcrfndekxqzutootjvttmywmhoudv1dl9kyzdidgz0tfdqvmlnuehlmdgyn2s4seo5m1vdvjkybwjmt3ztzkrwyxzvt2jdvxbqyktmvtaw?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Rio alerta para mudança na circulação do vírus da Influenza A - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2ZqQjJQUUR1Q3c2bWhTVEFKdVBnUFAtTjNjOTg5VFNubk4zLUVlc1NOU3AzMThXNW5KYU4zcmc3ZktTZE5wM1BEaWZLaE94QjB2ODduSDlyWFB0Q0pzV05PWDlTSm5jOFZQWG15VVo5bEtXYl9SakJTQ0VndS1aTWJMWC1FV0x4eGFEOWhWcGc4bVVKY3RodmV6VjNaRWFHQjllWTJYTUVjcEszSXk2RnF2WXd0RUE?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:saude:rio alerta para mudanca na circulacao do virus da influenza a agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmitwfbvv95cuxpz2zqqjjquur1q3c2bwhtvefkdvbnufattjnjotg5vfnubk4zluvlc1nou3azmthxnw5kyu4zcmc3zkttze5wm1beawzlae94qjb2oddusdlywfb0q0pzv05pwdltsm5jofzqwg15vvo5betxyl9sakjtq0vnds1atwjmwc1fv0x4egfeowhwcgc4bvvky3rodmv6vjnarwfhqjllwtjytuvjceszsxk2rnf2wxd0rue?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc0VibERDMEM5OFdHR0d6OEwwS1pPN2QwdDNOQ0Z4R1BSLTRqbVhmcjdJa3pEaHNYNFZQaTAzVEFjMVRibDVnanJUdkpqa3d4X3lUNUtyNUVza2JKcXpINGdvc0pJZU5OZFBxTjZUNWJJTXlzVWowVVRISDBKbmVld3kzRU51Q25SeFB6aFFGN3lTR1dHenlLMWxMZlUtYkZ1WjNIMUFWYjhvVjFJVXhIb2NTT0RjMjR3UHQ3cTlPYw?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:saude:wi fi brasil leva internet a 2 845 municipios e amplia acesso a saude agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmivwfbvv95cuxqc0viberdmem5ofdhr0d6oewws1ppn2qwddnoq0z4r1bsltrqbvhmcjdja3peahnynfzqatazvefjmvribdvnanjudkpqa3d4x3lunutynuvza2jkcxpingdvc0pjzu5ozfbxtjzunwjjtxlzvwowvvrisdbkbmvld3kzru51q25sefb6affgn3ltr1dhenllmwxmzlutykz1wjnimufwyjhvvjfjvxhib2ntt0rjmjr3uhq3ctlpyw?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Vacinação reduz infecção e mortes relacionadas ao VSR entre bebês - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTmt1UkRUekU4ZEtDaERlMWdKRzJTdElMeGFQWnpxdmUyQ3VTWlpGOXhUYU9abW0wLW5sVUhCbWYzbk9aaF9MeEFaYkRCSXgyNlFkbkhSNEh6ZUJ5blZsOUFheWRTTWpfSEdUNEVvdmZfY2ZIbXlqcXNIMU9tamItc05ocm1GMExURHM1dGFEUXMzeHJmTlI1aEFNR3dJWERSNnhzMHVwX19NWV9kOTA1TFVHSGVVd004SEpqT282dFY2RHFJd2VIQUthTm9qblJIcVhRWnZTaw?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:saude:vacinacao reduz infeccao e mortes relacionadas ao vsr entre bebes agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmi1wfbvv95cuxqtmt1ukrueku4zetdaerlmwdkrzjtdelmegfqwnpxdmuyq3vtwlpgoxhuyu9abw0wlw5svuhcbwyzbk9aaf9meefaykrcsxgynlfkbkhsneh6zuj5blzsoufhewrttwpfsedunevvdmzfy2zibxlqcxnimu9tamitc05ocm1gmexurhm1dgfeuxmzehjmtli1aefnr3djwersnnhzmhvwx19nwv9kota1tfvhsgvvd004sepqt282dfy2rhfjd2viquthtm9qbljicvhrwnztaw?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVDhHclRsRHNFTENoUjZGblhPQ2ZDWjNmdWtJRndWYk11QlpPVWlva0tGOTlOeDFNSVcta1dIbDZhd083UnhQS25ZRnlNSzVDMDJIVWoxdXYyLTh4WjQ5dlZ5RmpuSkNTby0tR25RUktBb05vWWNFbmtGdS1La3V6dzROUHdMeHhaVWVROG1OSEJuU0J0a2VEVmJuWHNlbnNTclhXdjRNaV9oRm9oUmV4OW0tWEM1a2w3UGV1VUJMNA?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:saude:casos de srag por covid 19 estao em alta em todo o pais diz fiocruz agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmivwfbvv95cuxqvdhhclrsrhnftenoujzgblhpq2zdwjnmdwtjrndwyk11qlppvwlva0tgotloedfnsvcta1dibdzhd083unhqs25zrnlnszvdmdjivwoxdxyylth4wjq5dlz5rmpuskntby0tr25ruktbb05vwwnfbmtgds1la3v6dzrouhdmehhavwvrog1osejuu0j0a2vevmjuwhnlbnntclhxdjrnav9orm9oumv4ow0twem1a2w3ugv1vujmna?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Calor: animais do zoológico de Fortaleza recebem cuidados especiais - TV Brasil |",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTXlOU2dpbjFqWGhaS3hDMWFlcUVua1REcmJLNG5pNDJjYXJoWEI4NzgwU2ZKOHBkR2pIUl9BcllwaGk3Mnd5aUNQVVY4NWh3MUtEWXFiWjU2RzA2WTNSUHZvNTJ6NVdvT0E2YWRTaGl3T09jYjRINUFWVUhYNnFnTC1QVUZGWTQ3Z09YWGJROVR4dllvclltMTFSOENIS2JsSy11MEVCazc5QlZLblRHakt6NnBteERRVVE?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:saude:calor animais do zoologico de fortaleza recebem cuidados especiais tv brasil",
+        "url:https://news.google.com/rss/articles/cbmiugfbvv95cuxotxlou2dpbjfqwghas3hdmwflcuvua1recmjlng5pndjjyxjowei4nzgwu2zkohbkr2piul9bcllwagk3mnd5aunqvvy4nwh3mutewxfiwju2rza2wtnsuhzvntj6nvdvt0e2ywrtagl3t09jyjrinufwvuhynnfntc1qvuzgwtq3z09ywgjrovr4dllvclltmtfsoenis2jssy11mevcazc5qlzlblrhakt6nnbteerrvve?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Ministério da Saúde entrega 3 mil doses da vacina contra a mpox a São Paulo - Governo Federal",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSEE3Nlc5aXRSa2x2aWp1TTkzZHZVaW9wTGtTUlpBckthd28xaU9OMC1iX1ByT0NjcmJzUTcwX2lGV1ZvbUxvcG1GOHl1RXBVbUpmX0RNb1dnX2JnOU1yclg0enkxR0tGd0JRZWR6MlViSlRkeHh5NVpjQkpkWUx3a19SM1ROUGZwN2VUa21HWTdPX0NYXzBDb3lNNXdVVzdZODcwdmU5a05odmZtamI2SEV0Uk5fS2RwUnhSUm5WNi1TV3k3cDNXR3NySlNHdi1GTGVrUg?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:saude:ministerio da saude entrega 3 mil doses da vacina contra a mpox a sao paulo governo federal",
+        "url:https://news.google.com/rss/articles/cbmi1afbvv95cuxpsee3nlc5axrsa2x2awp1ttkzzhzvaw9wtgttulpbckthd28xau9omc1ix1byt0njcmjzutcwx2lgv1zvbuxvcg1gohl1rxbvbupmx0rnb1dnx2jnou1yclg0enkxr0tgd0jrzwr6mlvislrkehh5nvpjqkpkwux3a19sm1rougzwn2vua21hwtdpx0nyxzbdb3lnnxdvvzdzodcwdmu5a05odmztami2sev0uk5fs2rwunhsum5wni1tv3k3cdnxr3nyslnhdi1gtgvrug?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Brasil se aproxima da meta de eliminação da malária com ações de prevenção, diagnóstico e controle - www.gov.br",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ21ISlhFME9lRzZFNGZmc1N2eUFWZlgyblIxYXpzV2RvSlFza2x0em1icko0UWpuNG5acUgtWFFEczFnT1Z0bmlXOHA2cVBoMmJmaG5WVVR1djE3VVZ3NlBqMFFyV2ZLaUp0ZElzcTY1eXExdmJJU1lVTTBtVGxudDR3STBLR2JKUk9UUmNzN0gwWU03Nzl2VWQtMTc0c1M0Y0ptSnNrVldrV21aQ2dWcUZoSWRmQlVr?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:saude:brasil se aproxima da meta de eliminacao da malaria com acoes de prevencao diagnostico e controle www gov br",
+        "url:https://news.google.com/rss/articles/cbmiuafbvv95cuxnq21islhfme9lrzzfngzmc1n2eufwzlgyblixyxpzv2rvslfza2x0em1icko0uwpung5acugtwffeczfnt1z0bmlxoha2cvbommjmag5wvvr1dje3vvz3nlbqmffyv2zlaup0zelzcty1exexdmjju1lvttbtvgxuddr3stblr2jkuk9uumnzn0gwwu03nzl2vwqtmtc0c1m0y0ptsnnrvldrv21aq2dwcuzoswrmqlvr?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Vigilância Ambiental intensifica ações de prevenção e cuidado com animais no DF - Agência Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdERVMFZGRzVENEE2VEx3RS0zamtmLVZhQ0VxOXlBcXdJVmZXbHJkaHB4cXNCMEVLeUJORkthdVhZUVdFdTdyMi1DWXdkd1BfcGdkaW9aR1BYOU5vNzE5MjJZTVVDRzl6eUVsdnF1QldTM2FnX2pFNEpHZXozbEZsdGNhLWx5Q1lCT2xVN1R2M054UFMxUUloWU8tYWh5N0JwamdQRHp4ckx3T290MHB6TGd0dk9PUQ?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:saude:vigilancia ambiental intensifica acoes de prevencao e cuidado com animais no df agencia brasilia",
+        "url:https://news.google.com/rss/articles/cbmitgfbvv95cuxpdervmfzgrzvenee2vex3rs0zamtmlvzhq0vxoxlbcxdjvmzxbhjkahb4cxncmevleujorkthdvhzuvdfdtdymi1dwxdkd1bfcgdkaw9ar1byou5vnze5mjjztvvdrzl6euvsdnf1qldtm2fnx2pfnephzxozbezsdgnhlwx5q1lct2xvn1r2m054ufmxuulowu8tywh5n0jwamdqrhp4ckx3t290mhb6tgd0dk9puq?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "A economia da longevidade e o que esperar do mercado de wellness em 2027 - InfoMoney",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMTYyTVBEZDI1amw3aDRlbzA3dDVRRW9RZjh5X2RBX3I3Q1JTNVp1RWVRbk1EQTNhVVZpa3hvQzM2ZFVvcC1rYWpHZklVampNSElhQ1U5U0JKdnN2MVptSGd6VVcxc1ZWb1gyaXR3RXpHUDBndVJIVkRXVTg1dzJ2WWJZMjM2d3VJUDNJbVNKWTFTcExEUTRkMWJjdkpMM3F4TGpkTU9fLXZuM1FhYkNwT09MNmowM2dKNnJCcE9FaU9wYm1RbmRLZtIBzgFBVV95cUxNSUF5M2xUSnhIMGtqSTlZOHRqYm10dUdURDZ0cFpOZDZTSFRtUDRhLVdta0tuWUtYUHpUTzE4UTAtRXNlYnlRYnNKUGxRRkx1SzhsQ2ZLTnljLUt1RG5WbUhkNlpLS2twbEdmVV8wYTlNVHpnTHU2QzBHcWJSb1hpeEpZR0t5enV1VkhHUGlmQWQ4NEU0QXZzNUV5Z1FwRmx2NWcwZndMVlNQUm1LYmprTnc2eXZzNmtmdGdQLVR0dFAtanNUNG8xNjZJbFpMZw?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:fitness:a economia da longevidade e o que esperar do mercado de wellness em 2027 infomoney",
+        "url:https://news.google.com/rss/articles/cbmiyafbvv95cuxpmtyytvbezdi1amw3adrlbza3ddvrrw9rzjh5x2rbx3i3q1jtnvp1rwvrbk1eqtnhvvzpa3hvqzm2zfvvcc1rywphzklvampnselhq1u5u0jkdnn2mvptsgd6vvcxc1zwb1gyaxr3rxphudbndvjivkrxvtg1dzj2wwjzmjm2d3vjudnjbvnkwtftcexeutrkmwjjdkpmm3f4tgpktu9flxzum1fhyknwt09mnmowm2dknnjcce9fau9wym1rbmrlztibzgfbvv95cuxnsuf5m2xusnhimgtqstlzohrqym10dudurdz0cfpozdztsfrtudrhlvdta0tuwutyuhputze4utatrxnlynlrynnkugxrrkx1szhsq2zltnljlut1rg5wbuhknlpls2twbedmvv8wytlnvhpnthu2qzbhcwjsb1hpeepzr0t5env1vkhhuglmqwq4neu0qxzznuv5z1fwrmx2nwcwzndmvlnqum1lymprtnc2exzznmtmdgdqlvr0dfatannung8xnjzjbfpmzw?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Royal Tulip Brasília Alvorada inaugura nova academia com equipamentos Matrix e serviços exclusivos - Gazeta da Semana",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQk96dTNHMDZCcEZ6NjZUOElxNVlvcEFlOF9UOUFNOEtESHI1M3hRa21rQ1RJbkJoVzRtdDQwUmdGNm1tMnZGcDRtMGhPQldsM1ZNa3laUXpyaXJCRVlLQy1NeHBUV0NkQlFOR0pzbXh3UWQzWTFCWWxYV3NNWmNVX2hSXzRwOUNzQlpLTnQ5dl9tbm1remhjU1EwdzVfREYyTVFfWTAyUHJtTDdVVk56NFJCWTYxMEZsZDEwcUZ6MXo4Mko1U0hpZEZDT1E4Q0VPSzFYd2p6NThvbkk?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:fitness:royal tulip brasilia alvorada inaugura nova academia com equipamentos matrix e servicos exclusivos gazeta da semana",
+        "url:https://news.google.com/rss/articles/cbmi2wfbvv95cuxpqk96dtnhmdzccez6njzuoelxnvlvceflof9uoufnoeteshi1m3hra21rq1rjbkjovzrtddqwumdgnm1tmnzgcdrtmghpqldsm1zna3lauxpyaxjcrvllqy1nehbuv0nkqlfor0pzbxh3uwqzwtfcwwxyv3nnwmnvx2hsxzrwounzqlpltnq5dl9tbm1remhju1ewdzvfreyytvffwtayuhjttddvvk56nfjcwtyxmezszdewcuz6mxo4mko1u0hpzezdt1e4q0vpszfyd2p6nthvbkk?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Nova diretoria da Academia Brasileira de Letras assume no Rio - BossaNews Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRGIyN2tvUEFWSENOYUxMRkUyYWlEQ2xaeF9IVU1pa0FDODFtMnRuTndtc1NiRFdEYTUtWTZtcmRDZzhOMnluTVRIU0p0UFpVWF9yZTl4ZHFhbHc0U19UbDJYZWxVOWNYc1UzRF82MjJrTUk4STVDMThuMU00TXU0LWhFMG03NzhuUmZlM1NoSEI?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:fitness:nova diretoria da academia brasileira de letras assume no rio bossanews brasil",
+        "url:https://news.google.com/rss/articles/cbmikafbvv95cuxnrgiyn2tvuefwsenoyuxmrkuyywleq2xaef9ivu1pa0fdodftmnrutndtc1nirfdeytutwtztcmrdzzhomnlutvriu0p0ufpvwf9yztl4zhfhbhc0u19ubdjyzwxvownyc1uzrf82mjjrtuk4stvdmthumu00txu0lwhfmg03nzhuumzlm1nosei?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Brasil: Abadia de Goiás entrega praça com quadra, Academia da Saúde e Banco Vermelho no Residencial Ipanema - Prensa Mercosur",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRW9lYVUwYnNGWllVTExPcVk5VTVZQ3FVU0U5Yi05VTc5UDZlLXBxTEpwQUo1TlhVQVk0MkExTTVxOEExT2JMdUpkSUtXOExSbXVmV2tMYVVKVl9VWEVvd0ZQZDBDakhBZTRVOWVja0FncnZLekZuWmpMNnlyNTdVNm5Eb3BndTdpeE12c2lxZzZ3ZXMtclUzM2tTSDRDaXpfMUxSZDBUSTRDWkwzYm8xWHlUYWV4S3dTVGtsUXJ3R2ljU00tdUNwVmg1cUFiOWo2a1VuU3h2WGxxdTY2?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:fitness:brasil abadia de goias entrega praca com quadra academia da saude e banco vermelho no residencial ipanema prensa mercosur",
+        "url:https://news.google.com/rss/articles/cbmi3afbvv95cuxprw9lyvuwynngwllvtexpcvk5vtvzq3fvu0u5yi05vtc5udzllxbxtepwquo1tlhvqvk0mkexttvxoeext2jmdupksutxoexsbxvmv2tmyvvkvl9vwevvd0zqzdbdakhbztrvowvja0fncnzlekzuwmpmnnlyntdvnm5eb3bndtdpee12c2lxzzz3zxmtcluzm2ttsdrdaxpfmuxszdbustrdwkwzym8xwhluywv4s3dtvgtsuxj3r2lju00tdunwvmg1cufiowo2a1vuu3h2wgxxdty2?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Antonio Carlos Secchin assume presidência da Academia Brasileira de Letras - Jornal Brasil em Folhas",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVDRsT2RiR2RQX294bklYZ0I3a0R0UU11ZnlzTklTZmFZWmZhQzFabUdaWlRFTkpmNW0tZlpwLVVvOVY3UnEwN2poOTN3bDhMZmlucWNtYnVhazJldi1Pc2RCSFdHb3ktcmUwRzA0N3JGMHJYU3FkUmU5U2R6U3hQNm9LTmxmTXhtRWlJZExtNS0xQkVzRjdkbEJiM0xGRV84Yk93QXhYaDl4RmlMSmthN20yOXY5S3JhRGMw?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:fitness:antonio carlos secchin assume presidencia da academia brasileira de letras jornal brasil em folhas",
+        "url:https://news.google.com/rss/articles/cbmiuwfbvv95cuxovdrst2rir2rqx294bklyz0i3a0r0uu11znlztkltzmfzwmzhqzfabudawlrftkpmnw0tzlpwlvvvovy3unewn2pootn3bdhmzmlucwntynvhazjldi1pc2rcsfdhb3ktcmuwrza0n3jgmhjyu3fkumu5u2r6u3hqnm9ltmxmtxhtrwljzextns0xqkvzrjdkbejim0xgrv84yk93qxhyadl4rmlmsmthn20yoxy5s3jhrgmw?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Filhas de Maíra Cardi têm acesso a fazendinha com passeios a cavalo, atividades ao ar livre e até ordenha de vacas - CARAS Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZkJaX3RobTZNM2FrTnBOZlZHcGVZNGxTWDdmQ0R0NG1IR1ZUSzZhMGNnRGxWNmd1Nm5YcVYtVzRfUzhfNTlrYy10RW9zNk9VY096dzlGQjFuV2hLTy03dDdHNjdwbldwY2dTdUw4c3RJOTdqT19VbmFpcF82UGIzTzliS2l1bHBBazA4Wld6bWxkMnV6NURzOHFobl9lRlRMbFpZY0Rjby1ZTkk4SDFnb1FUMmJGRURISV85WjE1ZXpUN3h5dGJXT0xSUm5JN0tBQ2dtQ3dSTUZZR3huNGlWZ1Qybm9mMGY4V0ZJ?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:fitness:filhas de maira cardi tem acesso a fazendinha com passeios a cavalo atividades ao ar livre e ate ordenha de vacas caras brasil",
+        "url:https://news.google.com/rss/articles/cbmi6wfbvv95cuxpzkjax3robtznm2frtnbozlzhcgvzngxtwddmq0r0ng1ir1zuszzhmgnnrgxwnmd1nm5ycvytvzrfuzhfntlryy10rw9znk9vy096dzlgqjfuv2hlty03dddhnjdwbldwy2dtduw4c3rjotdqt19vbmfpcf82ugiztzlis2l1bhbbaza4wld6bwxkmnv6nurzohfobl9lrlrmbfpzy0rjby1ztkk4sdfnb1fummjgrurisv85wje1zxpun3h5dgjxt0xsum5jn0tbq2dtq3dstuzzr3hunglwz1qybm9mmgy4v0zj?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Natal Carinhoso leva refeições, cultura e cuidado à população em situação de rua em Brasília - bra1.com.br",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVTlUTU15RXpxVFl1M3NZRFdBZGNKR3J3dVdmQ3ZsczA0dnRkRFRIUEZ3VmpOMjdLb1VrSkRQRndVSzFkSW5OWHZuNjF0V0hUMXBPRGlha0gtMWJiNmpEb0dlUUNod2djRW90S1VBV2J0aG9FMUJFeHpaUExWckZzbzZvU3RzbDdaZXhFelVyNUhLUkM0VE41dEliM1FPa004NEJxX0xRTmZ5OEx5dHNXSUJmWFB0Y19faWpqYXFOdnViQWVEa2lBaXBoVQ?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:lazer:natal carinhoso leva refeicoes cultura e cuidado a populacao em situacao de rua em brasilia bra1 com br",
+        "url:https://news.google.com/rss/articles/cbmiywfbvv95cuxpvtlutu15rxpxvfl1m3nzrfdbzgnkr3j3dvdmq3zscza0dnrkrfriuez3vmpomjdlb1vrskrqrndvszfksw5owhzunjf0v0humxbprglha0gtmwjinmpeb0dluunod2djrw90s1vbv2j0ag9fmujfehpauexwckzzbzzvu3rzbddazxhfelvynuhlukm0ve41delim1fpa004nejxx0xrtmz5oex5dhnxsujmwfb0y19fawpqyxfodnviqwvea2lbaxbovq?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Exposição de Es Devlin movimenta turismo de Brasília; visite, é de graça! - Metrópoles",
+      "url_agregador": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWVlqcGJSTkFOYU5ZbklSai1hM3ljYVkyZDJiSWdKTlpOdnRjM2paWVJwVk8yT0JjXzBscnFFbWV4cnFudHJqUWhqZ2RZbEtXY0ZmcTdreVgwUHM3Um0xWFlHRElnazVIWmluOU1VZk9LRmRSanNqVVNpd3ZvbWdOU1BJNzUwdzJoeTJwRDBGOUZsWVRXMlNEeXBDbmVZbTdWTnhrZGlVVzhWeUpqSnlmUA?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:lazer:exposicao de es devlin movimenta turismo de brasilia visite e de graca metropoles",
+        "url:https://news.google.com/rss/articles/cbmisafbvv95cuxpwvlqcgjstkfoyu5zbklsai1hm3ljyvkyzdjiswdktlpodnrjm2pawvjwvk8yt0jjxzbscnffbwv4cnfudhjquwhqz2rzbetxy0zmctdrevgwuhm3um0xwflhrelnazviwmluou1vzk9lrmrsannqvvnpd3zvbwdou1bjnzuwdzjoetjwrdbgouzswvrxmlneexbdbmvzbtdwtnhrzglvvzhweupqsnlmua?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Férias econômicas: 3 destinos para aproveitar o fim de ano no Distrito Federal - NCNews",
+      "url_agregador": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZFFXUHk2OS1MaEFPTTFIM2VvYkFpQkZKQl8yRzduaWpESkZ0aG9Qekx3QlRPWHEtR2k0eTR1TkgtTWhkRGtrZXA4Qnc1OEZ0ajFoUjlna1k1ZUNwbXNGQ3hwd1hIMnN0T2I2aVpoSEoxb1h4bWxGMFo2VkRLekU?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:lazer:ferias economicas 3 destinos para aproveitar o fim de ano no distrito federal ncnews",
+        "url:https://news.google.com/rss/articles/cbmif0fvx3lxtfbpzffxuhk2os1maefpttfim2vvykfpqkzkql8yrzduawpeskz0ag9qekx3qlrpwhetr2k0etr1tkgttwhkrgtrzxa4qnc1oez0ajfoujlna1k1zunwbxngq3hwd1himnn0t2i2avposeoxb1h4bwxgmfo2vkrleku?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Brasília Basquete é derrotado pelo Pinheiros e permanece na 8ª posição do NBB - PAIPEE -",
+      "url_agregador": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcm14QTlyT1luSS1hc2lCc25DWDdOeXBpc3hJSExxWWVjLTY4ck9uVVVGMWtJaGw1aGNwQzJhVkw1bmlIMHVzV09xQVVZQlNUSWtHenE0REt3UGxHRERmTExOTkZ6WUxsVDllNnBCSEV0SUFCNkUwNFE3RnplMGxacGNhUzlTbVktRTItMDV3ZGljdnpObW12VGI1cGluUWVBSk1IOWRrRWlLZV9JN2dUbw?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:esportes:brasilia basquete e derrotado pelo pinheiros e permanece na 8a posicao do nbb paipee",
+        "url:https://news.google.com/rss/articles/cbmisafbvv95cuxqcm14qtlyt1luss1hc2lcc25dwddoexbpc3hjsexxwwvjlty4ck9uvvvgmwtjagw1agnwqzjhvkw1bmlimhvzv09xqvvzqlnuswthene0ret3ugxhrermtexotkz6wuxsvdllnnbcsev0sufcnkuwnfe3rnplmgxacgnhuzltbvktrtitmdv3zgljdnpobw12vgi1cgluuwvbsk1iowrrrwllzv9jn2dubw?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Brasília Basquete perde para o Pinheiros e estaciona na 8ª posição do NBB - Metrópoles",
+      "url_agregador": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOamdEVFFJUzlpTjBjZFRZaWI3RnBmQWp4anBVT0k1bnoxNTdPdG9YUEhxTmczejdQLUFMV1JRamlkeFJMWUgwbldma1JpQk5nZU1XODBPZERXVFhfS2xXMk9taTNteXh2d1Vzay1aN3VyMHp0cEZBMGJqYTQ3aHgycEF3dDhHb3R1cXRUOGphYmFaSnZ3N3lKLXRsSGNnSnlpVDlYNVo0Rm5hVWJ4SVE?oc=5",
+      "registrado_em": "2026-12-19T15:26:48+00:00",
+      "chaves": [
+        "title:esportes:brasilia basquete perde para o pinheiros e estaciona na 8a posicao do nbb metropoles",
+        "url:https://news.google.com/rss/articles/cbmirgfbvv95cuxoamdevffjuzlptjbjzfrzawi3rnbmqwp4anbvt0k1bnoxntdpdg9yuehxtmczejdqlufmv1jramlkefjmwugwbldma1jpqk5nzu1xodbpzerxvfhfs2xxmk9tatntexh2d1vzay1an3vymhp0cezbmgjqytq3ahgycef3ddhhb3r1cxruogphymfasnz3n3lklxrssgnnsnlpvdlynvo0rm5hvwj4sve?oc=5"
       ]
     }
   ]
