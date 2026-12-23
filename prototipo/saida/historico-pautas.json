@@ -1,148 +1,8 @@
 {
-  "atualizado_em": "2026-12-22T17:29:08+00:00",
+  "atualizado_em": "2026-12-23T01:14:02+00:00",
   "retencao_dias": 30,
-  "total_registros": 1336,
+  "total_registros": 1346,
   "registros": [
-    {
-      "pilar": "saude",
-      "titulo": "Projeto propõe estabilidade e plano de carreira para agentes de saúde - Brasil 247",
-      "url_agregador": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOWhHRDlES3I0a1UtTXZQNjhQYnA1MDZuNVkyRWhEMEQ4VDVtaVRYOFNvNTZNd19nWk14ZnJFb0llckdGczM1bklMY3RTUURmMEpUVjNSYkFQdXJtU2FNbFFQVXc2SmdXNldEQTczUHptRVJqLWRLYVRRNUF2YnpNUW5QNG9BTnBhTzRyYUJDWEtDWkxiU00xZ1dFTW9BUXJPTHBlcVJ3?oc=5",
-      "registrado_em": "2026-11-22T17:45:14+00:00",
-      "chaves": [
-        "title:saude:projeto propoe estabilidade e plano de carreira para agentes de saude brasil 247",
-        "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxpowhhrdles3i0a1uttxzqnjhqyna1mdzunvkyrwhemeq4vdvtavryofnvntznd19nwk14znjfb0llckdgczm1bklmy3rtuurmmepuvjnsykfqdxjtu2fnbffqvxc2smdxnldeqtczuhptrvjqlwrlyvrrnuf2ynpnuw5qng9btnbhtzryyujdwetdwkxiu00xz1dftw9buxjpthblcvj3?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Ministério da Saúde cria ferramenta para monitorar efeitos de emergências climáticas na Amazônia Legal - Brasil 61",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUkMwdEMwdERtWWZfQlgxX2FLQVpnMk9Rb1N0dl9MZWN5dm5rZFVOdzRESXAtczdyUVVteUdBUFcxMWNTRWZaWFJXRE56NTl1WEVOZUhrRHVYbVhpZ056YmFUNVktZDFFWFZYLXhkRXBPY2ZKcEhoNUpuS2pjSzZ3SkRmTWplUmVMOVdjT2xZcUlxX3pickF3MmVVUktSVVk5cGNjeVVYeFdScmpvX0E4VTVxN1g2X3gzbVNVbWM3WU5Ic0R2cnBJRFBMQkVUYUlIS1pN0gHYAUFVX3lxTFBCNmNyLUNLRFVoYnRMX3pDSU9GajJaa2FQbGRDM1poVnNtM2NTaGxPbXdtZnF2OUxmVVp1eWk4WVNzR0h2QnU3Ty1YVUhzTWdXVGRXcjlvdk9aeG1ieFpXdVZhNlVPcjdUYVJQandGWWJFTDY1UlNXOG9vM0V4dmxxUS1JalVmckpNUGRRVEF0RmpPZm5sSjA3ek9ZOXVJZXEySzNZMUcwQ01hdTg0QU1VZHVFVXNxSDJYejhQcjdMUENrUWUxWmRrYTZaWGw4VVVLZUhvaTZWVw?oc=5",
-      "registrado_em": "2026-11-22T17:45:14+00:00",
-      "chaves": [
-        "title:saude:ministerio da saude cria ferramenta para monitorar efeitos de emergencias climaticas na amazonia legal brasil 61",
-        "url:https://news.google.com/rss/articles/cbmi0wfbvv95cuxnukmwdemwdertwwzfqlgxx2flqvpnmk9rb1n0dl9mzwn5dm5rzfvodzresxatczdyuvvteudbufcxmwntrwzawfjxre56ntl1wevozuhrrhvybvhpz056ymfunvktzdffwfzylxhkrxbpy2zkcehonupus2pjszz3skrmtwplumvmovdjt2xzculxx3pickf3mmvvuktsvvk5cgnjevvyefdscmpvx0e4vtvxn1g2x3gzbvnvbwm3wu5ic0r2cnbjrfbmqkvuyulis1pn0ghyaufvx3lxtfbcnmnylunlrfvoynrmx3pdsu9gajjaa2fqbgrdm1povnntm2ntagxpbxdtznf2ouxmvvp1ewk4wvnzr0h2qnu3ty1yvuhztwdxvgrxcjlvdk9aeg1iefpxdvzhnlvpcjduyvjqandgwwjftdy1ulnxog9vm0v4dmxxus1jalvmckpnugrrvef0rmppzm5ssja3ek9zoxvjzxeysznzmucwq01hdtg0qu1vzhvfvxnxsdjyejhqcjdmuenruwuxwmrrytzawgw4vvvlzuhvatzwvw?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Repórter da Agência Brasil vence Prêmio SBIm de Jornalismo em Saúde - BOM DIA SOROCABA",
-      "url_agregador": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3RqTUJXY1VidTdENTRNdFRmNXZTSFU2VXNNSTBpUzRKaU8wWlVMY3dGM0F2Z25uRFdabHl4QnRfRHFMUjVOMFhIcndDbEYyb1Uxb1d6VDdrdVFVN1VQU29IVE16TUhUbnhYWlAzMm5LSmwtRUhpaTZsTm55bHd1MVZrVnk0dURqaFF3VEpERlQ1a2twSExsandXWm9IV1R2U1k1cXBkRHpwX0pfOHdkVGdR?oc=5",
-      "registrado_em": "2026-11-22T17:45:14+00:00",
-      "chaves": [
-        "title:saude:reporter da agencia brasil vence premio sbim de jornalismo em saude bom dia sorocaba",
-        "url:https://news.google.com/rss/articles/cbmisgfbvv95cuxpv3rqtujxy1vidtdentrndfrmnxztsfu2vxnnstbpuzrkau8wwlvmy3dgm0f2z25urfdabhl4qnrfrhfmujvomfhicnddbeyyb1uxb1d6vddrdvfvn1vqu29ive16tuhubnhywlazmm5lsmwtruhpatzstm55bhd1mvzrvnk0durqaff3veperlq1a2twsexsandxwm9iv1r2u1k1cxbkrhpwx0pfohdkvgdr?oc=5"
-      ]
-    },
-    {
-      "pilar": "fitness",
-      "titulo": "Modelo que morreu em acidente perto de Porto de Galinhas tinha prometido a amigo voltar à academia na segunda - Francês News",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOElWcUhWX0RWd2NOVDlRSTFvekxUMGNUQmpBUmZ1U05jdEl6a0hPQ2g1eDl5Q2JKZUV3WG5kUDlDTXNfd0UyZ1U4ZUlfRHlKWTgxRVRBV1FEcWlwUHdqc0RCSVljd1ZQUElBVEZpTURfaFNHWE1rMldSMXZaV0RDbExDWXNRbHk3QkQzZGIyVDFHelRlc1F1YmtMY19kbEI0WWlpWkotM3Uta3ZISS1WUmVSUjJUY2p3bnFQY3ZQaGZVR1dJZGVYQ1BkRWV1NnBIcmZtVWw0dEozRERxeEllYW9YZVhlekIyTEJPNUtoRQ?oc=5",
-      "registrado_em": "2026-11-22T17:45:14+00:00",
-      "chaves": [
-        "title:fitness:modelo que morreu em acidente perto de porto de galinhas tinha prometido a amigo voltar a academia na segunda frances news",
-        "url:https://news.google.com/rss/articles/cbmi7wfbvv95cuxpoelwcuhwx0rwd2novdlrstfvekxumgnuqmpbumz1u05jdel6a0hpq2g1edl5q2jkzuv3wg5kudldtxnfd0uyz1u4zulfrhlkwtgxrvrbv1fecwlwuhdqc0rcsvljd1zquelbvezpturfafnhwe1rmldsmxzav0rdbexdwxnrbhk3qkqzzgiyvdfhelrlc1f1ymtmy19kbei0wwlpwkotm3uta3ziss1wumvsujjuy2p3bnfqy3zqagzvr1djzgvyq1bkrwv1nnbicmztvww0deozrerxeellyw9yzvhlekiytejpnutorq?oc=5"
-      ]
-    },
-    {
-      "pilar": "fitness",
-      "titulo": "Superando o déficit de conhecimento: setor privado e academia lideram nova fase entre Brasil e Índia, diz professor da FGV - Brasil 247",
-      "url_agregador": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQekY4YW5tTHB3UEQ4MmlFZkJaQ1B1WkdRR3Yzd1VaOFJ0YUw3bjNGTWFFVXJDQkhhXzBVVGRtSjBtMm1LWVFrTTZMbjR2UC1VTlFSWm5jQUxyZVVLMEtxUkFHSVBrZHJBUHNtS0tyWTc0UlFXWDlFLXBuOVQwUDZocGFYSXA5alRWaVZfMWhRU1ZaZzAzNEZ1eHJqb1YyM09hcnVMQUlaaU9FVy02YUJBYWRoTDBPc3JWOHZaZ1h1ajBYTThyY1BUa1NjaFZkZmJVay1ScFBIWDNoTlNFS25tRGd6MWUweFdOWUhYUmhFTlo4XzlZQU5xTnYyYlZYTzFQbDlsUEh4TTZsZ0M3RVBLQ1gyOWY?oc=5",
-      "registrado_em": "2026-11-22T17:45:14+00:00",
-      "chaves": [
-        "title:fitness:superando o deficit de conhecimento setor privado e academia lideram nova fase entre brasil e india diz professor da fgv brasil 247",
-        "url:https://news.google.com/rss/articles/cbmilajbvv95cuxqeky4yw5tthb3ueq4mmlfzkjaq1b1wkdrr3yzd1vaofj0yuw3bjngtwffvxjdqkhhxzbvvgrtsjbtmm1lwvfrttzmbjr2uc1vtlfswm5jquxyzvvlmetxukfhsvbrzhjbuhnts0tywtc0ulfxwdlflxbuovqwudzocgfysxa5alrwavzfmwhru1zazzaznez1ehjqb1yym09hcnvmqulaau9fvy02yujbywrotdbpc3jwohzaz1h1ajbytthyy1bua1njafzkzmjvay1scfbiwdnotlnfs25trgd6mwuwefdowuhyumhftlo4xzlzqu5xtnyyylzytzfqbdlsueh4ttzsz0m3rvblq1gyowy?oc=5"
-      ]
-    },
-    {
-      "pilar": "fitness",
-      "titulo": "5 LOOKS DE ACADEMIA PARA COPIAR - ELLE Brasil",
-      "url_agregador": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MS0pOMFRibHFTMTRZMnl2SUxPRmdkd0NaWm5udjkxcGNMNDJ0N3dxY0JWcmVPeXAyd2oyWGhGWHlESU55QUlpVTBzc1RfMHNSVk0taGR5OTFLdFZkU04ydWRvNTl6b2ZqbWF5RXdjb0zSAXBBVV95cUxPTEtKTjBUYmxxUzE0WTJ5dklMT0ZnZHdDWlpubnY5MXBjTDQydDd3cWNCVnJlT3lwMndqMlhoRlh5RElOeUFJaVUwc3NUXzBzUlZNLWhkeTkxS3RWZFNOMnVkbzU5em9mam1heUV3Y29M?oc=5",
-      "registrado_em": "2026-11-22T17:45:14+00:00",
-      "chaves": [
-        "title:fitness:5 looks de academia para copiar elle brasil",
-        "url:https://news.google.com/rss/articles/cbmicefvx3lxte9ms0pomfribhftmtrzmnl2suxprmdkd0nawm5udjkxcgnmndj0n3dxy0jwcmvpexayd2oywghgwhlesu55qulpvtbzc1rfmhnsvk0tagr5otfldfzku04ydwrvntl6b2zqbwf5rxdjb0zsaxbbvv95cuxptetktjbuymxxuze0wtj5dklmt0znzhddwlpubny5mxbjtdqyddd3cwncvnjlt3lwmndqmlhorlh5reloeufjavuwc3nuxzbzulznlwhketkxs3rwzfnomnvkbzu5em9mam1heuv3y29m?oc=5"
-      ]
-    },
-    {
-      "pilar": "fitness",
-      "titulo": "Fórum Horizontes da Economia Azul reúne lideranças em Salvador para discutir o futuro marítimo do Brasil - Agência Marinha de Notícias",
-      "url_agregador": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSm0zMnB0bWFlbTU3aGRuTmV0eUVqWVVYN2Q1V3dmSkRzaFFucHkzMlVtT2hOTEw0NHR2b01JWUZxb3dIdlNmRGdNY0U1cGhxNjhwdlJ6ckV6U01fbzlsZnJLS0YxTkpJS2RNQ1NNZjZQOWQyQU0xMkEyWWJxQ3lUVDNPRjY0RkJEb21rOTJBYnRHLWRyVFRuV1Z1UVE5UG41OXRkNzBFckZmZHBwNDZPQzlnd0NLY3RJM2xhVFFGZ1B6cnh1WUtjNDRxMGtVWE0?oc=5",
-      "registrado_em": "2026-11-22T17:45:14+00:00",
-      "chaves": [
-        "title:fitness:forum horizontes da economia azul reune liderancas em salvador para discutir o futuro maritimo do brasil agencia marinha de noticias",
-        "url:https://news.google.com/rss/articles/cbmizwfbvv95cuxqsm0zmnb0bwflbtu3agrutmv0euvqwvvyn2q1v3dmskrzaffuchkzmlvtt2hotew0nhr2b01jwuzxb3didlnmrgdny0u1cghxnjhwdlj6ckv6u01fbzlsznjls0yxtkpjs2rnq1nnzjzqowqyqu0xmkeywwjxq3luvdnprjy0rkjeb21rotjbynrhlwryvfruv1z1uve5ug41oxrknzbfckzmzhbwndzpqzlnd0nly3rjm2xhvffgz1b6cnh1wutjndrxmgtvwe0?oc=5"
-      ]
-    },
-    {
-      "pilar": "pet",
-      "titulo": "Levar pet no local de votação é permitido? Veja o que diz a lei eleitoral - Band",
-      "url_agregador": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdk9YMmhyUnZSZTlxMzJ1N19RWF83MTQxb25rWTlxU2hGT1dYQVZmd2tPQmlXRENHREpHR3liQy1xWnRJQU5POUhXMktVSmJScFhVVU9neDdOX2VSRFluNHdzX3ZfWEc1X21QbURWYWpGdWxVSTVNbU04Y1VsWUZpME9YVjgxdGNYamlMcGhyVVRTX2FHUG5ZOHgzaWwwYUlNaVB3cFFOT2tjZmRObHVxVlpPVFc?oc=5",
-      "registrado_em": "2026-11-22T17:45:14+00:00",
-      "chaves": [
-        "title:pet:levar pet no local de votacao e permitido veja o que diz a lei eleitoral band",
-        "url:https://news.google.com/rss/articles/cbmitafbvv95cuxqdk9ymmhyunzsztlxmzj1n19rwf83mtqxb25rwtlxu2hgt1dyqvzmd2tpqmlxrenhrephr3liqy1xwnrjqu5pouhxmktvsmjscfhvvu9neddox2vsrflunhdzx3zfwec1x21qburwywpgdwxvstvnbu04y1vswuzpme9yvjgxdgnyamlmcghyvvrtx2fhug5zohgzawwwyulnavb3cffot2tjzmrobhvxvlppvfc?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Em Abril de 1960, Brasília tornava-se a terceira capital do Brasil - National Geographic Portugal",
-      "url_agregador": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUEduX1VXYmlzOGpMeWRhX3pCckhFTTdjQjNCTEJ5SktURXZvRkVoYWFaSGNJMjBVNENOLXh4TzF6OWlqY2hULXotZUVITUpqRnFwSHlScGFOSjNEMmVIck9rNlg1dEpCMlR2Qjg4dVF2NExVMzEwS0wyb3pqRS1fbXY1ekdCNjlJeU5qWXhUWUNybHlqaDRINzdCRmNLQlBK?oc=5",
-      "registrado_em": "2026-11-22T17:45:14+00:00",
-      "chaves": [
-        "title:lazer:em abril de 1960 brasilia tornava se a terceira capital do brasil national geographic portugal",
-        "url:https://news.google.com/rss/articles/cbmioafbvv95cuxouedux1vxymlzogpmewrhx3pcckhfttdjqjnctej5skturxzvrkvoywfasgnjmjbvnenolxh4tzf6owlqy2hulxotzuvitupqrnfwshlscgfosjnemmvick9rnlg1depcmlr2qjg4dvf2nexvmzews0wyb3pqrs1fbxy1ekdcnjljeu5qwxhuwunybhlqadrinzdcrmnlqlbk?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Concursos DF 2026: confira os editais abertos e previstos - Blog Gran Cursos Online",
-      "url_agregador": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoekIwS05kcUFXSzYzQkN0RVA3a0VLdFk5Yy1ZZUtOWjVOTVFkQzRGekZjMmp1eThOU2JSSnlZX0t0M19YWUk3UVhIWG1GNnRvMVlXZFByRlUyRVQ1WHBkMGxzZGNab3RHZVFRVEpfdUVDUVVoZHc?oc=5",
-      "registrado_em": "2026-11-22T17:45:14+00:00",
-      "chaves": [
-        "title:lazer:concursos df 2026 confira os editais abertos e previstos blog gran cursos online",
-        "url:https://news.google.com/rss/articles/cbmidkfvx3lxtfboekiws05kcufxszyzqkn0rva3a0vldfk5yy1zzutowjvotvfkqzrgekzjmmp1ethou2jssnlzx0t0m19ywuk3uvhiwg1gnnrvmvlxzfbyrluyrvq1whbkmgxzzgnab3rhzvfrvepfduvduvvozhc?oc=5"
-      ]
-    },
-    {
-      "pilar": "esportes",
-      "titulo": "Brasília Basquete vence Pato por 86 a 74 e reage no NBB - Distrito do Esporte",
-      "url_agregador": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxdjVTYVJ0MG1wX1BpMFJTWUNLRWhHSmRwRHB0RzJrY3R5SXdieDNpdDc3ZFpDbzM2cmpjSExSamVGT0Y1THdzWDFGd01ERzBGNXVpMl9CcWpyV1k1V25BeG14Nl9NeEROZi1EX25Yci1mRGpFOTE0?oc=5",
-      "registrado_em": "2026-11-22T17:45:14+00:00",
-      "chaves": [
-        "title:esportes:brasilia basquete vence pato por 86 a 74 e reage no nbb distrito do esporte",
-        "url:https://news.google.com/rss/articles/cbmid0fvx3lxtfaxdjvtyvj0mg1wx1bpmfjtwunlrwhhsmrwrhb0rzjry3r5sxdiednpddc3zfpdbzm2cmpjsexsamvgt0y1thdzwdfgd01erzbgnxvpml9ccwpyv1k1v25beg14nl9neerozi1ex25yci1mrgpfote0?oc=5"
-      ]
-    },
-    {
-      "pilar": "esportes",
-      "titulo": "NBB: Brasília Basquete vence em casa com show do argentino Martin Fernández - Metrópoles",
-      "url_agregador": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUVzUlE4VW9zUy1uT0lzNDBENTM1Tm42TEQzbUVZUF80QXFFRm0waENHSE5uOW82OWhEeG9VVjVxRE1QM1h5amJsb3duN2ZPamZFVGFzZFJhNVZOTHhzemNzVkM1UXRsN2tRTnpFMWg5d0U4cm5iQUx6TVpQcG5TSFp2Y0RYSkF0RHh2ejE1T2dmQnYzRVVDUmpXRE9UOUNZSHN0YlVVZXN3ZndBbW8w?oc=5",
-      "registrado_em": "2026-11-22T17:45:14+00:00",
-      "chaves": [
-        "title:esportes:nbb brasilia basquete vence em casa com show do argentino martin fernandez metropoles",
-        "url:https://news.google.com/rss/articles/cbmirwfbvv95cuxqeuvzule4vw9zuy1ut0lzndbentm1tm42teqzbuvzuf80qxffrm0waenhse5uow82owheeg9vvjvxre1qm1h5amjsb3dun2zpamzfvgfzzfjhnvzothhzemnzvkm1uxrsn2trtnpfmwg5d0u4cm5iqux6tvpqcg5tsfp2y0ryskf0rhh2eje1t2dmqnyzrvvdumpxre9uounzshn0ylvvzxn3zndbbw8w?oc=5"
-      ]
-    },
-    {
-      "pilar": "esportes",
-      "titulo": "Brasília x Pato Basquete hoje: onde assistir ao vivo, horário e classificação do NBB 2026/27 - Portal de Camaquã",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPb3paQkhzb1ZFazJsR3EyUFQza0ZaOVNDWU5SU2ItR1BKZS1CeHdrTnNMYlpaUlJUZVJDbUMtTkRwUS1NenJvN1dpbG0yaGFYTmFKVDM3UWQ4SW1uVTVwd0M1RkZvYmhISlZyd2I4aVBPenl6bDlzYzNfVUdBMTVHOURXWE9zNVpncjFWQXlkODBuaDZwRkhndUNBV1lNcDdVNy1vazJNMVVBUEhMTWRkMEdkRHIxMXZGUXl5TlZTMjZOancydXpHZldKM2hfelV0NlZzdk5rWkVoVmpPR29Z?oc=5",
-      "registrado_em": "2026-11-22T17:45:14+00:00",
-      "chaves": [
-        "title:esportes:brasilia x pato basquete hoje onde assistir ao vivo horario e classificacao do nbb 2026 27 portal de camaqua",
-        "url:https://news.google.com/rss/articles/cbmi3wfbvv95cuxpb3paqkhzb1zfazjsr3eyufqza0zaovndwu5su2itr1bkzs1cehdrtnnmylpauljuzvjdbumttkrwus1nenjvn1dpbg0yagfytmfkvdm3uwq4sw1uvtvwd0m1rkzvymhislzyd2i4avbpenl6bdlzyznfvudbmtvhourxwe9znvpncjfwqxlkodbuadzwrkhndunbv1lncddvny1vazjnmvvbuehmtwrkmedkrhixmxzguxl5tlztmjzoancydxphzldkm2hfelv0nlzzdk5rwkvovmppr29z?oc=5"
-      ]
-    },
-    {
-      "pilar": "esportes",
-      "titulo": "NBB CAIXA 2026/27 | CAIXA/Brasília 85 x 74 Pato Basquete - Liga Nacional de Basquete",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc3dDcHhmR2hzeVpUQkNRRVVWWTZldTlyaEdOLWp1UTVvS094dEtRVC1ZVC1SbThpcHdkeEpZLVRYYVRyUFpmSXFiejF6dC13SzNmaVRHWUlXZlI5bGx4TUU2eTlLZ3ZLeFprdlYtY2dBeFJoZm50YzhVMTIwZGxDMmNUTFFyMTBIZ2JZ?oc=5",
-      "registrado_em": "2026-11-22T17:45:14+00:00",
-      "chaves": [
-        "title:esportes:nbb caixa 2026 27 caixa brasilia 85 x 74 pato basquete liga nacional de basquete",
-        "url:https://news.google.com/rss/articles/cbmiiwfbvv95cuxqc3ddchhmr2hzevpuqknrrvvwwtzldtlyaedolwp1utvvs094detrvc1zvc1sbthpchdkeepzlvryyvryufpmsxfiejf6dc13sznmavrhwulxzli5bgx4tuu2etllz3zlefprdlyty2dbefjozm50yzhvmtiwzgxdmmnutffymtbiz2jz?oc=5"
-      ]
-    },
     {
       "pilar": "fitness",
       "titulo": "Ultra Academia aposta em experiência na Avenida Paulista para inaugurar flagship e acelerar expansão nacional - Brasil Inovador",
@@ -13361,6 +13221,246 @@
       "chaves": [
         "title:saude:anvisa proibe venda de produto antimofo sem registro sanitario agencia brasil",
         "url:https://news.google.com/rss/articles/cbmiuafbvv95cuxqys1srf9mmvdmehnqdmhlm2pxq0zaa2xethhkaglss1viqzzoz2hkstdfzfi2vtiwmkphndkwtgxqn251b1p3cvlxmkrlb1bfvuj5dlh5tnjxb3hmsutvvmdksw5ru1r3u0pbrfzecgz3q1rsa1prqwxsx21uz3fxdkrhym5kcjd4ykhivzhyeemxzta1ejhjy2vgsmmtnvvweldcak1bbwgxazlma1dxz1bhq1n2unvc?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Brasília recebe Flamengo e Palmeiras na disputa pela Supercopa Rei 2027 - Galáticos Online",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc241VGdKbmN3WHJOZW1HVVE0MnlycmxXb1JIVWxpQzNkbTBBeGpDUU9UclAzSUpwOFVFWUVjNzRmRkVuNUxzS2ZFemF3MTZPYU1SVEJiM2J6dVJMYVRuUFJ5MFhVWHJfcDZSVGRJR2I2Q1pSSHJ1TjZMV0xYTDdOWFJYejdTVG5SVGZYejZHeW9la3Qtd0pFeEhrMHphMndCbVJCMlBKRmNNQVo4ZFBtbTNCU180WjlGVVBGZWtMdzVCMnJMdnBGZQ?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:esportes:brasilia recebe flamengo e palmeiras na disputa pela supercopa rei 2027 galaticos online",
+        "url:https://news.google.com/rss/articles/cbmiyafbvv95cuxpc241vgdkbmn3whjozw1hvve0mnlycmxxb1jivwxpqznkbtbbegpduu9uclazsupwofvfwuvjnzrmrkvunuxzs2zfemf3mtzpyu1svejim2j6dvjmyvruufj5mfhvwhjfcdzsvgrjr2i2q1psshj1tjzmv0xytddowfjyejdtvg5svgzyejzhew9la3qtd0pfeehrmhphmndcbvjcmlbkrmnnqvo4zfbtbtncu180wjlgvvbgzwtmdzvcmnjmdnbgzq?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Jogos de Hoje à Noite ao Vivo – Horários de Brasília, Onde Assistir e Placar - 懂球帝",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tTWYzZ1NiTzk4X0xpbEFRUlZUcXVZNG84TDFHR3Nwbll3WHN3Tk83U3JtOTVzcEtOdmF3OExYM1FJMzhDdmtCeUFXNFNWZVNNVGVBXzNaeTFFN0pW?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:esportes:jogos de hoje a noite ao vivo horarios de brasilia onde assistir e placar",
+        "url:https://news.google.com/rss/articles/cbmixefvx3lxte8ttwyzz1nitzk4x0xpbefrulzucxvzng84tdfhr3nwbll3whn3tk83u3jtotvzcetodmf3oexym1fjmzhddmtceufxnfnwzvnnvgvbxznaetffn0pw?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "CBF confirma Brasília como sede da Supercopa Rei 2027 entre Palmeiras e Flamengo - Tribuna Online",
+      "url_agregador": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYVlCYV8xbmtxdDFXX3h0UkN2Rkw4UG1wdWY0U0RxWktyQWR0WkN2X3ExSmdLeW9IY2JuMWRfcW5vZGtrUC1TRFl1Z1BoUlA4dW1hV003OXpmS1N3bEN3WFF3OV9GZ3VkUFRCS09Sb29OWmRBSEZPUElINWJDLXhudnRJSldqYm1zYmVRNE1IU3FPck9sTTNCX3F4QlkwTV9EZVgzVFhqOWpMSG5OMno2YUR3aFFjVEJpbkx5bktlZC1sMk1YclE?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:esportes:cbf confirma brasilia como sede da supercopa rei 2027 entre palmeiras e flamengo tribuna online",
+        "url:https://news.google.com/rss/articles/cbmixgfbvv95cuxpyvlcyv8xbmtxddfxx3h0ukn2rkw4ug1wdwy0u0rxwktyqwr0wkn2x3exsmdlew9iy2jumwrfcw5vzgtruc1trfl1z1boula4dw1hv003oxpms1n3ben3wff3ov9gz3vkufrcs09sb29owmrbsezpuelinwjdlxhudnrjsldqym1zymvrne1iu3fpck9sttncx3f4qlkwtv9ezvgzvfhqowpmsg5omno2yur3affjvejpbkx5bktlzc1smk1ycle?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "As Melhores Contratações do Futebol Brasileiro em 2026 - Jornal Brasília Capital",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNzZoYmR0T01QekdYSC1GSlo0SjMtaDNsMVVVM084V2Z6eERyR25JRjZVYktzZHpUVlgxX2xSc0p5Z1ZqZWFtUS03U1FSVXQ5MnVsZGVoY093U3R1ZmRkXzk4M1cxY3JJdW5VWDR6SmhFR0k0REVjNzNCRXctSG9uemZJdzJZX29Q?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:esportes:as melhores contratacoes do futebol brasileiro em 2026 jornal brasilia capital",
+        "url:https://news.google.com/rss/articles/cbmiiafbvv95cuxpnzzoymr0t01qekdysc1gslo0sjmtadnsmvvvm084v2z6eeryr25jrjzvyktzzhpuvlgxx2xsc0p5z1zqzwftus03u1fsvxq5mnvszgvoy093u3r1zmrkxzk4m1cxy3jjdw5vwdr6smhfr0k0revjnzncrxctsg9uemzjdzjzx29q?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "CBF confirma Brasília como sede da Supercopa Rei 2027 - Portal do RN",
+      "url_agregador": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcl9OTll4SThzNTZKa1Y2YWxtbkpuTHpmbEl0UVZMX1hSbExUWVR3TFdQelNBTDB3RDhBN0xSUWp4NGJuZUptRjVzZFY4SUpQelJTdzZ3UDRUSFktYW1fMkVyQ0c3ZzVJS3VJdjhBdjhuMW9IRXdJS29BYTg4bmFHd2xRWQ?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:esportes:cbf confirma brasilia como sede da supercopa rei 2027 portal do rn",
+        "url:https://news.google.com/rss/articles/cbmigwfbvv95cuxncl9otll4sthzntzka1y2ywxtbkputhpmbel0uvzmx1hsbexuwvr3tfdqelnbtdb3rdhbn0xsuwp4ngjuzuptrjvzzfy4supqeljtdzz3udrusfktyw1fmkvyq0c3zzvjs3vjdjhbdjhumw9irxdjs29bytg4bmfhd2xrwq?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Supercopa Rei 2027: Brasília recebe Flamengo e Palmeiras - Distrito do Esporte",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ1NHMUp0aEk2eDVZTFNwT0hSSGlnY0VES29xYVY3dkNGcmRxaVdjU21DR1ZjZE04bmIwMEpuQjZaU0wybGxBMmtVRmZzcEhkZzFwS3dzWmIwRXFWUHRabzZmSkRwd3BhU2dZU183Tjh2RnJhLWxwcVhGSlZUVUFsaWx5ODBQLV9KYlE?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:esportes:supercopa rei 2027 brasilia recebe flamengo e palmeiras distrito do esporte",
+        "url:https://news.google.com/rss/articles/cbmiigfbvv95cuxnq1nhmup0aek2edvztfnwt0hssglny0ves29xyvy3dkngcmrxavdju21dr1zjze04bmiwmepuqjzau0wybgxbmmtvrmzzcehkzzfws3dzwmiwrxfwuhrabzzmskrwd3bhu2dzu183tjh2rnjhlwxwcvhgslzuvufsawx5odbqlv9kyle?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "CBF confirma Brasília como sede da Supercopa Rei 2027 entre Flamengo e Palmeiras - Máquina do Esporte",
+      "url_agregador": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdDYtOUxyc3FRdUFzQmRLdC04ZlI0Vm1OWWNpQTIwclBjMDcyRXFqN3VnSU40aDlQS0FSOWV4RnA4NS1CRzByWVJjN25MUkM0cTdOeW1nRDhJeGVHLXhMVnQ0b2lrTTlvdExBYXg4dnZhem5nd2NmZExXSHBKb3BHRFNfeUx0ekV0a1RKbFBhMWxLVjZBRld4dXVwYTFYNDZmSFNSdm9yRnJ3SkdIbXhBRnJvWnZKWWJ3MTkxZGNR?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:esportes:cbf confirma brasilia como sede da supercopa rei 2027 entre flamengo e palmeiras maquina do esporte",
+        "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxoddytouxyc3frdufzqmrldc04zli0vm1owwnpqtiwclbjmdcyrxfqn3vnsu40adlqs0fsowv4rna4ns1crzbywvjjn25mukm0ctdoew1nrdhjegvhlxhmvnq0b2lrttlvdexbyxg4dnzhem5nd2nmzexxshbkb3bhrfnfeux0ekv0a1rkbfbhmwxlvjzbrld4dxvwytfyndzmsfnsdm9yrnj3skdibxhbrnjvwnzkwwj3mtkxzgnr?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Flamengo x Palmeiras: CBF confirma Supercopa Rei 2027 em Brasília - 365Scores",
+      "url_agregador": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWWZTeURQMXJPeXlrcWJFV3VwTjFHX3FlQ2lJT1k5eWU5X0tkRkw3R3JXRV9DeUM2MENhZ1RjZWlHUDhhQzFxYkY2MVc4LTVKRi1tVHpKTUhDMWkzMEFQNS1fWGlpYnhxVGhfa0JQaUdaWm9Dd0FjRlVnWkxQZnF6WU44V2JqaVFNczdfMEpfbm9MNEhwZzdvZlViMA?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:esportes:flamengo x palmeiras cbf confirma supercopa rei 2027 em brasilia 365scores",
+        "url:https://news.google.com/rss/articles/cbmimwfbvv95cuxnwwzteurqmxjpexlrcwjfv3vwtjfhx3flq2ljt1k5ewu5x0tkrkw3r3jxrv9deum2menhz1rjzwlhudhhqzfxyky2mvc4ltvkri1tvhpktuhdmwkzmefqns1fwglpynhxvghfa0jqaudawm9dd0fjrlvnwkxqznf6wu44v2jqavfnczdfmepfbm9mnehwzzdvzlvima?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Daniel Outlander entrevista Diva Depressão e leva os bastidores do Corrida das Blogueiras ao PopNow na TV - Jornal de Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZnZTTElLQUpQTHlHWlktcEJLZlY3SG52NnJDVEQ0RlFWTGxzSjc0LW96dlpzcHQ1WFVmRjcxZldpVkgzM2ZzRHJtaWp5NDRSTzdnVllNa2VQM24wbUo4MTM5RTVBbkFUbnF3ek4teU1jUE02WnFyN3dKbnk1cW9JYWl0TmJIc1VFa2h1TGlMekJOVml5bGpiOFVWcVRIazdnRXg2RTVJVHJzRUJ5d1R4eEdhcm1ZN0M0bUF1YXRzSHhfNzdKZDgyZnJuWlRwTFpkbWN1c2lmWl83ejY0WTRSWFl1TkxsQU90b3U1STFOOTBZbElHUm1PUjhR?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:esportes:daniel outlander entrevista diva depressao e leva os bastidores do corrida das blogueiras ao popnow na tv jornal de brasilia",
+        "url:https://news.google.com/rss/articles/cbmi-gfbvv95cuxoznzttellqupqthlhwlktcejlzly3sg52nnjdveq0rlfwtgxzsjc0lw96dlpzchq1wfvmrjcxzldpvkgzm2zzrhjtawp5ndrstzdnvllna2vqm24wbuo4mtm5rtvbbkfubnf3ek4teu1jue02wnfyn3dkbnk1cw9jywl0tmjic1vfa2h1tglmekjovml5bgpiofvwcvriazdnrxg2rtvjvhjzruj5d1r4eedhcm1zn0m0buf1yxrzshhfnzdkzdgyznjuwlrwtfpkbwn1c2lmwl83ejy0wtrswfl1tkxsqu90b3u1stfootbzbelhum1pujhr?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "DF amplia para 6 número de postos de vacinação contra Mpox; veja os locais - Metrópoles",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmhMU0l5Y3lNTjE1emZreXo0djVXZU9EZ3Npc29WUnJhQm9SQ2xHTXhYdTQtakkyYlBRSnpnN1lGeDJMcVNGU0RBdnlUbzY4d1lQSEtBWThONjdqUmNuaU51SzNpQWdOWXFMLTl4aVV3WTRzU0pfS1ZheXBPTW02MDFXdUJ4M01PYkRkcTVsem9VZnV0cWRJV1NCZ2xLMUVuWnQzN09jSUFwdHVzVkdONjZYN18xemlZ?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:saude:df amplia para 6 numero de postos de vacinacao contra mpox veja os locais metropoles",
+        "url:https://news.google.com/rss/articles/cbmiuafbvv95cuxpnmhmu0l5y3lntje1emzrexo0djvxzu9ez3npc29wunjhqm9sq2xhtxhydtqtakkyylbrsnpnn1lgedjmcvngu0rbdnlubzy4d1lqsetbwthonjdqumnuau51sznpqwdowxfmltl4avv3wtrzu0pfs1zhexbptw02mdfxduj4m01pykrkctvsem9vznv0cwrjv1ncz2xlmuvuwnqzn09jsufwdhvzvkdonjzyn18xemlz?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Ministério da Saúde anuncia novas medidas contra a Mpox, que provoca febre e feridas na pele - G1",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPS0JvV19HS3dyRW8ySzUxY1d1S3doMmZGbjR3VGhSMnNJSnNNT0IxbjVnZnV2c0Y2WUxrZkdjWmItRkh1VlJZSVhNVGxjRHgydkJZeHQ1YVFtb2p3TWUyYTlwOVJrV3N4a0hxalI4bXlWZTJFQ296cWxoaWdJYlYxS0dWSlo5V3hIdW85bXlHQk8zTGhDdkYyYnJuNGVvTVVZY19MUHhwcGdVZk1JeG9vSXUzVXlBc1ltQUlhcG9IeEgycnFpTnZHc1B2VnVHQ1A2NnlRclA1RTU0NmF1S3ZVaTRVTGt1Y2xV0gH3AUFVX3lxTE1TRFFneExuNFVDUkhSdzdYb29XLUhaWnVOZ3MwT0RWS2hoZ21MdWJzZk1Kbk1leWJnOE1HY1ljeHhfLUxZaURzSW5pX3JEWDA3MmhOalBGTUJ3cG5kSlhrbFlzRE5TVk1JTGlrQkRUb3pCSnR4QlE0c2ZHeVZWemRGWmE3U0d3X2dYQXNhNVU1U0M2c0xaVG0zd1AxQ3g5WVFSZEl0a1duZlhSbjBJZUNGcGFsWEM0dmNWZkozM2lQUmw1a2NrQVlfSEVxenhyMnBweEVkNl9ENjFZSnM1OXlBdFY0MWhpN05GYWJlR0hNX1ltR09hdlE?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:saude:ministerio da saude anuncia novas medidas contra a mpox que provoca febre e feridas na pele g1",
+        "url:https://news.google.com/rss/articles/cbmi6afbvv95cuxps0jvv19hs3dyrw8yszuxy1d1s3dommzgbjr3vghsmnnjsnnnt0ixbjvnznv2c0y2wuxrzkdjwmitrkh1vljzsvhnvgxjrhgydkjzehq1yvftb2p3twuyytlwovjrv3n4a0hxali4bxlwztjfq296cwxoawdjylyxs0dwslo5v3hidw85bxlhqk8ztghddkyyynjungvvtvvzy19muhhwcgdvzk1jeg9vsxuzvxlbc1ltqulhcg9ieegycnfptnzhc1b2vnvhq1a2nnlrcla1rtu0nmf1s3zvatrvtgt1y2xv0gh3aufvx3lxte1trffneexunfvdukhsdzdyb29xluhawnvoz3mwt0rws2hoz21mdwjzzk1kbk1lewjnoe1hy1ljehhfluxzaurzsw5px3jewda3mmhoalbgtuj3cg5kslhrbflzre5tvk1jtglrqkrub3pcsnr4qle0c2zhevzwemrgwme3u0d3x2dyqxnhnvu1u0m2c0xavg0zd1axq3g5wvfszel0a1duzlhsbjbjzungcgfswem0dmnwzkozm2lqumw1a2nrqvlfsevxenhymnbweevknl9enjfzsnm1oxlbdfy0mwhpn05gywjlr0hnx1ltr09hdle?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "\"Explodiu no Brasil e hoje é um problema terrível de saúde pública\", diz virologista sobre avanço da esporotricose no país - GZH",
+      "url_agregador": "https://news.google.com/rss/articles/CBMirwJBVV95cUxON0NmMWxrOTVua0xBS1dBUnZDcEVwdkhXdUY1VVVwcnpuLUJIR2s1alJLdGk1SXBBd0FGRWdXU3RoVHh5WnF3NHR6M0NRRFZtLWJZWk5HMTViVnA2NTNmR1BybEFXNElFTFBkSVVCZjlxTEJaNS1EUUZuUFZveGViblE1cTg2RFZoS0hHcjV2NC1PQnZ1REhDUkt3bTNBVlZaT2xWWmpJQWtrcDNBY1JhOXJWNVVrRWxJeW5Galh2bVBndlVtQW1kdjVQdzVwWk44VEw2dW1nOG90a2czUVZvbGVSSGFDZmh4a18wUzF4UWR2R19icVZBM0NIUkVDQ0pGZVR5M2oza0Fua0EyWmxCcEtIZmF3RVZwV3NtZDdnYjlWNUExX015cFlJZkRxa2s?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:saude:explodiu no brasil e hoje e um problema terrivel de saude publica diz virologista sobre avanco da esporotricose no pais gzh",
+        "url:https://news.google.com/rss/articles/cbmirwjbvv95cuxon0nmmwxrotvua0xbs1dbunzdcevwdkhxduy1vvvwcnpulujir2s1aljldgk1sxbbd0fgrwdxu3rovhh5wnf3nhr6m0nrrfztlwjzwk5hmtvivna2ntnmr1bybefxnelftfbksvvczjlxtejans1euuzuufzvegvible1ctg2rfzos0hhcjv2nc1pqnz1rehdukt3btnbvlzat2xwwmpjqwtrcdnby1jhoxjwnvvrrwxjew5galh2bvbndlvtqw1kdjvqdzvwwk44vew2dw1nog90a2czuvzvbgvssgfdzmh4a18wuzf4uwr2r19icvzbm0niukvdq0pgzvr5m2oza0fua0eywmxccetizmf3rvzwv3ntzddnyjlwnuexx015cfljzkrxa2s?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Brasil tem quase 3.380 casos de mpox e Saúde reforça alerta - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLS0tOE1lQm4tRTZwRlhhZThBbVBvMUJNa1dRd01xZlhDSDlTUUxEWVZfbTk2Mmh6akNhRXJZTUFUOHdvTUUxMWM5MElzWlROTVdqYnFEazB3Unl1aVl1dWloR016UjkyQnhSR1QtNzd2bndmb2M1Q0VoNVM2aVNVaUk0ZWxpWTd1M0lXZk9qejBxQ2l5NFExQ0NhYVZPX1dxTVZ6cUE4dmZ0UWkwdURkWFJGVlhid3M5bGlyRHlncEVCZ0RqR053NjBXa2MyZw?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:saude:brasil tem quase 3 380 casos de mpox e saude reforca alerta agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmizgfbvv95cuxols0toe1lqm4trtzwrlhhzthbbvbvmujna1drd01xzlhdsdltuuxewvzfbtk2mmh6aknhrxjztufuohdvtuuxmwm5melzwlrotvdqynfeazb3unl1avl1dwlor016ujkyqnhsr1qtnzd2bndmb2m1q0vonvm2avnvauk0zwxpwtd1m0lxzk9qejbxq2l5nfexq0nhyvzpx1dxtvz6cue4dmz0uwkwdurkwfjgvlhid3m5bglyrhlncevcz0rqr053njbxa2myzw?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Goiás registra primeira morte por Mpox; 26 casos são investigados - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXU5aE96amFDbGl1MVdOTGFmTEN5OHoyckZKZnNhOGxzWTFkc3VDZG04YTdRVGxNSTZpM0RiMGVFSV9BMWE3cGhMUFpUQzBwMzlwc0NYeEp5S0J0WHIwZ0x1djRpc0FxaVRiMnJ6a1JybVdsN3c4Z2E5dmh4X0xxVWdvMUpsSEEzZnFETzZDcVFEcnRodGZlUGtOa0JyU1lUZ1A3X0tCcVZLWFVFajlLWnBaQ3JrVFU3YlNV?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:saude:goias registra primeira morte por mpox 26 casos sao investigados agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmiuwfbvv95cuxnlxu5ae96amfdbgl1mvdotgfmten5ohoyckzkznnhogxzwtfkc3vdzg04ytdrvgxnstzpm0rimgvfsv9bmwe3cghmufpuqzbwmzlwc0nyeep5s0j0whiwz0x1djrpc0fxavrimnj6a1jybvdsn3c4z2e5dmh4x0xxvwdvmupsseezznfetzzdcvfecnrodgzlugtoa0jyu1luz1a3x0tccvzlwfvfajllwnbaq3jrvfu3ylnv?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Padilha chama pedido de vacinação em massa contra mpox de ‘desserviço’ - Exame",
+      "url_agregador": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2NJMnE3S05fZm9VTGVyeE1CMGxNQzh3R2xBcTVlVXVJeWU3ODRMNTBMVHhWU1ROeUhZZGRqYnlsa0EwclpIOEtueHhhc05JS1UxeThWLS1pV0N6T195QTRjNUFaVWNfakVXNWotcDJ0SkwtNmVHMl93RVJUc01QNlBIbzV1S1dMT3dxWW1YMElFSDZHNHVabVR3?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:saude:padilha chama pedido de vacinacao em massa contra mpox de desservico exame",
+        "url:https://news.google.com/rss/articles/cbmimgfbvv95cuxqz2njmne3s05fzm9vtgvyee1cmgxnqzh3r2xbctvlvxvjewu3odrmntbmvhhwu1roeuhzzgrqynlsa0ewclpioetuehhhc05js1uxethwls1pv0n6t195qtrjnufavwnfakvxnwotcdj0skwtnmvhml93rvjuc01qnlbibzv1s1dmt3dxww1ymelfsdzhnhvabvr3?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Mpox: Brasil procura alternativas para ampliar acesso a vacinas - SBT News",
+      "url_agregador": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVEktN2QyNmwtZmk3aFZyVnBHYnppMEdpVFFLMy1KeWcwZ3J0UE5rc0RwenNUc0J6My1lc2sxS1ZqUnd2Mm5EWFc0SC1EbDZPMXdsWGhnanNja2pTbHNlUDVlSmtUSDZuQjl3dXNTRWxwMlIwOTJvUFRWaE5hcFVfYkZMQVNEMi1SX3UtYkVQakpKUUJBUTVtMjI4WkJpcXJNQnV0RUxR?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:saude:mpox brasil procura alternativas para ampliar acesso a vacinas sbt news",
+        "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxqvektn2qynmwtzmk3afzyvnbhynppmedpvfflmy1kewcwz3j0ue5rc0rwennuc0j6my1lc2sxs1zqund2mm5ewfc0sc1ebdzpmxdswghnannja2ptbhnludvlsmtusdzuqjl3dxntrwxwmliwotjvufrwae5hcfvfykzmqvnemi1sx3utykvqakpkuujbutvtmji4wkjpcxjnqnv0ruxr?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Brasil registra 3.379 casos de Mpox em 2026 e reforça vacinação e prevenção - TVT News",
+      "url_agregador": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Nbzk5aEtXOWhxRjRaTGkwSzZ5OE12d2NJaUZHY1l5ZDRaVWpVMVduRzRsc2xlRzZ3RGpxVk9iS194d3ZNOV9TN1BDcEg1ZUpGMWJDdURsVzJoN1hWTHNxbEZVYmhvYmRLT0t3TzlBYTFBQW5aZkZNMkVuQ0wydw?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:saude:brasil registra 3 379 casos de mpox em 2026 e reforca vacinacao e prevencao tvt news",
+        "url:https://news.google.com/rss/articles/cbmifkfvx3lxte5nbzk5aetxowhxrjratgkwszz5oe12d2njauzhy1l5zdravwpvmvdurzrsc2xlrzz3rgpxvk9is194d3znov9tn1bdceg1zupgmwjddursvzjon1hwthnxbezvymhvymrlt0t3tzlbytfbqw5azkznmkvuq0wydw?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Brasil registra 3.379 casos de Mpox em 2026 - Portal Terra da Luz",
+      "url_agregador": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTm15aFNMUDRDVTEwdkExZmRnMjZUVVZnb1UwdE9weHEzbXlwWHRVR3hPaGY4U1hwNDhGTVlmWDA4Rk01R2dBazVlY3ZidXpfbFZMUEI0bE9Wcm1TY1RtODZ5VnM5OXhMbkF1aXAxTkMzc1pYQVluRnVlcVQzeFQzNF9kMjJpa1k1Q203NmU0bzFLZFJLbExn?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:saude:brasil registra 3 379 casos de mpox em 2026 portal terra da luz",
+        "url:https://news.google.com/rss/articles/cbmilwfbvv95cuxntm15afnmudrdvtewdkexzmrnmjzuvvznb1uwde9wehezbxlwwhrvr3hpagy4u1hwndhgtvlmwda4rk01r2dbazvly3zidxpfbfzmuei0be9wcm1ty1rtodz5vnm5oxhmbkf1axaxtkmzc1pyqvlurnvlcvqzefqznf9kmjjpa1k1q203nmu0bzflzfjlbexn?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Brasil deve registrar recorde de vacinação contra mpox em 2026 - Poder360",
+      "url_agregador": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUTRzVkZGMnRfNnZqSWJmSVNFbE9fVjBBaGZNc0dGeWw5M2JkQ3QwclZPd3p6OXlzbVJSa1MxakJZR3NQNVRtelFHT19uSHZyWTUwQ0w5bk0zWTVwUkNxX1NkRzF0SGl4c0pNU0RDei1kWkVWai1mUUZOYUhpdm1WQ3NNYWd4V3JnZG9XUUxYaU9ubzFfcVRCc0c3ZmtWc0NWZjRzd0RR?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:saude:brasil deve registrar recorde de vacinacao contra mpox em 2026 poder360",
+        "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxnutrzvkzgmnrfnnzqswjmsvnfbe9fvjbbagznc0dgeww5m2jkq3qwclzpd3p6oxlzbvjsa1mxakjzr3nqnvrtelfht19ushzywtuwq0w5bk0zwtvwuknxx1nkrzf0sgl4c0pnu0rdei1kwkvwai1muuzoyuhpdm1wq3nnywd4v3jnzg9xuuxyau9ubzffcvrcc0c3zmtwc0nwzjrzd0rr?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Mpox: Brasil tem 3.379 casos e reforça vacinação em 2025 - Tribuna do Paraná",
+      "url_agregador": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1JjZldfWFlMYS1tSW56RGowcXNaWFg1WWZuc2xoenJKeFZWOV8wOGh4MFNKRnowdFF6dzZwbl9zaFh4ak9MZnBLN2xyMkxONjVnTUxBTnpjZHBCQXhQSGUwN0hNbXJ6em5faVpTWXNVRHpHZlU3LWRUbUFUZXNFV1FOclNsMVZOLURoenpGR3BfLV9BM2tnX1VLUVJJX0huMGt0VzI2YUg1Z1dW0gGyAUFVX3lxTE5qbFVTN09HMzFQOS1KUjFmME9rOG1UWE9UZmR3dUVLVm1pbS16N2JFSTE3aVFXTTlmRFFBRFpzRUdWS0d3SEdiZm5kMURIOFQwOGtwTGJCZnJDRTRKS3EzNTVaSGxDekRNNXVrc1llTGFlbjlIM1lKbmtrR2xqUUdDQzM2em85NmFqOHdYZDRfRi1lenpDdFRVbjNMSUlEZkFfUUpiSzZ0TkJDTGFRTklUaUE?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:saude:mpox brasil tem 3 379 casos e reforca vacinacao em 2025 tribuna do parana",
+        "url:https://news.google.com/rss/articles/cbmirafbvv95cuxox1jjzldfwflmys1tsw56rgowcxnawfg1wwzuc2xoenjkefzwov8wogh4mfnkrnowdff6dzzwbl9zafh4ak9mznbln2xymkxonjvntuxbtnpjzhbcqxhqsguwn0hnbxj6em5favptwxnvrhphzlu3lwrubufuzxnfv1foclnsmvzoluroenpgr3bflv9bm2tnx1vluvjjx0humgt0vzi2yug1z1dw0ggyaufvx3lxte5qbfvtn09hmzfqos1kujfmme9rog1uwe9uzmr3duvlvm1pbs16n2jfste3avfxttlmrffbrfpzrudws0d3sedizm5kmuriofqwogtwtgjcznjdrtrks3ezntvasgxdekrnnxvrc1lltgflbjlim1lkbmtrr2xquuddqzm2em85nmfqohdyzdrfri1lenpddfrvbjnmsulezkffuupiszz0tkjdtgfrtkluaue?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOekVqMnBTUUhObEVzRTVnNTlzVWk1eDVSdXM2LWw3NzZuZktwQUJhbzJ3NWNfZFZpaVlYNFE0eHQwcm9UcXJ3VnhsWUtJSFREckV1SWZNdk5GNTYxU1hIQmFhVEMzTVU0bzFYbkZkQUlLQjBzOEVlUDRmZHZucVZKV2NTcFdUa05ka3pBUDY2TFRrWXdpNUhTOUtnaUN3VHdsV1pzZklsQ2IzTjlRM1RqdzZaTUlMVGQtS1BZMExXUEVrUTNUcXdCcjJ3?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:saude:com 3 379 casos de mpox brasil reforca importancia da vacinacao agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmiygfbvv95cuxoekvqmnbtuuhobevzrtvnntlzvwk1edvsdxm2lww3nzzuzktwqujhbzj3nwnfzfzpavlynfe0ehqwcm9ucxj3vnhswutjsfreckv1swzndk5gntyxu1hiqmfhvemztvu0bzfybkzkqullqjbzoevludrmzhzucvzkv2ntcfdua05ka3pbudy2tfrrwxdpnuhtoutnaun3vhdsv1pzzklsq2iztjlrm1rqdzzatulmvgqts1bzmexxuevrutnucxdccjj3?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "SIX ganha musculatura, define receita de R$ 150 milhões e transforma academias em clubes - brazileconomy.com.br",
+      "url_agregador": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUHRodjNJYllBeGczeTVaVEQ1OGd3Ql9MaktHVVl0NjNmdFVMNHB0bllSWVkzMXNiQkRKY2ZRVVZWNEtETi1sdnktY2lEdWE1ZHlxZUJwSmRSQU1heDRtdUt0My1lLThndHFkWHNFcEVWdzFlUUFINDl5TmRia011UzlfSi1RamhPckdIRkNhN25BUDFZVW5iczlrakhyaExsTnN4dXB3SXlrbGpmY1RfTFFtMklRZkhCZjU4N0d3?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:fitness:six ganha musculatura define receita de r 150 milhoes e transforma academias em clubes brazileconomy com br",
+        "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxouhrodjnjyllbegczetvaveq1ogd3ql9makthvvl0njnmdfvmnhb0bllswvkzmxniqkrky2zrvvzwneteti1sdnkty2ledwe1zhlxzujwsmrsqu1hedrtdut0my1llthndhfkwhnfcevwdzfluufindl5tmria011uzlfsi1ramhpckdirknhn25budfzvw5iczlrakhyaexstnn4dxb3sxlrbgpmy1rftfftmklrzkhczju4n0d3?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Anápolis vai ganhar mega shopping no Daia com 86 operações, hotel, academia e mais de 33 mil metros quadrados - Diário da Manhã",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZHJxVjNrVzBEd0xJWlN6RWR1cHBvcGNxNlZjVjJaeS1FTlNjZWNWUG50bktLUXFSNFYxVGQ0TFF0cWZ5eEJjelBFWGlXYmJxemg1S2pzWXYxMEdxNHVxbHVDSEtPSGVnc25FYm5lOE4yTElCQll0WDRNN2dmdzRIc1hNOWszOTNRaF9fZzdlX1N4ZEpLcS1SQ012ei03Uy02Z1JocVBNZFp3RHhVbkFTOEFFUGZvTkpFWFJuYU5FcldyQnNMc1hrYkNYZVJLbnMwN3pZRE1JNA?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:fitness:anapolis vai ganhar mega shopping no daia com 86 operacoes hotel academia e mais de 33 mil metros quadrados diario da manha",
+        "url:https://news.google.com/rss/articles/cbmi1wfbvv95cuxnzhjxvjnrvzbed0xjwln6rwr1chbvcgnxnlzjvjjaes1ftlnjzwnwug50bktluxfsnfyxvgq0tff0cwz5eejjelbfwglxymjxemg1s2pzwxyxmedxnhvxbhvdsetpsgvnc25fym5loe4ytelcqll0wdrnn2dmdzric1hnowszotnraf9fzzdlx1n4zeplcs1sq012ei03uy02z1jocvbnzfp3rhhvbkftoeffugzvtkpfwfjuyu5fcldyqnnmc1hryknyzvjlbnmwn3pzre1jna?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Loja que diz ser o maior supermercado fitness do Brasil chega ao Shopping Nova América - Diário do Rio",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMnY0aEtlVi1oSjRlcDIzR0k2YlpHM2tNbHJScldrOXMwT3BKU2RHVXc0MG95bHBlMjRjbnRSM1otV1FjS0tlVVpoUGNla3dMbENYeUhGcnN3TTFEcHItZ3dlOTZ4a3ctcmxSSGhxVkc4MThUazFxYzN3OW5Ed3VLUy0wZkhCdUxfNFBTcGtBMUZJVGNoUFNQUld6YW5COExHb2JFRFBfMFdVQmdLT2pTOWVTVTFTdklyYUZpR0lLbFdqdE54eVNIUmpuU3JKT0ha?oc=5",
+      "registrado_em": "2026-12-23T01:14:02+00:00",
+      "chaves": [
+        "title:fitness:loja que diz ser o maior supermercado fitness do brasil chega ao shopping nova america diario do rio",
+        "url:https://news.google.com/rss/articles/cbmi0afbvv95cuxomny0aetlvi1osjrlcdizr0k2ylphm2tnbhjscldroxmwt3bku2rhvxc0mg95bhblmjrjbnrsm1otv1fjs0tlvvpougnla3dmbenyeuhgcnn3ttfechitz3dlotz4a3ctcmxssghxvkc4mthuazfxyzn3ow5ed3vluy0wzkhcduxfnfbtcgtbmuzjvgnoufnquld6yw5coexhb2jfrfbfmfdvqmdlt2ptowvtvtftdklyyuzpr0llbfdqde54evniumpuu3jkt0ha?oc=5"
       ]
     }
   ]
