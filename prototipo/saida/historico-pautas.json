@@ -1,208 +1,8 @@
 {
-  "atualizado_em": "2026-12-25T01:13:25+00:00",
+  "atualizado_em": "2026-12-25T17:10:50+00:00",
   "retencao_dias": 30,
-  "total_registros": 1328,
+  "total_registros": 1327,
   "registros": [
-    {
-      "pilar": "esportes",
-      "titulo": "Representantes do DF conhecem adversários da Copinha 2027 - Esportes Brasília",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTE8zMWhKaEhVUnRYOGozZ0lNZ28wQXZYMTMyQjRKQ1BhODRtbGdmcTdZU3gzeTNUbk5YYXhrbmRzVGMwUVNhdVNiREVFMHpmcF9TZzFGNDF2RV9EZVFDT2d5WXFSNS1ycjV0aWkzVHhjSXdhY1BqNDlkMExVLUJUYWlBdnVlWGZiVTd6bWp4Z1Q2Y2pWYkZZendkM21GbVd0WnRva0g5WmNIZw?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:esportes:representantes do df conhecem adversarios da copinha 2027 esportes brasilia",
-        "url:https://news.google.com/rss/articles/cbmiqgfbvv95cuxqte8zmwhkaehvunryogozz0lnz28wqxzymtmyqjrkq1bhodrtbgdmctdzu3gzetnubk5yyxhrbmrzvgmwuvnhdvnirevfmhpmcf9tzzfgndf2rv9ezvfdt2d5wxfsns1ycjv0awkzvhhjsxdhy1bqndlkmexvlujuywlbdnvlwgzivtd6bwp4z1q2y2pwykzzendkm21gbvd0wnrva0g5wmnizw?oc=5"
-      ]
-    },
-    {
-      "pilar": "esportes",
-      "titulo": "Internacional x Vitória hoje: horário e onde assistir - Hoop78",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYWdYNW5waUtvNlJhYnZmRU41aER6Q1N0ZFY2S3puaklETWJuejBZTGc0dXEwaFhsTm9NdGsxdHE2VUdJNlpPTHNva1Qyb3BCNTVxYlVQS2FyNU5EZHN2OUhNMjY0NFFJOTV1S2U3YmRPRkwxb2dfcC1nTXZHSklYUTBNR2ltMFpDWGo4?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:esportes:internacional x vitoria hoje horario e onde assistir hoop78",
-        "url:https://news.google.com/rss/articles/cbmiiwfbvv95cuxqywdynw5wautvnljhynzmru41aer6q1n0zfy2s3puakletwjuejbztgc0dxewafhstm9ndgsxdhe2vudjnlppthnva1qyb3bcntvxylvqs2fynu5ezhn2ouhnmjy0nffjotv1s2u3ymrprkwxb2dfcc1ntxzhsklyutbnr2ltmfpdwgo4?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "GOVERNO DO BRASIL LEVA CARRETA DE SAÚDE PARA DIAGNÓSTICO PRECOCE DE DOENÇAS NO SUS A MAIS UM MUNICÍPIO DO RIO DE JANEIRO - O Gonçalense",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSFhabjFNVjFIN1hDTWpHLWJjVnpYaUF5VnRPN3ptS2ZscHJoY2ZaeFNabUlucVZmVlN6dFRQaW1FSnBrNnViYUtkdzdLQTU0Nk5iNDNRRXVyVURfWVVpS0lrVjBCYWxGUV9tcGFoZm8xVmdsZE1jOFpFMEctNGVCeUFObVNSYU4tdy1VT2FCemZVMnpIV1k5TjNIZ1JrYVRnUmI1aTFNUzVZUTA3elpOWWszdDJMZ0FQaEhVaUltcmJCWjFCU2o5X0ZuMmZKRWZnYmM1dVEwNnAwcml6QzN4ZXpzV0E4NTNQLWc?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:saude:governo do brasil leva carreta de saude para diagnostico precoce de doencas no sus a mais um municipio do rio de janeiro o goncalense",
-        "url:https://news.google.com/rss/articles/cbmi6gfbvv95cuxosfhabjfnvjfin1hdtwphlwjjvnpyauf5vnrpn3pts2zschjoy2zaefnabulucvzmvln6dfrqaw1fsnbrnnviyutkdzdlqtu0nk5indnrrxvyvurfwvvps0lrvjbcywxguv9tcgfozm8xvmdsze1jofpfmectngvceufobvnsyu4tdy1vt2fcemzvmnpiv1k5tjniz1jryvrnumi1atfnuzvzuta3elpowwszddjmz0fqaehvaultcmjcwjfcu2o5x0zummzkrwznymm1dvewnnawcml6qzn4zxpzv0e4ntnqlwc?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Mais recursos para educação e saúde - Jornal de Brasília",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWG1raUZoWUNUTXIyTWVtcTdSSnNaSjBsVllGVklOYjhwUTZ0QWhCS004UHBzeHV5ZTl4TVFNWnVmS2hUaGlwTFhRVUZmQWJDeGJqeG9EUUUtMzlvWG9HMGYtSm14cDgwU0ZaRng0cDNUYmxaLXRRNDNJblJXMF9yRFVuZ2wwQ21POUhtdzZGX0hJQm4wbzNqSm9PUXRFUlhFaFhv?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:saude:mais recursos para educacao e saude jornal de brasilia",
-        "url:https://news.google.com/rss/articles/cbmiowfbvv95cuxqwg1rauzowunutxiytwvtctdssnnasjbsvllgvkloyjhwutz0qwhcs004uhbzehv5ztl4tvfnwnvms2huaglwtfhrvuzmqwjdegjqeg9euuutmzlvwg9hmgytsm14cdgwu0zarng0cdnuymxalxrrndnjbljxmf9yrfvuz2wwq21pouhtdzzgx0hjqm4wbznqsm9puxrfulhfafhv?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Prefeita Elcione Ramos apresenta propostas no Ministério da Saúde, em Brasília, ao lado do secretário César Ramos - CBN Recife",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQY0Q2QjMzUk05TTdNNjF5X0J5dWNIWjRHbWdXMERUYXBSU1ZIM0tITkQyX0xWOHBMUlhUcHZ4al9xa3pGSENuMjdqaEFTaDRkdzlHUnJYejgwRmp0dXJOQ2xnSl9aYk1ZNUJNMXBWczY3X0hNZFh4TXBJeWEwZVhZTmtYV2FyNlozekc2MHMxSl92emt3WmRCYjNZVWtybTFUZzZXdklzelN6Qm90TWxweGYyMDRjeG9MWUI4MFJBTXpnV0RiNXVHUGNlNUpSU0h0MUc2YW9IMk4zbU1VSF9SVnViOUJVa1hKNzZvY3ZYWDVPMlZXQzk4?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:saude:prefeita elcione ramos apresenta propostas no ministerio da saude em brasilia ao lado do secretario cesar ramos cbn recife",
-        "url:https://news.google.com/rss/articles/cbmi9wfbvv95cuxqy0q2qjmzuk05ttdnnjf5x0j5dwniwjrhbwdxmeruyxbsu1zim0titkqyx0xwohbmulhuchz4al9xa3pgsenumjdqaeftadrkdzlhunjyejgwrmp0dxjoq2xnsl9ayk1znujnmxbwczy3x0hnzfh4txbjewewzvhztmtyv2fynlozekc2mhmxsl92emt3wmrcyjnzvwtybtfuzzzxdklzeln6qm90twxwegyymdrjeg9mwui4mfjbtxpnv0rinxvhugnlnupsu0h0muc2yw9imk4zbu1vsf9svnvioujva1hknzzvy3zywdvpmlzxqzk4?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Câmara aprova medidas de equidade racial no SUS - Agência Brasil",
-      "url_agregador": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbDN4a0dIbzd6YTM5Rl84UEQ1QzFhVzRkeVVoMC1iLXJKcW1CTS0yR3E0RXNDY05uVW5ZQWhCSDZjMUtYaHZsM29MN0RVeFNWOEtlMzUtUENQaGpwWlRUZWIzaXVMcUMxU09EeGdUTjJwNmxybVhXQlBrLU5CNW1MdVRObWQzRlN4RlRqV1FSajJzUWJEZXJwUC1ScmZ0cGRYai1weXN3S19GRl9xVnBNOTM0d3p5RlJkU2wxajN4QQ?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:saude:camara aprova medidas de equidade racial no sus agencia brasil",
-        "url:https://news.google.com/rss/articles/cbmivwfbvv95cuxnbdn4a0dibzd6ytm5rl84ueq1qzfhvzrkevvomc1ilxjkcw1cts0yr3e0rxndy05uvw5zqwhcsdzjmutyahzsm29mn0rvefnwoetlmzutuenqagpwwlruzwizaxvmcumxu09eegdutjjwnmxybvhxqlbrlu5cnw1mdvrobwqzrln4rlrqv1fsajjzuwjezxjwuc1scmz0cgryai1wexn3s19grl9xvnbnotm0d3p5rljku2wxajn4qq?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Unidade itinerante leva vacinação e atendimento à Vila Santo André nesta quarta-feira - Terra",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUUJDNXFLYUs3SDQyZlp2d0lyRXViZUZ1Q0ZwWVEybmNPdHpJVlgxT3dja0htQjdHTE5RQmxmbmtkeHVCa250eVNabHpWSzJQV2ViU0NvUXlLX3VMVERNVHVlTlpXYXpCUnBHek50amgxV1lXRkJ2bnJHMzQtaTd4anVyVVBnTS03UkdWMjA3cDlTaURCT3RXNWViNmE2cFNTeXBHcmlpcFNkWFEtM241OWhzbjJwa1ZUcC1jSnF0cDNfcjIwclVlWkliRTBha0pSdXZlcFNlY2c2RWQ1U3VoSTFxMHRUVWxaVUJndldXNzJfNllSa0NMRFo0T3VydG00WHc?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:saude:unidade itinerante leva vacinacao e atendimento a vila santo andre nesta quarta feira terra",
-        "url:https://news.google.com/rss/articles/cbmiggjbvv95cuxpuujdnxflyus3sdqyzlp2d0lyrxvizuz1q0zwwveybmnpdhpjvlgxt3dja0htqjdhte5rqmxmbmtkehvca250evnabhpwszjqv2viu0nvuxllx3vmvernvhvltlpxyxpcunbhek50amgxv1lxrkj2bnjhmzqtatd4anvyvvbnts03ukdwmja3cdltaurct3rxnwvinme2cfntexbhcmlpcfnkwfetm241owhzbjjwa1zucc1jsnf0cdnfcjiwclvlwklirtbha0psdxzlcfnly2c2rwq1u3vostfxmhruvwxavujndldxnzjfnllsa0nmrfo0t3vydg00whc?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Secretaria de Saúde de Araçatuba intensifica ações de combate ao mosquito Aedes aegypti - REDE BRASIL DE TELEVISÃO",
-      "url_agregador": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMW9TREdQMW5kcWtjTTVZUXVFTHFfRThkc1ZTamlZWmlZTDhCN2w3Sk5EOC04dlRqTDdXN3JXUFFkMFpyRnkzRElSSnFoTHczVS1DR3EzNlR1dzIwc2xPMmdUQWcyUjVUSFhtTEFsWkJjY0FiaEdvOG45YTZjTXRsME00SksyWWhNR3VELVdfVUtXYl9tNlBNZTZ5T2RVaks5eEt0TF81bVd5cDkzZmdxRDdhZEo0ZEI4VnNfYklB?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:saude:secretaria de saude de aracatuba intensifica acoes de combate ao mosquito aedes aegypti rede brasil de televisao",
-        "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxpmw9tredqmw5kcwtjttvzuxvfthffrthkc1ztamlzwmlztdhcn2w3sk5eoc04dlrqtddxn3jxuffkmfpyrnkzrelssnfothczvs1dr3eznlr1dziwc2xpmmduqwcyujvusfhttefswkjjy0fiaedvog45ytzjtxrsme00sksywwhnr3velvdfvutxyl9tnlbnztz5t2rvaks5eet0tf81bvd5cdkzzmdxrddhzeo0zei4vnnfyklb?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Autogestões em Saúde podem ser laboratórios de longevidade - RADAR DIGITAL BRASÍLIA",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMGp6Z0hEV2tVYUtXQ1N4YjRPMUNnb1BlY3k5cExGYjlHMnU4SlZfWE1LZVAwNVBiQ3d5RUx1SWxTODA4ZHZHUEpCMUw1c2JkT0tqX1JJbVZsUEJxV01uMG9ibEl1WTAtSEl4SGpyU0dRbjlTTzVWLXcxQUtaZ3ctSlpUZzBFalF3VDBsckY4UUMzbW5jdHAyRTFCbVo4SGxrSno0M0ZlMlA3TXFQbUNHblJCejhsTjVqT0F1M2pXNlFpb1k4U20yRw?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:saude:autogestoes em saude podem ser laboratorios de longevidade radar digital brasilia",
-        "url:https://news.google.com/rss/articles/cbmiyafbvv95cuxomgp6z0hev2tvyutxq1n4yjrpmunnb1bly3k5cexgyjlhmnu4slzfwe1lzvawnvbiq3d5rux1swxtoda4zhzhuepcmuw1c2jkt0tqx1jjbvzsuejxv01umg9ibel1wtatsel4sgpyu0drbjlttzvwlxcxqutaz3ctslpuzzbfalf3vdbscky4uumzbw5jdhayrtfcbvo4sgxrsno0m0zlmla3txfqbunhbljcejhstjvqt0f1m2pxnlfpb1k4u20yrw?oc=5"
-      ]
-    },
-    {
-      "pilar": "saude",
-      "titulo": "Bruno Gagliasso, meio ambiente e saúde no Sem Censura - TV Brasil |",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaTNZX2liS1lOLUFnUU5wSEV1cG93ZjlRU1I1NTdTVHpaNm14X09zVHoycW5pLWQ5TGxPbFd5UjBsWkVIVzVFNTdPZ293UHppMnFCT21aT0hJQXVnajZPUFJET1BFaDFKNHhUUk1IdVhpVkRVWWRQZm91MVRIMDRMR1hjSURkY0hQYm9jblBkRHRFUk9tR0dyUm94a1kxZmZSOHc?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:saude:bruno gagliasso meio ambiente e saude no sem censura tv brasil",
-        "url:https://news.google.com/rss/articles/cbmiogfbvv95cuxqatnzx2lis1lolufnuu5wsev1cg93zjlru1i1ntdtvhpanm14x09zvhoycw5plwq5tgxpbfd5ujbswkvivzvfntdpz293uhppmnfct21at0hjqxvnajzpufjet1bfadfknhhuuk1idvhpvkrvwwrqzm91mvrimdrmr1hjsurky0hqym9jblbkrhrfuk9tr0dyum94a1kxzmzsohc?oc=5"
-      ]
-    },
-    {
-      "pilar": "fitness",
-      "titulo": "Influenciadora fitness é parada pela polícia após dirigir de biquíni de fita em SP: 'Pensaram que eu estava nua' - Aliados Brasil",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUkk2UTgtV29seGdtWWh1YXpNbW9kMDdUTlRsaE01M0I1a3laemRZN2E5M21TY3lKOUx2R3pRTDBZeHdBMXB6UlJUSVdabFFEbGFaWE9mM3g4QmVsSE1RdU0tcTdOZmpOR1RCQXZjbnJtWWV2ekpENDR3MTM1cUh5UEtTLTV3QlIzd0xyUGFib09iOW1tb3hHeWJvTTFoNTVRZ09pU09jUWd5OEZvazZPeW9KSzVzNHRPU2E4amtFM2dqVnZYai1paTZOeWt2LTFKd1pZYUd1MkhiU2RZekNUZ0g1dGtIVF9wZURWREJ3?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:fitness:influenciadora fitness e parada pela policia apos dirigir de biquini de fita em sp pensaram que eu estava nua aliados brasil",
-        "url:https://news.google.com/rss/articles/cbmi7gfbvv95cuxpukk2utgtv29segdtwwh1yxpnbw9kmddutlrsae01m0i1a3laemrzn2e5m21ty3lkoux2r3prtdbzehdbmxb6uljusvdabffebgfawe9mm3g4qmvsse1rdu0tctdozmpor1rcqxzjbnjtwwv2ekpendr3mtm1cuh5uettltv3qlizd0xyugfib09iow1tb3hhewjvttfontvrz09pu09juwd5oezvazzpew9kszvznhrpu2e4amtfm2dqvnzyai1patzoewt2ltfkd1pzyud1mkhiu2rzeknuz0g1dgtivf9wzurwrej3?oc=5"
-      ]
-    },
-    {
-      "pilar": "fitness",
-      "titulo": "D’stak Academia vence em casa e bate recordes do DF na final do circuito de natação master - Blog do PAULO MELO",
-      "url_agregador": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONTdlUTJSVXFFSWNXcVVncDA3c3Q3RFNSQ3NKd0xDSmNsVXNJV1dmQ1JETnpfaGwweGU0X0pEUzZ3ZDFKMl9PalVwdGE2M2hpUzhraV83ZGFOMFlQWWs4c3ZJVHRoc25UX05ZQlZteVdoNUdLNnBZWUhGTGRZUDBDYTZlNmM?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:fitness:d stak academia vence em casa e bate recordes do df na final do circuito de natacao master blog do paulo melo",
-        "url:https://news.google.com/rss/articles/cbmihafbvv95cuxontdlutjsvxffswnxcvvncda3c3q3rfnsq3nkd0xdsmnsvxnjv1dmq1jetnpfagwwegu0x0peuzz3zdfkml9palvwdge2m2hpuzhrav83zgfomflqwws4c3zjvhroc25ux05zqlztevdonudlnnbzwuhgtgrzudbdytzlnmm?oc=5"
-      ]
-    },
-    {
-      "pilar": "pet",
-      "titulo": "Animais de grande porte apreendidos pelo GDF passam por cuidados veterinários antes de irem para programa de adoção - Agência Brasília",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTHBGOTRnZUFGSFpxWWdwblZaNFZTTkJHa2M1aktoZ2ttQlJjbWl2WkFiRXZ2anZtYU94ak0wcTFyQVRndW5CZEtWdklCWER5U3pkT2JlSS1fUkZWM3M2enZtdi1jRldLUFZJOGZ6eVFmWTY3MkJTZ05YVUNnVGs5SjFBWVJINi1sUDhQbFAyblpMcWlyQ2E0NWNFakNSWjZ1VlV0WGloaFpVcHpYZDdmdnEwX2pmMDVqb0dPNVh1cHVCX1FLeXI2RmlOVGpoOHRueF9KbTBnTC13WXR6djRwTmhMQU43YzZrc080?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:pet:animais de grande porte apreendidos pelo gdf passam por cuidados veterinarios antes de irem para programa de adocao agencia brasilia",
-        "url:https://news.google.com/rss/articles/cbmi6wfbvv95cuxpthbgotrnzufgsfpxwwdwblzanfzttkjha2m1aktoz2ttqljjbwl2wkfirxz2anztyu94ak0wctfyqvrndw5czetwdklcwer5u3pkt2jlss1fukzwm3m2enztdi1jrldlufzjogz6evfmwty3mkjtz05yvunnvgs5sjfbwvjini1sudhqbfayblpmcwlyq2e0nwnfaknswjz1vlv0wgloafpvchpyzddmdnewx2pmmdvqb0dpnvh1chvcx1flexi2rmlovgpoohruef9kbtbntc13wxr6djrwtmhmqu43yzzrc080?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Rádio Nacional recebe homenagem pelo apoio à cena musical de Brasília | Radioagência Nacional - Agência Brasil",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc045dm0wenFMQ19RTExpOW1VcE8xYVlCQXRoSEhBM0d4OVk4SVdDUDhFSFd5dHQwVG14bWdzZ1dleWFQODQtR0tSUWQ5MVpjZTVJV3htblRRTVNXVHNqVEU2aEJmbGtyZGMyb1JxNWlFWDJOa3V2T1huUFZ0RVhYbkd2UklwVjNmU0pLZ1hNUW5tdm90N09wenJwc1YwZmZaZGVZSWw3dmFmZGVpOG9yTUdiLXBodVpQSVBVUDE0QUszMkw4RkFTdUNFRF9KRlBJQ2lhS2lsVzBkX2Rk?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:lazer:radio nacional recebe homenagem pelo apoio a cena musical de brasilia radioagencia nacional agencia brasil",
-        "url:https://news.google.com/rss/articles/cbmi3afbvv95cuxqc045dm0wenfmq19rtexpow1vce8xyvlcqxrosehbm0d4ovk4svddudhfsfd5dhqwvg14bwdzz1dlewfqodqtr0tsuwq5mvpjztvjv3htblrrtvnxvhnqveu2aejmbgtyzgmyb1jxnwlfwdjoa3v2t1huufz0rvhybkd2uklwvjnmu0plz1hnuw5tdm90n09wenjwc1ywzmzazgvzsww3dmfmzgvpog9ytudilxbodvpqsvbvude0quszmkw4rkftdunfrf9krlbjq2lhs2lsvzbkx2rk?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Brasília defende ampliação de voos durante encontro com CEO da Azul - Jornal de Brasília",
-      "url_agregador": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFMwMXFrMXM2QnhxdVdTUzFKU1hUSFZ0YWhJWGI5MUR6TnZ0Tk5xVnFuRFdmMTdfdU80djMzVS1oRTRhRWdRY0wzQ1QzNGxFaTQ3SllSbUdocUFDVzV5ZVEzbHRvTHBCYk1aUHY4c21LcVVINEh4X2xuQTdyWnR0ckZ5ekh4NFZGcFBUY3d6OXpNdnVLeC1xWGtzemxueENtcE5rWWVEbGZsblYzR1E?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:lazer:brasilia defende ampliacao de voos durante encontro com ceo da azul jornal de brasilia",
-        "url:https://news.google.com/rss/articles/cbmirgfbvv95cuxpdfmwmxfrmxm2qnhxdvdtuzfku1husfz0ywhjwgi5mur6tnz0tk5xvnfurfdmmtdfdu80djmzvs1ortrhrwdry0wzq1qzngxfatq3sllsbudocufdvzv5zvezbhrvthbcyk1auhy4c21lcvvineh4x2xuqtdywnr0ckz5ekh4nfzgcfbuy3d6oxpndnvlec1xwgtzemxueentce5rwwvebgzsblyzr1e?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Conectividade aérea e turismo são debatidos em evento nacional - Agita Brasília",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1pOLUp6RDJKVmo3M0d4Wm5PeWp0YXJVSzcwZzM2MTVZMDRJOGZTTHdhSll4UjdMNmVMbkZ4TjdBbDlNcU11c3dFQ0paR0ZUQTNPZVAxbmhuSExYZ3o3TlFqMFJ1bU01MmlsdjJvN1ZwR2pJUGZNTjFZQ1Y2RFg3dDRVZnBSd1hvWjJsakFCalZKY09fUjdabGxZNHBkVEVZa25jdUhFNlY?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:lazer:conectividade aerea e turismo sao debatidos em evento nacional agita brasilia",
-        "url:https://news.google.com/rss/articles/cbmiqafbvv95cuxqy1polup6rdjkvmo3m0d4wm5pewp0yxjvszcwzzm2mtvzmdrjogztthdhsll4ujdmnmvmbkz4tjdbbdlncu11c3dfq0par0zuqtnpzvaxbmhusexyz3o3tlfqmfj1bu01mmlsdjjvn1zwr2pjugzntjfzq1y2rfg3ddrvznbsd1hvwjjsakfcalzky09fujdabgxznhbkvevza25jduhfnly?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "DESPONTA BRASIL LANÇA REVISTA CULTURA 360 DEDICADA À ECONOMIA CRIATIVA - Fernando Vasconcelos",
-      "url_agregador": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV0FfSTJZLThCbUhlZEo4XzYydE5DZ1RqeW11eldjZDlJNWp5cHBpUHZ6WUZmVEJWLTh0amdfRk5ZUHpxR01ZeC1za0xFQUZiMllvcFMyMUpqSlVJTlRKZVEzaEdvUlc5MmxuTHRWUnE0UjZqSmJyTXZHaUZkY1ppTGhtRDBaMUp5b0FDb0UydHVuZ0poS2tPWkFYLVhqS1JzYks3WEtn?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:lazer:desponta brasil lanca revista cultura 360 dedicada a economia criativa fernando vasconcelos",
-        "url:https://news.google.com/rss/articles/cbmipgfbvv95cuxpv0ffstjzlthcbuhlzeo4xzyyde5dz1rqew11eldjzdljnwp5chbpuhz6wuzmvejwlth0amdfrk5zuhpxr01zec1za0xfquzimllvcfmymupqslvjtlrkzvezaedvulc5mmxuthrwune0ujzqsmjytxzhauzky1pptghtrdbamup5b0fdb0uydhvuz0pos2tpwkfylvhqs1jzyks3wetn?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Adriano Siri abre as portas de novo espaço dedicado às artes e à cultura em Brasília - GPS Brasília Portal de Notícias do DF",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5aUEtWUN0Z0FkUFQ5Tk0wd1ljM2Q3VHZxWkRXMml2NEVOa3hBbUNEM1VGUFBYaHU1RnZaX0kyTV9QOFBNbDZxc3NIMTE2Z0tqNU1TZVprVzhXSjNYWnNuYlpaM21IMlRjeHRtZDVwODJOQ2NBd29VVnhR?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:lazer:adriano siri abre as portas de novo espaco dedicado as artes e a cultura em brasilia gps brasilia portal de noticias do df",
-        "url:https://news.google.com/rss/articles/cbmiekfvx3lxtfa5auetwun0z0fkufq5tk0wd1ljm2q3vhzxwkrxmml2nevoa3hbbunem1vgufbyahu1rnzax0kytv9qofbnbdzxc3nimte2z0tqnu1tzvprvzhxsjnywnnuylpam21imlrjehrtzdvwodjoq2nbd29vvnhr?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Viagens internacionais de carro exigem atenção aos seguros - RADAR DIGITAL BRASÍLIA",
-      "url_agregador": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSFNWQzk3OHlRWkFmRUVmLUFxTWY2UV9mb19mWHhwYW0zdGJHOTByMEhNaFNqRWppUWFTRjlGWkVJSjdaeXVocjBpbzY5NXFPakpRYkRkT2I0YXRIYnMyQUg1ZkF5M2FhOWc4VXpWT05aUDh5QjBQcVA2NU0tWTNfMXMwYS11ZDFTYU5tQU1HTU5hNTFNOG5faUlmQUxQZzFtRjlxREdpUTZaUGl4Vk1nSlZBQkhEZnVhQk1oWWkwREU2bEJZZmZwSQ?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:lazer:viagens internacionais de carro exigem atencao aos seguros radar digital brasilia",
-        "url:https://news.google.com/rss/articles/cbmiyafbvv95cuxpsfnwqzk3ohlrwkfmruvmlufxtwy2uv9mb19mwhhwyw0zdgjhotbymehnafnqrwppuwftrjlgwkvjsjdaexvocjbpbzy5nxfpakprykrkt2i0yxriynmyqug1zkf5m2fhowc4vxpwt05audh5qjbqcva2nu0twtnfmxmwys11zdftyu5tqu1htu5hntfnog5faulmquxqzzftrjlxredputzaugl4vk1nslzbqkheznvhqk1owwkwreu2bejzzmzwsq?oc=5"
-      ]
-    },
-    {
-      "pilar": "lazer",
-      "titulo": "Réveillon 2027 em Brasília: hotéis oferecem pacotes com ceia e hospedagem a partir de R$ 848 - Mercado e Eventos",
-      "url_agregador": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZWdjQkcySXItV3NiYzIyQzFaSGVOSDFsa2VsMzFMS0tNZ29qWFBvb0Z1UFpRQTUyR3hfOTBUbEFPaXMtZmlneUVxN1Z0Qm1sX1o0NXMyQlAzNE43WGhtMG9vTHpCZVZ6TWF6dnFxLTFqUVFRa3hRaXczM2pMUld0aWFMekZFa3RkNTJlazdMZU5VNEtsdElOdUZuS0w1Sy0yaW1oSU5qS3NNcXAtbzZxNzdDaVR0YVQ4Z2dOcFRnNHdpang3ellpb3lDOXFuczNSaWplWFJLVmtiUXJpTFE?oc=5",
-      "registrado_em": "2026-11-25T04:04:26+00:00",
-      "chaves": [
-        "title:lazer:reveillon 2027 em brasilia hoteis oferecem pacotes com ceia e hospedagem a partir de r 848 mercado e eventos",
-        "url:https://news.google.com/rss/articles/cbmi3gfbvv95cuxnzwdjqkcysxitv3niyziyqzfasgvosdfsa2vsmzfms0tnz29qwfbvb0z1ufprqtuyr3hfotbubefpaxmtzmlneuvxn1z0qm1sx1o0nxmyqlazne43wghtmg9vthpczvz6twf6dnfxltfquvfra3hraxczm2pmuld0awfmekzfa3rkntjlazdmzu5vnetsdeloduzus0w1sy0yaw1osu5qs3nncxatbzzxnzddavr0yvq4z2docfrnnhdpang3ellpb3ldoxfucznsawplwfjlvmtiuxjptfe?oc=5"
-      ]
-    },
     {
       "pilar": "saude",
       "titulo": "Brasil quer ampliar cooperação internacional em saúde e acesso a tecnologias no H20 Summit - Sou Enfermagem",
@@ -13281,6 +13081,196 @@
       "chaves": [
         "title:saude:covid nova variante pj 2 1 se espalha para todas as regioes do brasil diz fiocruz o globo",
         "url:https://news.google.com/rss/articles/cbmi0afbvv95cuxqenexmmloxzjobgiydmoxlwniay1rb2rjqupis1vltnbkbefneu8xemvhrzhjd19jnwwtv2g5lvdkyjjld3hev09urfdoq1jooevzrg4zd0zxetzobmeyu1j0ac1jsdluuvrywwr4c3btuc1llvo1nna5vhjzuhrmu1ppvhzseg1hehnqehlpdmq4y1fur1rgqzrrq0trndbhblfawui2vkhobdrovgjon0nrx1vszhzttdzobl9pcklyy2zpofdqautsemtxm0q00ghfaufvx3lxte04ofbnclpobk5erevoqm1lbjhhy0exa2zprkhin1brellvunh4amnfanrrdgl6wfntcelrae5fwmixn2nrog0tawc3lwnad3iysxfonjhemwjaa0v2tdvqu01mmxdiafzqzmtkcepmqlzpnllqcfdoqmzammu2vufszmnjnzllqxv6vkpwrus0a2ytymf6vzfwatgwmzr1mxzveu83mhfkb1ywufnbqwz2q1zpouhanmhawg1wtlnesvctsuf1mhpttti4wxjfchqyb2pmd0hkate4m1kxnuu?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Governadora do Distrito Federal amplia autorizações para ambulantes em eventos na Esplanada - Portal VV8",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYTY1bm5jY05sOExfVlE4OTQwckotUUNNWWhfbXpCWEY4ekJEVV80MHhCeE8wLVB3RnpSUEdUU3hrZktURkZGX3BuSnppREVSUkN1c00zcjRTRXlBTVVmR042Vlp3UVpoaXRJQ1A0dzNBS0ktbU9HVlJvd2RMODdQcjQ2cXFnZWVnODRwRmQwb25MV1d5em9kYmlmS0JvZUZYeWFMdXpUT0RjNVhaU2RKb2dlVHJBUnAyQ3B5alJ6UUNYYkItVzhrOU93?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:lazer:governadora do distrito federal amplia autorizacoes para ambulantes em eventos na esplanada portal vv8",
+        "url:https://news.google.com/rss/articles/cbmiygfbvv95cuxoyty1bm5jy05soexfvle4otqwckotuunnwwhfbxpcwey4ekjevv80mhhcee8wlvb3rnpsueduu3hrzkturkzgx3busnpprevsukn1c00zcjrtrxlbtvvmr042vlp3uvpoaxrjq1a0dznbs0ktbu9hvljvd2rmoddqcjq2cxfnzwvnodrwrmqwb25mv1d5em9kymlms0jvzuzyewfmdxput0rjnvhau2rkb2dlvhjbunayq3b5alj6uunyykitvzhrou93?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Ministério da Cultura: Crescimento do SNC em 2026 - Jornal Brasília Capital",
+      "url_agregador": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR09ma0pVTW8tTDM4WlZkUHFjaU1FTWJyM0V2VXh6TTVoS1pjdkpyR1JjcERBWXRfeklfZDEtdmNzbUgzU1I3ZDBUbDVvbXJ6WndxQlhIMEZJY2h4S09keG96VTlnMU80Tk9kcnFHYS1WRGwtWDdtcEl4N2hmRzgzbg?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:lazer:ministerio da cultura crescimento do snc em 2026 jornal brasilia capital",
+        "url:https://news.google.com/rss/articles/cbmigafbvv95cuxpr09ma0pvtw8ttdm4wlzkuhfjau1ftwjym0v2vxh6ttvos1pjdkpyr1jjcerbwxrfeklfzdetdmnzbugzu1i3zdbubdvvbxj6wndxqlhimezjy2h4s09keg96vtlnmu80tk9kcnfhys1wrgwtwddtcel4n2hmrzgzbg?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Posses impulsionam turismo, hotelaria e geração de empregos em Brasília - Blog do PAULO MELO",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGJuMVF2Rzl5NW1ZbkUwcXBBeTB0SmJoNUZ1aXFkeDdkVU5fOEs4WGNkQ2I5VDNkTTJaVHRyWjJ1U0RWdFRVT3RjTk9Ba0ZuYWlsenFxOVBnM2h5Tkxoc3ZzbUZUdEtzT0F5N1czbExab3VkbUVLRklrcmIxMWM4NTVrQUh3UFZ6?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:lazer:posses impulsionam turismo hotelaria e geracao de empregos em brasilia blog do paulo melo",
+        "url:https://news.google.com/rss/articles/cbmiiafbvv95cuxoagjumvf2rzl5nw1zbkuwcxbbetb0smjonuz1axfkeddkvu5foes4wgnkq2i5vdnkttjavhrywjj1u0rwdfrvt3rjtk9ba0zuywlsenfxovbnm2h5tkxoc3zzbuzudetzt0f5n1czbexab3vkbuvlrklrcmixmwm4ntvrquh3ufz6?oc=5"
+      ]
+    },
+    {
+      "pilar": "lazer",
+      "titulo": "Natal no DF: veja o que abre e fecha em Brasília nos dias 24 e 25 de dezembro - Cadê Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOE5zSkF1Tlh5dTFZV1ROR3h6WDNhSm9CLUtfaG5HUUxFdThfdDZsenJCR3AyQ1hSNWRRTnRXbTFYOVZDWnRWYUFtZXJWVnlhd2hSNFdEeGlqd1J1X1dobmJMQkNHS0N2T1BmZ2NzMXYwYk96Q3ZsUjh0RXpPMTAtakNR?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:lazer:natal no df veja o que abre e fecha em brasilia nos dias 24 e 25 de dezembro cade brasilia",
+        "url:https://news.google.com/rss/articles/cbmiggfbvv95cuxqoe5zskf1tlh5dtfzv1ror3h6wdnhsm9clutfag5huuxfdthfddzsenjcr3ayq1hsnwrrtnrxbtfyovzdwnrwyuftzxjwvnlhd2hsnfdeeglqd1j1x1dobmjmqknhs0n2t1bmz2nzmxywyk96q3zsujh0rxppmtataknr?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Dani Ortolan é reforço das Minas Brasília para 2027 - Distrito do Esporte",
+      "url_agregador": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMWtoc09uMUk0ZWxHck90VHlxNy1za05rMVFnWEg5a2VNUzZ5LUVRVkxhVGhFdHhEYi1SUGR3MnlFYnZKejBuWG9ORTRNckVqNkhtMF9UdWE5aDg5WDFNRVZXdmtKSmhsbnc2SWhzNzd5RThzYm5SYWpJMHJmOFBMcm5paFY?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:esportes:dani ortolan e reforco das minas brasilia para 2027 distrito do esporte",
+        "url:https://news.google.com/rss/articles/cbmihafbvv95cuxpmwtoc09umuk0zwxhck90vhlxny1za05rmvfnweg5a2vnuzz5luvrvkxhvghfdhheyi1sugr3mnlfynzkejbuwg9ortrnckvqnkhtmf9udwe5adg5wdfnrvzxdmtksmhsbnc2swhznzd5rthzym5sywpjmhjmofbmcm5pafy?oc=5"
+      ]
+    },
+    {
+      "pilar": "esportes",
+      "titulo": "Lula ganhou Alcorão, amostras da Lua, obra de Augusto Cury e mais de 70 camisas de futebol - Jornal de Brasília",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUlJVcmxiT05QQmNMNUtscHByY0hBOWdQWHo3eFdoTFhhTmYxeG5XNFJKaVRrb0tCalVTVkx0bEJyTUwzZ0tfYThlcHRRTTd3LTRBbU5VTVdSYW1weDY0R1FwY2pkTWRIUXhYUmZaX1c3TzQ2TEZmWlBkbEVjdnhlaEpvYUptVkF2dDd6QUhaUzB0SlROTGlJMjJzLURzdFRUQXV4OTJhWjFWYVkxSVliVEFXM0wwLXZGN0JtbEJaODlKVEp6eEtQSzB0ZUl1cjVnQ0tONHBraXhxWEdwaS1SQQ?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:esportes:lula ganhou alcorao amostras da lua obra de augusto cury e mais de 70 camisas de futebol jornal de brasilia",
+        "url:https://news.google.com/rss/articles/cbmi4afbvv95cuxouljvcmxit05qqmnmnutschbyy0hbowdqwho3efdotfhhtmyxeg5xnfjkavrrb0tcalvtvkx0bejytuwzz0tfythlchrrttd3ltrbbu5vtvdsyw1wedy0r1fwy2pktwriuxhyumzax1c3tzq2tezmwlbkbevjdnhlaepvyuptvkf2ddd6quhauzb0slrotgljmjjzlurzdfruqxv4otjhwjfwyvkxsvlivefxm0wwlxzgn0jtbejaodlkvep6eetqszb0zul1cjvnq0tonhbraxhxwedwas1sqq?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOFR4OVVQUmU1anEwSjdVaWRCZFRUdDhUNTlFc3UxZmc3d1F2dWVYQnoyb3F3MW1ac3ZxcmdnYWxSN1c2d3lLZXJOYllSTExKdzJoSkdBalVlWG5LbTNPNV9sVHdXR241QVBrZHBlYTU0TnR5YW1xeEZKM1Uyd1pFT1NZT3EyYXZxZUl6QXhFYkF0NnFqem1GZ21yWnc0VEFsc2dwdDdQenRXYkdEUlpiLWN0RjdET1dYeFVSTHh3?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:saude:covid 19 nova variante ja se espalhou para todas as regioes do brasil agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmivgfbvv95cuxqofr4ovvqumu1anewsjdvawrczfruddhuntlfc3uxzmc3d1f2dwvyqnoyb3f3mw1ac3zxcmdnywxsn1c2d3llzxjoyllstexkdzjoskdbalvlwg5lbtnpnv9svhdxr241qvbrzhblytu0tnr5yw1xeezkm1uyd1pft1nzt3eyyxzxzul6qxhfykf0nnfqem1gz21ywnc0vefsc2dwdddqenrxykdeulpilwn0rjdet1dyefvsthh3?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Mais de 95% dos idosos e das gestantes estão com a vacina da Covid-19 atrasada, diz Ministério da Saúde - CNN Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUlBpazROTnhQQjk1VzFIN2tMSC0ySVNBT082UDZnUGsyOGpJOTNjTDQ3LURzckp5WXE5eEo3WGZPLVo2dmxyYXFFYS1hUWVYWEV6TzhRbXpqUndUaDdYMENUSnpxU2VWQnAzQW9JNTR6Q3hqLXhnQmZuMlR2VVE1Y1lhWnhMTTcxQ0JoOTdWdkFWWWllMWFlaF9EczhkcnpyZF9JbVRoOS1OOXVmSzBKbEZqTjQyV2UtYmNaYXByb3RkcTEtTS1NSHY2d3FVd3dGTGln?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:saude:mais de 95 dos idosos e das gestantes estao com a vacina da covid 19 atrasada diz ministerio da saude cnn brasil",
+        "url:https://news.google.com/rss/articles/cbmi0wfbvv95cuxoulbpazrotnhqqjk1vzfin2tmsc0ysvnbt082udznugsyogpjotnjtdq3lurzckp5wxe5eeo3wgzplvo2dmxyyxffys1huwvywev6tzhrbxpqunduaddymenusnpxu2vwqnazqw9jntr6q3hqlxhnqmzumlr2vve1y1lhwnhmttcxq0jootdwdkfwwwllmwflaf9eczhkcnpyzf9jbvroos1ooxvmszbkbezqtjqyv2utymnayxbyb3rkctetts1nshy2d3fvd3dgtgln?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Ministério da Saúde faz alerta sobre baixa vacinação contra a Covid-19 no Brasil - CBN",
+      "url_agregador": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc0xtNWk0a205R25SdERCSGFaQUsySXJZZzJYWGpaNGprTDFuZ0x3TEFLa2JmS1lfWjdWUDRLU0FZUDJ5N0ptbDg2dWthY2xMRTA5MER5SmVDYjQ0ZDlmZkpyU2VjSmUzSlZEaDBFZEZhaGxURU1pQ0s2d1E4aUF6Rjk1cEw5XzQ4S0l2VnFfRDBFdXNmMXVoR2h1bjRHTUw1Q0d6d2RkQ3dGbWNPY3lhT1E2a3Bob1Foay1mbE02RDBXRy1tUjBLQ1JtczFRd9IB3AFBVV95cUxNcHlDWG1GX3R6Ukt1UVhFU2Fmc1otWFdXWFVHRF9qNk1LWnVVR2lrTTJJdW5NdFQxRkw1SXFrejVRQTlidzQwS1pOVUlBZUtlR1ppWHdDQWdWcDkzLTFCVWlqUFZzUjZqOEM3VFpKSUFWRHotRFYzdGZLZFBXV3RCZ1kwd1JKWG45R3BxcnFNSzFIQ3dsa21sME1NY1Jfa2Y4b0lNRnpBa2ZNTUlXSjQyWjlpYmxYR0ViaEEzS3ZrRDNEbC1kV2lmWFhTa3VLMnlDQjhDd0l4cFNJVGs2?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:saude:ministerio da saude faz alerta sobre baixa vacinacao contra a covid 19 no brasil cbn",
+        "url:https://news.google.com/rss/articles/cbmizgfbvv95cuxoc0xtnwk0a205r25sdercsgfaqusysxjzzzjywgpangprtdfuz0x3tefla2jms1lfwjdwudrlu0fzudj5n0ptbdg2dwthy2xmrta5mer5smvdyjq0zdlmzkpyu2vjsmuzslzeadbfzezhagxuru1pq0s2d1e4auf6rjk1cew5xzq4s0l2vnffrdbfdxnmmxvor2h1bjrhtuw1q0d6d2rkq3dgbwnpy3lht1e2a3bob1foay1mbe02rdbxry1tujblq1jtczfrd9ib3afbvv95cuxnchldwg1gx3r6ukt1uvhfu2fmc1otwfdxwfvhrf9qnk1lwnvvr2lrttjjdw5ndfqxrkw1sxfrejvrqtlidzqws1povulbzutlr1ppwhddqwdwcdkzltfcvwlqufzzujzqoem3vfpksufwrhotrfyzdgzlzfbxv3rcz1kwd1jkwg45r3bxcnfnszfiq3dsa21sme1ny1jfa2y4b0lnrnpba2zntulxsjqywjlpymxyr0viaeezs3zrrdnebc1kv2lmwfhta3vlmnldqjhdd0l4cfnjvgs2?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Em pronunciamento, Lula admite custo de vida \"alto\" e reconhece desafios na segurança, saúde e qualidade do emprego - CNN Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWktVQ1d5ZVJLU0l3M09CU0tpYmh6RnZKYkhteEFUTlZSZGdONENEZEF1NnQ0R194RFZGU24yaFB3RGxDU3dfcjRJTmRtdE1UUVZ1MEN5b1pNR3gzZkJweDVRSGpvX1lRcGpmcHdJcm96UnhzM1dwOVMzeWp0TVJXQW8tOWVSQkRWaDdSTWpDTTFpcXptYTdlWUZxNjBQMExQSUUwTjJ0YzU0bzhxTjNUQzcxeURXMzZ1UHl6SkEySlhZcldmMXc?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:saude:em pronunciamento lula admite custo de vida alto e reconhece desafios na seguranca saude e qualidade do emprego cnn brasil",
+        "url:https://news.google.com/rss/articles/cbmixgfbvv95cuxqwktvq1d5zvjlu0l3m09cu0tpymh6rnzkykhteefutlzszgdonenezef1nnq0r194rfzgu24yafb3rgxdu3dfcjrjtmrtde1uuvz1men5b1pnr3gzzkjwedvrsgpvx1lrcgpmchdjcm96unhzm1dwovmzewp0tvjxqw8towvsqkrwaddstwpdttfpcxptytdlwuzxnjbqmexqsuuwtjj0yzu0bzhxtjnuqzcxeurxmzz1uhl6skeyslhzcldmmxc?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Covid-19: Nova variante coincide com aumento de casos graves no Brasil - Band",
+      "url_agregador": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWWhJLVQzbEw3dGFRUndFLXVfc3FrekZoLURfbUM1bUpBamhXSURlRUFYNTRJOTZFbDY2d2lHNWxGRU5OUVRFMm5VcGhlcUJSRWJJVE5pcFBPVHVBbmR0Q18tTmVub0U3b0tNQndxNWFRbE1nUV84RmJrRVZCQUVGeWllcTlpSTJSeXExYWFBcVZXSEQySFBZOFpkVFlkRHc4?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:saude:covid 19 nova variante coincide com aumento de casos graves no brasil band",
+        "url:https://news.google.com/rss/articles/cbmioafbvv95cuxowwhjlvqzbew3dgfrundflxvfc3frekzolurfbum1bupbamhxsurlrufyntrjotzfbdy2d2lhnwxgru5ouvrfmm5vcghlcujsrwjjve5pcfbpvhvbbmr0q18ttmvub0u3b0tnqndxnwfrbe1nuv84rmjrrvzcquvgewllctlpstjsexexywfbcvzxseqysfbzofpkvflkrhc4?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Anvisa orienta sobre prevenção e controle da mpox em hospitais - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLS1zMTBoYUs1Y3hVNW50cGFsOTUtNlhCY3dZNUdHb0t2eGhFZDlwU001Ui1nVUVpSWpybjVMcmYxSDFQbE1LY0x6bmRGZUV1M1NhZWs4a3V0QkVSMDVnZzlMSTBPNVJRZUNnSHpvYXI3TDhSbGhIcHV0enJxb21ldjZtelBoLVR1dWpYRDJGMFgzLTNJSUI1Q0FXRGdxLXFoYW1hbEkzVlNCSFlvX1RvamZzV0paeVQzS0kzMXNtelRTeG9IRWRFbHVYRWQwNzRTWkhz?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:saude:anvisa orienta sobre prevencao e controle da mpox em hospitais agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmi0wfbvv95cuxpls1zmtboyus1y3hvnw50cgfsotutnlhcy3dznudhb0t2eghfzdlwu001ui1nvuvpswpybjvmcmyxsdfqbe1ly0x6bmrgzuv1m1nhzws4a3v0qkvsmdvnzzlmstbpnvjrzunnshpvyxi3tdhsbghichv0enjxb21ldjztelbolvr1dwpyrdjgmfgzltnjsui1q0fxrgdxlxfoyw1hbekzvlncsflvx1rvamzzv0paevqzs0kzmxntelrteg9irwrfbhvyrwqwnzrtwkhz?oc=5"
+      ]
+    },
+    {
+      "pilar": "saude",
+      "titulo": "Anvisa manda recolher alvejante, esmaltes e finalizador de cabelo - Agência Brasil",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM0JzeFVHTldGUFZFd2p2NmdQMlhDM3o0TUpxbmYwdWtiWnBkN2R1ZDFxaWk3WkhRdmREb3Bicm9qUEZzNEJnQVU3TGk5X0Q1X2RLVnZHd0NybTVVOXVlOWIwem1DVUZqdXl4azRWTkdYeGVwTnpfNFYwM2k5b1ltc002WEpoWk85NTRoSjFqS3JTcXF5VWRkTHU4YlBNRnptZE9MbmVXVVQtOGFWdElBN3BPblF4ZEpSdjVv?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:saude:anvisa manda recolher alvejante esmaltes e finalizador de cabelo agencia brasil",
+        "url:https://news.google.com/rss/articles/cbmiuwfbvv95cuxom0jzefvhtldgufzfd2p2nmdqmlhdm3o0tupxbmywdwtiwnbkn2r1zdfxawk3wkhrdmreb3bicm9quezznejnqvu3tgk5x0q1x2rlvnzhd0nybtvvoxvlowiwem1dvuzqdxl4azrwtkdyegvwtnpfnfywm2k5b1ltc002wepowk85ntrosjfqs3jtcxf5vwrkthu4ylbnrnptze9mbmvxvvqtogfwdelbn3bpblf4zepsdjvv?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Hyrox, corrida fitness que virou febre global, dobra aposta no Brasil via Bodytech - O GLOBO",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTHJjbG1vU3FxdEc3WFJGSHB3TFRReFhFZkdqcnRVVHZjRF8xLUVjSHQ0SXpRSlAxWjM3VGdhRXAtMHBIN1ZsOWdOWXNObHE2ZWU1ZWlDMXpHSXI1Vm9lLVp3dkg5V1poZk9FVWxGTXloSy00SzVrQWh3Z0RxazFpTmJoQm5kcUpZZ1FuaXIxU1c1WEowTjF0M1NnZzFQakY3M0dfclBlU2MwUFNUalphSDhkdDRhTjBWa0QzTFk1LVNtaElGQXFtcEVubzM1LXM5bm5xZ9IB4wFBVV95cUxQQWk2OGp6S21QQm16bkZ4QjBZUGtlLThuQTFDOHU4aWtMb0EwbXN4V01neE15ckV5VXZwODZTMWVOd0tQUnF6TlRfNjF4ZVJGVjZCenIwbkEzVVFZNExZT2VVdi1BY3dRYnJNN0JPNzRST0VVTFpLd1FPaDBLRmVPNHRobnZQX19lekpUTmNEejM3MDFkOWFHbVlEYS1OdDgtdjl1S2k3MTdfZWV2VTBLaWFjVUhRbkNSczFEbXJWbEIydzF5aU1FZ1h2WTZGNWMxby0tamR5d3kzODJPbWxCQWpSVQ?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:fitness:hyrox corrida fitness que virou febre global dobra aposta no brasil via bodytech o globo",
+        "url:https://news.google.com/rss/articles/cbmi1afbvv95cuxothjjbg1vu3fxdec3wfjgshb3tfrrefhfzkdqcnrvvhzjrf8xluvjshq0sxprslaxwjm3vgdhrxatmhbin1zsowdowxnobhe2zwu1zwldmxphsxi1vm9llvp3dkg5v1pozk9fvwxgtxlosy00szvrqwh3z0rxazfptmjoqm5kcupzz1fuaxixu1c1weowtjf0m1nnzzfqaky3m0dfclblu2mwufnualphsdhkddrhtjbwa0qztfk1lvntaelgqxftcevubzm1lxm5bm5xz9ib4wfbvv95cuxqqwk2ogp6s21qqm16bkz4qjbzugtllthuqtfdohu4awtmb0ewbxn4v01nee15ckv5vxzwodztmwvod0tqunf6tlrfnjf4zvjgvjzceniwbkezvvfznexzt2vvdi1by3drynjnn0jpnzrst0vvtfpld1fpadblrmvpnhrobnzqx19lekputmneejm3mdfkowfhbvleys1oddgtdjl1s2k3mtdfzwv2vtblawfjvuhrbknsczfebxjwbeiydzf5au1fz1h2wtzgnwmxby0tamr5d3kzodjpbwxcqwpsvq?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Carlos Casagrande desiste de viver nos EUA: \"Lá a minha imagem não vale nada\" - NaTelinha",
+      "url_agregador": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZ2ZxZEdoSWZjdkxfX2ZoTlpnT3VYU1Y0VXk0SVE1YTVKSWZHSVpGbHVPT2k2Q3k0U0tKT2Z2SlB1UmljaE91Z210VFoydDZ3TFk2NjQ4VTRhSmVtcXNBaElwUzB3ZF9CaGNuRW1QX1JISEw0S2FmSTZfZW5vaEVTbEJaYkI3cWJoMEVjRkp5VzV0MS1ySS13bFFEc1oyc0NNV2k1RXhYRmJtM1NaRVZ5OFZDWjF5VWZSVHZKZ0pLSnNlOFJMYUhNVGMzSzdUZ9IB0wFBVV95cUxOeF93WTZmMUh2VlF3M2ZYbF9sUmRYTFFvYkhyN2hDaWRlcTJFaTVBcmhDSmVpWVJXY29kdUJoVXpvUURzM0RKT2lqTGU4RGtfdzNCdWRCcDZSRkYtMHBFVmgydU9IcFhwaVJYcmpuendUbTl0R3NiaU53cTBsRUVjSlVxRFRpcWFvMldibFdYc2NYNUJMWHc5QU5YTmFraVRBYTVfWHlDdnBuTHZOSVB4TkZEbE9vMk5BTFEyNDh6WXVNSG95d25ERzQwY3o3WFVuMXgw?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:fitness:carlos casagrande desiste de viver nos eua la a minha imagem nao vale nada natelinha",
+        "url:https://news.google.com/rss/articles/cbmizgfbvv95cuxpz2zxzedoswzjdkxfx2zotlpnt3vyu1y0vxk0sve1ytvkswzhsvpgbhvpt2k2q3k0u0tkt2z2slb1umljae91z210vfoyddz3tfk2njq4vtrhsmvtcxnbaelwuzb3zf9cagnurw1qx1jisew0s2fmstzfzw5vaevtbejayki3cwjomevjrkp5vzv0ms1yss13bffec1oyc0nnv2k1rxhyrmjtm1narvz5ofzdwjf5vwzsvhzkz0plsnnlofjmyuhnvgmzszduz9ib0wfbvv95cuxoef93wtzmmuh2vlf3m2zybf9sumrytffvykhyn2hdawrlctjfatvbcmhdsmvpwvjxy29kdujovxpvuurzm0rkt2lqtgu4rgtfdzncdwrccdzsrkytmhbfvmgydu9icfhwavjycmpuendubtl0r3niau53ctbsruvjslvxrfrpcwfvmldibfdyc2nynujmwhc5qu5ytmfravrbytvfwhlddnbuthzosvb4tkzebe9vmk5btfeyndh6wxvnsg95d25erzqwy3o3wfvumxgw?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "HBO Max e Libertadores: streaming amplia aposta no futebol - Academia Brasileira de Marketing",
+      "url_agregador": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYkl3bFhZZHYtNHRIaXhzdEVUdVNESS1pQnc4R2NTRGdETl83YVYxekszSnFEYUFBZkppYjNaaTJHdmE4a0pzS1R0ZXNYRnAwZGRHRGN1UmtYaGVkZkl6MU5aZUUzQ0d6RS0ydVkwdTJScUVtUTNlNHFSQm1XTnlDTXh4a1hMT3Z0ek1XLVN0S3pVUGIzTnV0NExoUTlZZVpXS0JpcDRWVmtsU2FKdDJaMWpEWEE?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:fitness:hbo max e libertadores streaming amplia aposta no futebol academia brasileira de marketing",
+        "url:https://news.google.com/rss/articles/cbmitafbvv95cuxqykl3bfhzzhytnhriaxhzdevudvness1pqnc4r2ntrgdetl83yvyxekszsnfeyufbzkppyjnaatjhdme4a0pzs1r0zxnyrnawzgrhrgn1umtyagvkzkl6mu5azuuzq0d6rs0ydvkwdtjscuvtutnlnhfsqm1xtnldtxh4a1hmt3z0ek1xlvn0s3pvugiztnv0nexoutlzzvpxs0jpcdrwvmtsu2fkddjamwpewee?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Trabuco confirma equipe da Fazenda e reúne nomes do mercado financeiro e da academia para 2027 - Portal IN - Pompeu Vasconcelos",
+      "url_agregador": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWXg1a25KNmh1Um8tRkVzbUhhOFV3UVVUbnFOc2ZXZksyNWpjYi0yUnhhTEFBa3FFc2YtTU0wVERGZUhZSjBFWkhwaEV4SU90NUIwVEVscVRwN2tIVVZjWUJKRDlod2JnVV9McGN0YjlUUnhEZWlTV2RwT3ZOclZIRDVoblNBSXczMnZpdUJZYkllOGdQNzgtZzNhU296YXBrUFc2V1hPRHBfdzlZZkdnZlJwQVRSaGt6QWllMU5JY25hM3NsUEZhdg?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:fitness:trabuco confirma equipe da fazenda e reune nomes do mercado financeiro e da academia para 2027 portal in pompeu vasconcelos",
+        "url:https://news.google.com/rss/articles/cbmiyafbvv95cuxqwxg1a25knmh1um8trkvzbuhhofv3uvvubnfoc2zxzksynwpjyi0yunhhtefba3ffc2yttu0wvergzuhzsjbfwkhwaev4su90nuiwvevscvrwn2tivvzjwujkrdlod2jnvv9mcgn0yjluunhezwltv2rwt3zoclzirdvoblnbsxczmnzpdujzykllogdqnzgtzznhu296yxbrufc2v1hprhbfdzlzzkdnzljwqvrsagt6qwllmu5jy25hm3nsuezhdg?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "‘Não podemos nos desligar do diálogo com a contemporaneidade’, diz novo presidente da ABL - RFI",
+      "url_agregador": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaGVQclE1cVF4eDZjaVUxOW9QTy1nTlU5YUxLd09pelVJV3V3WXNXaS1xMm10clJFZGxrRVk5bkRFRDNrS21yclNyaTVyaWs1TDRVSWZJV3NzaVdIMVNSTmVnQ3AxeG5GZ2oxTXJGa2lsVVJsWmJTYUVGMnhjelNkcG90bFJzWVJXQjVITmFpY3JFbzBXWmV3RFA4WjlUbWtUXzg4cjF6TG9TeFVTRHBKaVZrYS1PekMxaU14ZjUzeVJuczZTSWZqQ1ZXb1dsRmtkemhIRjdVaVBsQVMxaVNjOGN3?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:fitness:nao podemos nos desligar do dialogo com a contemporaneidade diz novo presidente da abl rfi",
+        "url:https://news.google.com/rss/articles/cbmi4gfbvv95cuxqagvqcle1cvf4edzjavuxow9qty1ntlu5yuxld09pelvjv3v3wxnxas1xmm10cljfzgxrrvk5bkrfrdnrs21yclnyatvyaws1tdrvswzjv3nzavdimvnstmvnq3axeg5gz2oxtxjga2lsvvjswmjtyuvgmnhjelnkcg90bfjzwvjxqjvitmfpy3jfbzbxwmv3rfa4wjlubwtuxzg4cjf6tg9tefvtrhbkavzrys1pekmxau14zjuzevjuczztswzqq1zxb1dsrmtkemhirjdvavbsqvmxavnjogn3?oc=5"
+      ]
+    },
+    {
+      "pilar": "fitness",
+      "titulo": "Garmin Venu 4 para academia tem mais de R$ 1.300 OFF em até 4x sem juros - Agora Litoral",
+      "url_agregador": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDB4WjRQLVViamNnT1R0SmRmU0xGVEIyRGpZSVhhX25WZ2hRQWVjU2w0SG42MTl1WUM5MGlEQ0ZEQnF3NXJrUS1EMFZXcVFkeTNvczkzRUlWQi1kM2Eza3pTRnhtMUliZzVSSmJOdHlFRUZsWUFKcnQyQnZIOXVacHNNc1VEVE5GMTBWQk5WVS13NGxiS1RGMEVhdDRIbEVWdmlLRXN4a2M5LVVmSW93UA?oc=5",
+      "registrado_em": "2026-12-25T17:10:50+00:00",
+      "chaves": [
+        "title:fitness:garmin venu 4 para academia tem mais de r 1 300 off em ate 4x sem juros agora litoral",
+        "url:https://news.google.com/rss/articles/cbmisafbvv95cuxpmdb4wjrqlvviamnnt1r0smrmu0xgveiyrgpzsvhhx25wz2hrqwvju2w0sg42mtl1wum5mgleq0zeqnf3nxjrus1emfzxcvfketnvczkzrulwqi1km2eza3ptrnhtmulizzvssmjodhlfruzswufkcnqyqnzioxvachnnc1veve5gmtbwqk5wvs13ngxis1rgmevhddribevwdmllrxn4a2m5lvvmsw93ua?oc=5"
       ]
     }
   ]
